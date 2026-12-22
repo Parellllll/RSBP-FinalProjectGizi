@@ -1,0 +1,1341 @@
+id_makanan,nama_makanan,bahan
+1,Abon,Garam
+1,Abon,Santan
+1,Abon,Gula/Pemanis
+1,Abon,Bawang Putih/Merah
+1,Abon,Rempah Aromatik
+1,Abon,Daging Sapi/Kambing
+9,Ampas tahu kukus,Tahu/Tempe/Kacang
+18,Anyang sayur,Garam
+18,Anyang sayur,Gula/Pemanis
+18,Anyang sayur,Bawang Putih/Merah
+18,Anyang sayur,Cabai
+18,Anyang sayur,Rempah Aromatik
+18,Anyang sayur,Tahu/Tempe/Kacang
+18,Anyang sayur,Sayuran Segar
+29,Asinan Bogor sayuran,Garam
+29,Asinan Bogor sayuran,Gula/Pemanis
+29,Asinan Bogor sayuran,Bawang Putih/Merah
+29,Asinan Bogor sayuran,Cabai
+29,Asinan Bogor sayuran,Tahu/Tempe/Kacang
+29,Asinan Bogor sayuran,Sayuran Segar
+31,Ayam goreng Kentucky sayap,Garam
+31,Ayam goreng Kentucky sayap,Minyak Goreng
+31,Ayam goreng Kentucky sayap,Susu
+31,Ayam goreng Kentucky sayap,Telur
+31,Ayam goreng Kentucky sayap,Tepung
+31,Ayam goreng Kentucky sayap,Bawang Putih/Merah
+31,Ayam goreng Kentucky sayap,Daging Ayam
+32,Ayam ampela goreng,Garam
+32,Ayam ampela goreng,Minyak Goreng
+32,Ayam ampela goreng,Bawang Putih/Merah
+32,Ayam ampela goreng,Rempah Aromatik
+32,Ayam ampela goreng,Daging Ayam
+34,Ayam goreng church texa sayap,Garam
+34,Ayam goreng church texa sayap,Minyak Goreng
+34,Ayam goreng church texa sayap,Susu
+34,Ayam goreng church texa sayap,Telur
+34,Ayam goreng church texa sayap,Tepung
+34,Ayam goreng church texa sayap,Bawang Putih/Merah
+34,Ayam goreng church texa sayap,Daging Ayam
+35,Ayam goreng church texas dada,Garam
+35,Ayam goreng church texas dada,Minyak Goreng
+35,Ayam goreng church texas dada,Susu
+35,Ayam goreng church texas dada,Telur
+35,Ayam goreng church texas dada,Tepung
+35,Ayam goreng church texas dada,Bawang Putih/Merah
+35,Ayam goreng church texas dada,Daging Ayam
+36,Ayam goreng kalasan paha,Garam
+36,Ayam goreng kalasan paha,Minyak Goreng
+36,Ayam goreng kalasan paha,Gula/Pemanis
+36,Ayam goreng kalasan paha,Bawang Putih/Merah
+36,Ayam goreng kalasan paha,Rempah Aromatik
+36,Ayam goreng kalasan paha,Daging Ayam
+37,Ayam goreng kentucky dada,Garam
+37,Ayam goreng kentucky dada,Penyedap/Kaldu Bubuk
+37,Ayam goreng kentucky dada,Susu
+37,Ayam goreng kentucky dada,Telur
+37,Ayam goreng kentucky dada,Tepung
+37,Ayam goreng kentucky dada,Bawang Putih/Merah
+37,Ayam goreng kentucky dada,Cabai
+37,Ayam goreng kentucky dada,Rempah Aromatik
+37,Ayam goreng kentucky dada,Daging Ayam
+38,Ayam goreng Kentucky paha,Garam
+38,Ayam goreng Kentucky paha,Penyedap/Kaldu Bubuk
+38,Ayam goreng Kentucky paha,Susu
+38,Ayam goreng Kentucky paha,Telur
+38,Ayam goreng Kentucky paha,Tepung
+38,Ayam goreng Kentucky paha,Bawang Putih/Merah
+38,Ayam goreng Kentucky paha,Cabai
+38,Ayam goreng Kentucky paha,Rempah Aromatik
+38,Ayam goreng Kentucky paha,Daging Ayam
+39,Ayam goreng mbok berek dada,Garam
+39,Ayam goreng mbok berek dada,Penyedap/Kaldu Bubuk
+39,Ayam goreng mbok berek dada,Minyak Goreng
+39,Ayam goreng mbok berek dada,Gula/Pemanis
+39,Ayam goreng mbok berek dada,Bawang Putih/Merah
+39,Ayam goreng mbok berek dada,Cabai
+39,Ayam goreng mbok berek dada,Rempah Aromatik
+39,Ayam goreng mbok berek dada,Daging Ayam
+39,Ayam goreng mbok berek dada,Sayuran Segar
+40,Ayam goreng paha,Garam
+40,Ayam goreng paha,Penyedap/Kaldu Bubuk
+40,Ayam goreng paha,Minyak Goreng
+40,Ayam goreng paha,Gula/Pemanis
+40,Ayam goreng paha,Bawang Putih/Merah
+40,Ayam goreng paha,Cabai
+40,Ayam goreng paha,Rempah Aromatik
+40,Ayam goreng paha,Daging Ayam
+40,Ayam goreng paha,Sayuran Segar
+41,Ayam goreng pasundan dada,Garam
+41,Ayam goreng pasundan dada,Penyedap/Kaldu Bubuk
+41,Ayam goreng pasundan dada,Minyak Goreng
+41,Ayam goreng pasundan dada,Gula/Pemanis
+41,Ayam goreng pasundan dada,Bawang Putih/Merah
+41,Ayam goreng pasundan dada,Cabai
+41,Ayam goreng pasundan dada,Rempah Aromatik
+41,Ayam goreng pasundan dada,Daging Ayam
+41,Ayam goreng pasundan dada,Sayuran Segar
+42,Ayam goreng pasundan paha,Garam
+42,Ayam goreng pasundan paha,Penyedap/Kaldu Bubuk
+42,Ayam goreng pasundan paha,Minyak Goreng
+42,Ayam goreng pasundan paha,Gula/Pemanis
+42,Ayam goreng pasundan paha,Bawang Putih/Merah
+42,Ayam goreng pasundan paha,Cabai
+42,Ayam goreng pasundan paha,Rempah Aromatik
+42,Ayam goreng pasundan paha,Daging Ayam
+42,Ayam goreng pasundan paha,Sayuran Segar
+43,Ayam goreng pioneer dada,Garam
+43,Ayam goreng pioneer dada,Minyak Goreng
+43,Ayam goreng pioneer dada,Susu
+43,Ayam goreng pioneer dada,Telur
+43,Ayam goreng pioneer dada,Tepung
+43,Ayam goreng pioneer dada,Bawang Putih/Merah
+43,Ayam goreng pioneer dada,Daging Ayam
+44,Ayam goreng sukabumi dada,Garam
+44,Ayam goreng sukabumi dada,Penyedap/Kaldu Bubuk
+44,Ayam goreng sukabumi dada,Minyak Goreng
+44,Ayam goreng sukabumi dada,Gula/Pemanis
+44,Ayam goreng sukabumi dada,Bawang Putih/Merah
+44,Ayam goreng sukabumi dada,Cabai
+44,Ayam goreng sukabumi dada,Rempah Aromatik
+44,Ayam goreng sukabumi dada,Daging Ayam
+44,Ayam goreng sukabumi dada,Sayuran Segar
+45,Ayam goreng sukabumi paha,Garam
+45,Ayam goreng sukabumi paha,Penyedap/Kaldu Bubuk
+45,Ayam goreng sukabumi paha,Minyak Goreng
+45,Ayam goreng sukabumi paha,Gula/Pemanis
+45,Ayam goreng sukabumi paha,Bawang Putih/Merah
+45,Ayam goreng sukabumi paha,Cabai
+45,Ayam goreng sukabumi paha,Rempah Aromatik
+45,Ayam goreng sukabumi paha,Daging Ayam
+45,Ayam goreng sukabumi paha,Sayuran Segar
+47,Ayam taliwang masakan,Garam
+47,Ayam taliwang masakan,Kecap Manis/Asin
+47,Ayam taliwang masakan,Terasi/Petis/Tauco
+47,Ayam taliwang masakan,Minyak Goreng
+47,Ayam taliwang masakan,Gula/Pemanis
+47,Ayam taliwang masakan,Bawang Putih/Merah
+47,Ayam taliwang masakan,Cabai
+47,Ayam taliwang masakan,Ikan/Udang/Seafood
+47,Ayam taliwang masakan,Daging Ayam
+48,Ayam usus goreng,Garam
+48,Ayam usus goreng,Minyak Goreng
+48,Ayam usus goreng,Bawang Putih/Merah
+48,Ayam usus goreng,Rempah Aromatik
+48,Ayam usus goreng,Daging Ayam
+55,Bacang,Garam
+55,Bacang,Kecap Manis/Asin
+55,Bacang,Bawang Putih/Merah
+55,Bacang,Daging Ayam
+63,Bakpia kue,Garam
+63,Bakpia kue,Minyak Goreng
+63,Bakpia kue,Gula/Pemanis
+63,Bakpia kue,Mentega/Margarin
+63,Bakpia kue,Tepung
+63,Bakpia kue,Tahu/Tempe/Kacang
+64,Bakso,Garam
+64,Bakso,Penyedap/Kaldu Bubuk
+64,Bakso,Telur
+64,Bakso,Tepung
+64,Bakso,Bawang Putih/Merah
+64,Bakso,Daging Sapi/Kambing
+66,Bakwan,Tepung
+66,Bakwan,Tahu/Tempe/Kacang
+66,Bakwan,Sayuran Segar
+80,Bayam kukus,Sayuran Segar
+83,Bayam rebus,Sayuran Segar
+85,Bayam tumis + oncom,Garam
+85,Bayam tumis + oncom,Minyak Goreng
+85,Bayam tumis + oncom,Bawang Putih/Merah
+85,Bayam tumis + oncom,Cabai
+85,Bayam tumis + oncom,Tahu/Tempe/Kacang
+85,Bayam tumis + oncom,Sayuran Segar
+86,Bayam tumis bersantan,Garam
+86,Bayam tumis bersantan,Santan
+86,Bayam tumis bersantan,Minyak Goreng
+86,Bayam tumis bersantan,Bawang Putih/Merah
+86,Bayam tumis bersantan,Cabai
+86,Bayam tumis bersantan,Sayuran Segar
+89,Bebek daging goreng,Garam
+89,Bebek daging goreng,Minyak Goreng
+89,Bebek daging goreng,Bawang Putih/Merah
+89,Bebek daging goreng,Rempah Aromatik
+91,Beef burger,Garam
+91,Beef burger,Saus/Sambal Kemasan
+91,Beef burger,Keju
+91,Beef burger,Bawang Putih/Merah
+91,Beef burger,Daging Sapi/Kambing
+91,Beef burger,Sayuran Segar
+92,Beef teriyaki masakan,Garam
+92,Beef teriyaki masakan,Kecap Manis/Asin
+92,Beef teriyaki masakan,Saus/Sambal Kemasan
+92,Beef teriyaki masakan,Minyak Goreng
+92,Beef teriyaki masakan,Gula/Pemanis
+92,Beef teriyaki masakan,Mentega/Margarin
+92,Beef teriyaki masakan,Bawang Putih/Merah
+92,Beef teriyaki masakan,Rempah Aromatik
+92,Beef teriyaki masakan,Daging Sapi/Kambing
+92,Beef teriyaki masakan,Sayuran Segar
+93,Beef yakiniku masakan,Kecap Manis/Asin
+93,Beef yakiniku masakan,Saus/Sambal Kemasan
+93,Beef yakiniku masakan,Minyak Goreng
+93,Beef yakiniku masakan,Tepung
+93,Beef yakiniku masakan,Bawang Putih/Merah
+93,Beef yakiniku masakan,Rempah Aromatik
+93,Beef yakiniku masakan,Daging Sapi/Kambing
+99,Belut goreng,Garam
+99,Belut goreng,Minyak Goreng
+99,Belut goreng,Bawang Putih/Merah
+99,Belut goreng,Rempah Aromatik
+138,Bihun Goreng,Garam
+138,Bihun Goreng,Kecap Manis/Asin
+138,Bihun Goreng,Penyedap/Kaldu Bubuk
+138,Bihun Goreng,Minyak Goreng
+138,Bihun Goreng,Telur
+138,Bihun Goreng,Bawang Putih/Merah
+138,Bihun Goreng,Cabai
+138,Bihun Goreng,Sayuran Segar
+139,Bihun goreng instan,Kecap Manis/Asin
+139,Bihun goreng instan,Minyak Goreng
+139,Bihun goreng instan,Bawang Putih/Merah
+139,Bihun goreng instan,Cabai
+139,Bihun goreng instan,Daging Sapi/Kambing
+143,Biji Jambu Mete goreng,Garam
+143,Biji Jambu Mete goreng,Minyak Goreng
+145,Bika ambon,Garam
+145,Bika ambon,Santan
+145,Bika ambon,Gula/Pemanis
+145,Bika ambon,Telur
+145,Bika ambon,Tepung
+145,Bika ambon,Rempah Aromatik
+146,Bika Ambon,Garam
+146,Bika Ambon,Santan
+146,Bika Ambon,Gula/Pemanis
+146,Bika Ambon,Telur
+146,Bika Ambon,Tepung
+146,Bika Ambon,Rempah Aromatik
+156,Botok lamtoro,Garam
+156,Botok lamtoro,Penyedap/Kaldu Bubuk
+156,Botok lamtoro,Gula/Pemanis
+156,Botok lamtoro,Bawang Putih/Merah
+156,Botok lamtoro,Cabai
+156,Botok lamtoro,Rempah Aromatik
+156,Botok lamtoro,Ikan/Udang/Seafood
+156,Botok lamtoro,Sayuran Segar
+159,Brongkos,Garam
+159,Brongkos,Penyedap/Kaldu Bubuk
+159,Brongkos,Santan
+159,Brongkos,Gula/Pemanis
+159,Brongkos,Bawang Putih/Merah
+159,Brongkos,Cabai
+159,Brongkos,Rempah Aromatik
+159,Brongkos,Daging Sapi/Kambing
+159,Brongkos,Tahu/Tempe/Kacang
+175,Bubur,Garam
+175,Bubur,Kecap Manis/Asin
+175,Bubur,Santan
+175,Bubur,Gula/Pemanis
+175,Bubur,Telur
+175,Bubur,Bawang Putih/Merah
+175,Bubur,Cabai
+175,Bubur,Rempah Aromatik
+175,Bubur,Ikan/Udang/Seafood
+175,Bubur,Daging Ayam
+175,Bubur,Tahu/Tempe/Kacang
+176,Bubur sagu,Garam
+176,Bubur sagu,Santan
+176,Bubur sagu,Gula/Pemanis
+176,Bubur sagu,Tepung
+177,Bubur tinotuan (Manado),Garam
+177,Bubur tinotuan (Manado),Rempah Aromatik
+177,Bubur tinotuan (Manado),Sayuran Segar
+178,Bulgogi masakan,Garam
+178,Bulgogi masakan,Kecap Manis/Asin
+178,Bulgogi masakan,Gula/Pemanis
+178,Bulgogi masakan,Mentega/Margarin
+178,Bulgogi masakan,Bawang Putih/Merah
+178,Bulgogi masakan,Cabai
+178,Bulgogi masakan,Daging Sapi/Kambing
+189,Buntil,Garam
+189,Buntil,Santan
+189,Buntil,Gula/Pemanis
+189,Buntil,Bawang Putih/Merah
+189,Buntil,Cabai
+189,Buntil,Rempah Aromatik
+189,Buntil,Ikan/Udang/Seafood
+190,Buntil daun talas,Garam
+190,Buntil daun talas,Santan
+190,Buntil daun talas,Gula/Pemanis
+190,Buntil daun talas,Bawang Putih/Merah
+190,Buntil daun talas,Cabai
+190,Buntil daun talas,Rempah Aromatik
+190,Buntil daun talas,Ikan/Udang/Seafood
+203,Cap cai sayur,Garam
+203,Cap cai sayur,Kecap Manis/Asin
+203,Cap cai sayur,Saus/Sambal Kemasan
+203,Cap cai sayur,Minyak Goreng
+203,Cap cai sayur,Tepung
+203,Cap cai sayur,Bawang Putih/Merah
+203,Cap cai sayur,Sayuran Segar
+210,Chicken teriyaki masakan,Kecap Manis/Asin
+210,Chicken teriyaki masakan,Saus/Sambal Kemasan
+210,Chicken teriyaki masakan,Minyak Goreng
+210,Chicken teriyaki masakan,Bawang Putih/Merah
+210,Chicken teriyaki masakan,Daging Ayam
+216,Combro,Garam
+216,Combro,Minyak Goreng
+216,Combro,Gula/Pemanis
+216,Combro,Bawang Putih/Merah
+216,Combro,Cabai
+216,Combro,Tahu/Tempe/Kacang
+218,Coto mangkasara kuda masakan,Garam
+218,Coto mangkasara kuda masakan,Terasi/Petis/Tauco
+218,Coto mangkasara kuda masakan,Bawang Putih/Merah
+218,Coto mangkasara kuda masakan,Rempah Aromatik
+218,Coto mangkasara kuda masakan,Daging Sapi/Kambing
+218,Coto mangkasara kuda masakan,Tahu/Tempe/Kacang
+219,Coto mangkasara sapi masakan,Garam
+219,Coto mangkasara sapi masakan,Terasi/Petis/Tauco
+219,Coto mangkasara sapi masakan,Bawang Putih/Merah
+219,Coto mangkasara sapi masakan,Rempah Aromatik
+219,Coto mangkasara sapi masakan,Daging Sapi/Kambing
+219,Coto mangkasara sapi masakan,Tahu/Tempe/Kacang
+222,Cumi-cumi goreng,Garam
+222,Cumi-cumi goreng,Minyak Goreng
+222,Cumi-cumi goreng,Bawang Putih/Merah
+222,Cumi-cumi goreng,Rempah Aromatik
+222,Cumi-cumi goreng,Ikan/Udang/Seafood
+251,Daun Kacang Panjang kukus,Tahu/Tempe/Kacang
+302,Daun Singkong lodeh,Garam
+302,Daun Singkong lodeh,Terasi/Petis/Tauco
+302,Daun Singkong lodeh,Santan
+302,Daun Singkong lodeh,Gula/Pemanis
+302,Daun Singkong lodeh,Bawang Putih/Merah
+302,Daun Singkong lodeh,Cabai
+302,Daun Singkong lodeh,Rempah Aromatik
+319,Dendeng belut goreng,Garam
+319,Dendeng belut goreng,Minyak Goreng
+319,Dendeng belut goreng,Bawang Putih/Merah
+319,Dendeng belut goreng,Rempah Aromatik
+320,Dendeng Daging Sapi,Gula/Pemanis
+320,Dendeng Daging Sapi,Bawang Putih/Merah
+320,Dendeng Daging Sapi,Rempah Aromatik
+320,Dendeng Daging Sapi,Daging Sapi/Kambing
+321,Dendeng mujahir goreng,Garam
+321,Dendeng mujahir goreng,Minyak Goreng
+321,Dendeng mujahir goreng,Bawang Putih/Merah
+321,Dendeng mujahir goreng,Rempah Aromatik
+340,Empal (daging) Goreng masakan,Garam
+340,Empal (daging) Goreng masakan,Kecap Manis/Asin
+340,Empal (daging) Goreng masakan,Penyedap/Kaldu Bubuk
+340,Empal (daging) Goreng masakan,Gula/Pemanis
+340,Empal (daging) Goreng masakan,Bawang Putih/Merah
+340,Empal (daging) Goreng masakan,Rempah Aromatik
+340,Empal (daging) Goreng masakan,Daging Sapi/Kambing
+341,Empal Goreng,Garam
+341,Empal Goreng,Kecap Manis/Asin
+341,Empal Goreng,Penyedap/Kaldu Bubuk
+341,Empal Goreng,Gula/Pemanis
+341,Empal Goreng,Bawang Putih/Merah
+341,Empal Goreng,Rempah Aromatik
+341,Empal Goreng,Daging Sapi/Kambing
+350,Es krim,Gula/Pemanis
+350,Es krim,Susu
+350,Es krim,Telur
+351,Es Krim (Coconut milk),Garam
+351,Es Krim (Coconut milk),Santan
+351,Es Krim (Coconut milk),Gula/Pemanis
+351,Es Krim (Coconut milk),Tepung
+356,Gado-gado,Garam
+356,Gado-gado,Gula/Pemanis
+356,Gado-gado,Telur
+356,Gado-gado,Bawang Putih/Merah
+356,Gado-gado,Cabai
+356,Gado-gado,Tahu/Tempe/Kacang
+356,Gado-gado,Sayuran Segar
+362,Gambas lodeh,Garam
+362,Gambas lodeh,Terasi/Petis/Tauco
+362,Gambas lodeh,Santan
+362,Gambas lodeh,Gula/Pemanis
+362,Gambas lodeh,Bawang Putih/Merah
+362,Gambas lodeh,Cabai
+362,Gambas lodeh,Rempah Aromatik
+376,Gendar goreng,Garam
+376,Gendar goreng,Minyak Goreng
+376,Gendar goreng,Tepung
+376,Gendar goreng,Bawang Putih/Merah
+376,Gendar goreng,Rempah Aromatik
+381,Getuk goreng,Garam
+381,Getuk goreng,Minyak Goreng
+381,Getuk goreng,Gula/Pemanis
+381,Getuk goreng,Tepung
+382,Getuk Lindri,Garam
+382,Getuk Lindri,Gula/Pemanis
+382,Getuk Lindri,Mentega/Margarin
+388,Gudeg,Garam
+388,Gudeg,Santan
+388,Gudeg,Gula/Pemanis
+388,Gudeg,Telur
+388,Gudeg,Bawang Putih/Merah
+388,Gudeg,Rempah Aromatik
+389,Gudeg sayur,Garam
+389,Gudeg sayur,Santan
+389,Gudeg sayur,Gula/Pemanis
+389,Gudeg sayur,Bawang Putih/Merah
+389,Gudeg sayur,Rempah Aromatik
+395,Gulai ikan masakan,Garam
+395,Gulai ikan masakan,Santan
+395,Gulai ikan masakan,Gula/Pemanis
+395,Gulai ikan masakan,Bawang Putih/Merah
+395,Gulai ikan masakan,Cabai
+395,Gulai ikan masakan,Rempah Aromatik
+395,Gulai ikan masakan,Ikan/Udang/Seafood
+395,Gulai ikan masakan,Tahu/Tempe/Kacang
+395,Gulai ikan masakan,Sayuran Segar
+396,Gulai ikan paya masakan,Garam
+396,Gulai ikan paya masakan,Santan
+396,Gulai ikan paya masakan,Minyak Goreng
+396,Gulai ikan paya masakan,Gula/Pemanis
+396,Gulai ikan paya masakan,Bawang Putih/Merah
+396,Gulai ikan paya masakan,Cabai
+396,Gulai ikan paya masakan,Rempah Aromatik
+396,Gulai ikan paya masakan,Ikan/Udang/Seafood
+396,Gulai ikan paya masakan,Tahu/Tempe/Kacang
+397,Gulai kambing,Santan
+397,Gulai kambing,Bawang Putih/Merah
+397,Gulai kambing,Cabai
+397,Gulai kambing,Rempah Aromatik
+397,Gulai kambing,Daging Sapi/Kambing
+399,Gulai pakis,Garam
+399,Gulai pakis,Santan
+399,Gulai pakis,Bawang Putih/Merah
+399,Gulai pakis,Cabai
+399,Gulai pakis,Rempah Aromatik
+400,Gulai pliek,Garam
+400,Gulai pliek,Santan
+400,Gulai pliek,Bawang Putih/Merah
+400,Gulai pliek,Cabai
+400,Gulai pliek,Rempah Aromatik
+400,Gulai pliek,Tahu/Tempe/Kacang
+402,Gurame asem manis masakan,Garam
+402,Gurame asem manis masakan,Saus/Sambal Kemasan
+402,Gurame asem manis masakan,Minyak Goreng
+402,Gurame asem manis masakan,Gula/Pemanis
+402,Gurame asem manis masakan,Tepung
+402,Gurame asem manis masakan,Bawang Putih/Merah
+402,Gurame asem manis masakan,Cabai
+402,Gurame asem manis masakan,Rempah Aromatik
+402,Gurame asem manis masakan,Ikan/Udang/Seafood
+402,Gurame asem manis masakan,Sayuran Segar
+411,Ikan Asin bilis goreng,Garam
+411,Ikan Asin bilis goreng,Minyak Goreng
+411,Ikan Asin bilis goreng,Bawang Putih/Merah
+411,Ikan Asin bilis goreng,Rempah Aromatik
+411,Ikan Asin bilis goreng,Ikan/Udang/Seafood
+412,Ikan Asin gabus goreng,Garam
+412,Ikan Asin gabus goreng,Minyak Goreng
+412,Ikan Asin gabus goreng,Bawang Putih/Merah
+412,Ikan Asin gabus goreng,Rempah Aromatik
+412,Ikan Asin gabus goreng,Ikan/Udang/Seafood
+413,Ikan Asin japuh goreng,Garam
+413,Ikan Asin japuh goreng,Minyak Goreng
+413,Ikan Asin japuh goreng,Bawang Putih/Merah
+413,Ikan Asin japuh goreng,Rempah Aromatik
+413,Ikan Asin japuh goreng,Ikan/Udang/Seafood
+415,Ikan Asin pari goreng,Garam
+415,Ikan Asin pari goreng,Minyak Goreng
+415,Ikan Asin pari goreng,Bawang Putih/Merah
+415,Ikan Asin pari goreng,Rempah Aromatik
+415,Ikan Asin pari goreng,Ikan/Udang/Seafood
+416,Ikan Asin pepetek goreng,Garam
+416,Ikan Asin pepetek goreng,Minyak Goreng
+416,Ikan Asin pepetek goreng,Bawang Putih/Merah
+416,Ikan Asin pepetek goreng,Rempah Aromatik
+416,Ikan Asin pepetek goreng,Ikan/Udang/Seafood
+417,Ikan Asin sirinding goreng,Garam
+417,Ikan Asin sirinding goreng,Minyak Goreng
+417,Ikan Asin sirinding goreng,Bawang Putih/Merah
+417,Ikan Asin sirinding goreng,Rempah Aromatik
+417,Ikan Asin sirinding goreng,Ikan/Udang/Seafood
+418,Ikan Asin teri goreng,Garam
+418,Ikan Asin teri goreng,Minyak Goreng
+418,Ikan Asin teri goreng,Bawang Putih/Merah
+418,Ikan Asin teri goreng,Rempah Aromatik
+418,Ikan Asin teri goreng,Ikan/Udang/Seafood
+423,Ikan bandeng presto masakan,Garam
+423,Ikan bandeng presto masakan,Minyak Goreng
+423,Ikan bandeng presto masakan,Mentega/Margarin
+423,Ikan bandeng presto masakan,Telur
+423,Ikan bandeng presto masakan,Tepung
+423,Ikan bandeng presto masakan,Bawang Putih/Merah
+423,Ikan bandeng presto masakan,Cabai
+423,Ikan bandeng presto masakan,Daging Ayam
+426,Ikan baung bakar,Garam
+426,Ikan baung bakar,Kecap Manis/Asin
+426,Ikan baung bakar,Bawang Putih/Merah
+426,Ikan baung bakar,Ikan/Udang/Seafood
+430,Ikan Belida bakar,Garam
+430,Ikan Belida bakar,Kecap Manis/Asin
+430,Ikan Belida bakar,Bawang Putih/Merah
+430,Ikan Belida bakar,Ikan/Udang/Seafood
+432,Ikan Belut Segar goreng,Garam
+432,Ikan Belut Segar goreng,Minyak Goreng
+432,Ikan Belut Segar goreng,Bawang Putih/Merah
+432,Ikan Belut Segar goreng,Rempah Aromatik
+432,Ikan Belut Segar goreng,Ikan/Udang/Seafood
+451,Ikan gete goreng,Garam
+451,Ikan gete goreng,Minyak Goreng
+451,Ikan gete goreng,Bawang Putih/Merah
+451,Ikan gete goreng,Rempah Aromatik
+451,Ikan gete goreng,Ikan/Udang/Seafood
+464,Ikan Lais bakar,Garam
+464,Ikan Lais bakar,Kecap Manis/Asin
+464,Ikan Lais bakar,Bawang Putih/Merah
+464,Ikan Lais bakar,Ikan/Udang/Seafood
+468,Ikan Lele goreng,Garam
+468,Ikan Lele goreng,Minyak Goreng
+468,Ikan Lele goreng,Gula/Pemanis
+468,Ikan Lele goreng,Bawang Putih/Merah
+468,Ikan Lele goreng,Cabai
+468,Ikan Lele goreng,Rempah Aromatik
+468,Ikan Lele goreng,Ikan/Udang/Seafood
+468,Ikan Lele goreng,Sayuran Segar
+474,Ikan Mas goreng,Garam
+474,Ikan Mas goreng,Minyak Goreng
+474,Ikan Mas goreng,Bawang Putih/Merah
+474,Ikan Mas goreng,Rempah Aromatik
+474,Ikan Mas goreng,Ikan/Udang/Seafood
+475,Ikan Mas pepes,Garam
+475,Ikan Mas pepes,Penyedap/Kaldu Bubuk
+475,Ikan Mas pepes,Bawang Putih/Merah
+475,Ikan Mas pepes,Cabai
+475,Ikan Mas pepes,Rempah Aromatik
+475,Ikan Mas pepes,Ikan/Udang/Seafood
+477,Ikan Mujair dendeng goreng,Garam
+477,Ikan Mujair dendeng goreng,Minyak Goreng
+477,Ikan Mujair dendeng goreng,Bawang Putih/Merah
+477,Ikan Mujair dendeng goreng,Rempah Aromatik
+477,Ikan Mujair dendeng goreng,Ikan/Udang/Seafood
+479,Ikan Mujair goreng,Garam
+479,Ikan Mujair goreng,Minyak Goreng
+479,Ikan Mujair goreng,Bawang Putih/Merah
+479,Ikan Mujair goreng,Rempah Aromatik
+479,Ikan Mujair goreng,Ikan/Udang/Seafood
+480,Ikan Mujair pepes,Garam
+480,Ikan Mujair pepes,Penyedap/Kaldu Bubuk
+480,Ikan Mujair pepes,Gula/Pemanis
+480,Ikan Mujair pepes,Cabai
+480,Ikan Mujair pepes,Rempah Aromatik
+480,Ikan Mujair pepes,Ikan/Udang/Seafood
+484,Ikan Papuyu bakar,Garam
+484,Ikan Papuyu bakar,Kecap Manis/Asin
+484,Ikan Papuyu bakar,Bawang Putih/Merah
+484,Ikan Papuyu bakar,Ikan/Udang/Seafood
+486,Ikan Patin bakar,Garam
+486,Ikan Patin bakar,Kecap Manis/Asin
+486,Ikan Patin bakar,Minyak Goreng
+486,Ikan Patin bakar,Bawang Putih/Merah
+486,Ikan Patin bakar,Rempah Aromatik
+486,Ikan Patin bakar,Ikan/Udang/Seafood
+526,Intip goreng,Garam
+526,Intip goreng,Minyak Goreng
+526,Intip goreng,Gula/Pemanis
+526,Intip goreng,Bawang Putih/Merah
+548,Jagung Sayur (tumis),Garam
+548,Jagung Sayur (tumis),Minyak Goreng
+548,Jagung Sayur (tumis),Gula/Pemanis
+548,Jagung Sayur (tumis),Bawang Putih/Merah
+548,Jagung Sayur (tumis),Cabai
+548,Jagung Sayur (tumis),Sayuran Segar
+553,Jambal goreng,Garam
+553,Jambal goreng,Minyak Goreng
+553,Jambal goreng,Bawang Putih/Merah
+553,Jambal goreng,Rempah Aromatik
+592,Kacang Belimbing rebus,Tahu/Tempe/Kacang
+595,Kacang Bogor goreng,Garam
+595,Kacang Bogor goreng,Minyak Goreng
+595,Kacang Bogor goreng,Tahu/Tempe/Kacang
+597,Kacang Bogor rebus,Tahu/Tempe/Kacang
+607,Kacang gude rebus,Tahu/Tempe/Kacang
+609,kacang hijau rebus,Tahu/Tempe/Kacang
+614,Kacang Kapri Goreng,Garam
+614,Kacang Kapri Goreng,Minyak Goreng
+614,Kacang Kapri Goreng,Tahu/Tempe/Kacang
+617,Kacang kedelai goreng,Garam
+617,Kacang kedelai goreng,Minyak Goreng
+617,Kacang kedelai goreng,Tahu/Tempe/Kacang
+619,Kacang Kedelai kukus,Tahu/Tempe/Kacang
+620,Kacang kedelai rebus,Tahu/Tempe/Kacang
+634,Kacang mete/biji jambu monyet goreng,Garam
+634,Kacang mete/biji jambu monyet goreng,Minyak Goreng
+634,Kacang mete/biji jambu monyet goreng,Tahu/Tempe/Kacang
+639,Kacang Panjang kukus,Tahu/Tempe/Kacang
+640,Kacang Panjang tumis,Garam
+640,Kacang Panjang tumis,Kecap Manis/Asin
+640,Kacang Panjang tumis,Minyak Goreng
+640,Kacang Panjang tumis,Gula/Pemanis
+640,Kacang Panjang tumis,Bawang Putih/Merah
+640,Kacang Panjang tumis,Cabai
+640,Kacang Panjang tumis,Tahu/Tempe/Kacang
+645,Kacang tanah goreng,Garam
+645,Kacang tanah goreng,Minyak Goreng
+645,Kacang tanah goreng,Tahu/Tempe/Kacang
+648,Kacang Tanah Rebus,Tahu/Tempe/Kacang
+649,Kacang Tanah rebus berkulit,Tahu/Tempe/Kacang
+656,Kacang tolo rebus,Tahu/Tempe/Kacang
+658,Kacang Tunggak rebus,Tahu/Tempe/Kacang
+668,Kalio kikil (tunjang) masakan,Garam
+668,Kalio kikil (tunjang) masakan,Penyedap/Kaldu Bubuk
+668,Kalio kikil (tunjang) masakan,Santan
+668,Kalio kikil (tunjang) masakan,Minyak Goreng
+668,Kalio kikil (tunjang) masakan,Gula/Pemanis
+668,Kalio kikil (tunjang) masakan,Bawang Putih/Merah
+668,Kalio kikil (tunjang) masakan,Cabai
+668,Kalio kikil (tunjang) masakan,Rempah Aromatik
+668,Kalio kikil (tunjang) masakan,Daging Sapi/Kambing
+670,Kalio telur masakan,Garam
+670,Kalio telur masakan,Santan
+670,Kalio telur masakan,Gula/Pemanis
+670,Kalio telur masakan,Telur
+670,Kalio telur masakan,Bawang Putih/Merah
+670,Kalio telur masakan,Cabai
+670,Kalio telur masakan,Rempah Aromatik
+670,Kalio telur masakan,Daging Sapi/Kambing
+670,Kalio telur masakan,Daging Ayam
+670,Kalio telur masakan,Sayuran Segar
+674,Kangkung kukus,Sayuran Segar
+675,Kangkung rebus,Sayuran Segar
+677,Kangkung tumis,Garam
+677,Kangkung tumis,Terasi/Petis/Tauco
+677,Kangkung tumis,Saus/Sambal Kemasan
+677,Kangkung tumis,Minyak Goreng
+677,Kangkung tumis,Bawang Putih/Merah
+677,Kangkung tumis,Cabai
+677,Kangkung tumis,Sayuran Segar
+683,Karedok,Garam
+683,Karedok,Terasi/Petis/Tauco
+683,Karedok,Gula/Pemanis
+683,Karedok,Bawang Putih/Merah
+683,Karedok,Cabai
+683,Karedok,Tahu/Tempe/Kacang
+683,Karedok,Sayuran Segar
+684,Karedok sayur,Garam
+684,Karedok sayur,Terasi/Petis/Tauco
+684,Karedok sayur,Gula/Pemanis
+684,Karedok sayur,Bawang Putih/Merah
+684,Karedok sayur,Cabai
+684,Karedok sayur,Tahu/Tempe/Kacang
+684,Karedok sayur,Sayuran Segar
+704,Kelepon,Garam
+704,Kelepon,Gula/Pemanis
+704,Kelepon,Tepung
+726,Keripik kentang,Garam
+726,Keripik kentang,Minyak Goreng
+729,Keripik singkong,Garam
+729,Keripik singkong,Minyak Goreng
+731,Keripik tempe,Garam
+731,Keripik tempe,Penyedap/Kaldu Bubuk
+731,Keripik tempe,Minyak Goreng
+731,Keripik tempe,Tepung
+731,Keripik tempe,Bawang Putih/Merah
+731,Keripik tempe,Rempah Aromatik
+731,Keripik tempe,Tahu/Tempe/Kacang
+735,Keripik ubi,Garam
+735,Keripik ubi,Minyak Goreng
+737,Kerupuk Aci,Garam
+737,Kerupuk Aci,Minyak Goreng
+737,Kerupuk Aci,Tepung
+737,Kerupuk Aci,Bawang Putih/Merah
+738,Kerupuk cumi goreng,Garam
+738,Kerupuk cumi goreng,Minyak Goreng
+738,Kerupuk cumi goreng,Ikan/Udang/Seafood
+741,Kerupuk kemplang goreng,Garam
+741,Kerupuk kemplang goreng,Minyak Goreng
+745,Kerupuk Melinjo tebal goreng asin,Garam
+745,Kerupuk Melinjo tebal goreng asin,Minyak Goreng
+746,Kerupuk Melinjo tebal goreng manis,Minyak Goreng
+746,Kerupuk Melinjo tebal goreng manis,Gula/Pemanis
+747,Kerupuk Melinjo tipis goreng,Minyak Goreng
+748,Kerupuk mie kuning goreng,Garam
+748,Kerupuk mie kuning goreng,Minyak Goreng
+750,Kerupuk Udang,Garam
+750,Kerupuk Udang,Penyedap/Kaldu Bubuk
+750,Kerupuk Udang,Tepung
+750,Kerupuk Udang,Ikan/Udang/Seafood
+751,Kerupuk Udang berpati,Garam
+751,Kerupuk Udang berpati,Minyak Goreng
+751,Kerupuk Udang berpati,Tepung
+751,Kerupuk Udang berpati,Bawang Putih/Merah
+751,Kerupuk Udang berpati,Ikan/Udang/Seafood
+752,Kerupuk udang goreng,Garam
+752,Kerupuk udang goreng,Minyak Goreng
+752,Kerupuk udang goreng,Ikan/Udang/Seafood
+763,Ketoprak,Garam
+763,Ketoprak,Kecap Manis/Asin
+763,Ketoprak,Gula/Pemanis
+763,Ketoprak,Bawang Putih/Merah
+763,Ketoprak,Cabai
+763,Ketoprak,Tahu/Tempe/Kacang
+763,Ketoprak,Sayuran Segar
+788,Kripik Tempe Goreng,Garam
+788,Kripik Tempe Goreng,Minyak Goreng
+788,Kripik Tempe Goreng,Tepung
+788,Kripik Tempe Goreng,Bawang Putih/Merah
+788,Kripik Tempe Goreng,Rempah Aromatik
+788,Kripik Tempe Goreng,Tahu/Tempe/Kacang
+794,Kue Apem,Garam
+794,Kue Apem,Santan
+794,Kue Apem,Gula/Pemanis
+794,Kue Apem,Tepung
+796,Kue Bugis,Garam
+796,Kue Bugis,Santan
+796,Kue Bugis,Gula/Pemanis
+796,Kue Bugis,Tepung
+800,Kue lumpur,Garam
+800,Kue lumpur,Santan
+800,Kue lumpur,Gula/Pemanis
+800,Kue lumpur,Mentega/Margarin
+800,Kue lumpur,Telur
+800,Kue lumpur,Tepung
+801,Kue mangkok,Garam
+801,Kue mangkok,Santan
+801,Kue mangkok,Gula/Pemanis
+801,Kue mangkok,Tepung
+807,Kue Semprong,Garam
+807,Kue Semprong,Santan
+807,Kue Semprong,Gula/Pemanis
+807,Kue Semprong,Telur
+807,Kue Semprong,Tepung
+808,Kue sus,Garam
+808,Kue sus,Gula/Pemanis
+808,Kue sus,Susu
+808,Kue sus,Mentega/Margarin
+808,Kue sus,Telur
+808,Kue sus,Tepung
+809,Kue Talam,Garam
+809,Kue Talam,Santan
+809,Kue Talam,Gula/Pemanis
+809,Kue Talam,Tepung
+832,Lawar babi masakan,Garam
+832,Lawar babi masakan,Terasi/Petis/Tauco
+832,Lawar babi masakan,Bawang Putih/Merah
+832,Lawar babi masakan,Cabai
+832,Lawar babi masakan,Rempah Aromatik
+832,Lawar babi masakan,Tahu/Tempe/Kacang
+836,Ledre pisang,Garam
+836,Ledre pisang,Santan
+836,Ledre pisang,Gula/Pemanis
+836,Ledre pisang,Telur
+836,Ledre pisang,Tepung
+845,Lemper,Garam
+845,Lemper,Santan
+845,Lemper,Bawang Putih/Merah
+845,Lemper,Rempah Aromatik
+845,Lemper,Daging Ayam
+860,Makaroni,Garam
+860,Makaroni,Penyedap/Kaldu Bubuk
+860,Makaroni,Telur
+860,Makaroni,Cabai
+876,Martabak manis,Garam
+876,Martabak manis,Gula/Pemanis
+876,Martabak manis,Susu
+876,Martabak manis,Keju
+876,Martabak manis,Mentega/Margarin
+876,Martabak manis,Telur
+876,Martabak manis,Tepung
+876,Martabak manis,Tahu/Tempe/Kacang
+877,Martabak india,Garam
+877,Martabak india,Minyak Goreng
+877,Martabak india,Telur
+877,Martabak india,Tepung
+877,Martabak india,Bawang Putih/Merah
+878,Martabak mesir,Garam
+878,Martabak mesir,Kecap Manis/Asin
+878,Martabak mesir,Minyak Goreng
+878,Martabak mesir,Gula/Pemanis
+878,Martabak mesir,Mentega/Margarin
+878,Martabak mesir,Telur
+878,Martabak mesir,Tepung
+878,Martabak mesir,Bawang Putih/Merah
+878,Martabak mesir,Cabai
+878,Martabak mesir,Daging Sapi/Kambing
+878,Martabak mesir,Sayuran Segar
+879,Martabak Telur,Garam
+879,Martabak Telur,Penyedap/Kaldu Bubuk
+879,Martabak Telur,Minyak Goreng
+879,Martabak Telur,Telur
+879,Martabak Telur,Daging Sapi/Kambing
+879,Martabak Telur,Daging Ayam
+892,Mie aceh rebus,Kecap Manis/Asin
+892,Mie aceh rebus,Bawang Putih/Merah
+892,Mie aceh rebus,Cabai
+892,Mie aceh rebus,Rempah Aromatik
+892,Mie aceh rebus,Ikan/Udang/Seafood
+892,Mie aceh rebus,Daging Sapi/Kambing
+892,Mie aceh rebus,Sayuran Segar
+893,Mie ayam,Garam
+893,Mie ayam,Kecap Manis/Asin
+893,Mie ayam,Penyedap/Kaldu Bubuk
+893,Mie ayam,Saus/Sambal Kemasan
+893,Mie ayam,Minyak Goreng
+893,Mie ayam,Telur
+893,Mie ayam,Bawang Putih/Merah
+893,Mie ayam,Rempah Aromatik
+893,Mie ayam,Daging Ayam
+894,Mie bakso,Saus/Sambal Kemasan
+894,Mie bakso,Bawang Putih/Merah
+894,Mie bakso,Daging Sapi/Kambing
+894,Mie bakso,Sayuran Segar
+898,Mie Goreng,Garam
+898,Mie Goreng,Telur
+898,Mie Goreng,Bawang Putih/Merah
+898,Mie Goreng,Cabai
+898,Mie Goreng,Daging Ayam
+900,Mie pangsit basah,Garam
+900,Mie pangsit basah,Kecap Manis/Asin
+900,Mie pangsit basah,Minyak Goreng
+900,Mie pangsit basah,Gula/Pemanis
+900,Mie pangsit basah,Bawang Putih/Merah
+900,Mie pangsit basah,Rempah Aromatik
+900,Mie pangsit basah,Daging Ayam
+900,Mie pangsit basah,Sayuran Segar
+901,Mie Sagu,Garam
+901,Mie Sagu,Kecap Manis/Asin
+901,Mie Sagu,Minyak Goreng
+901,Mie Sagu,Bawang Putih/Merah
+901,Mie Sagu,Cabai
+901,Mie Sagu,Sayuran Segar
+911,Misro,Garam
+911,Misro,Minyak Goreng
+911,Misro,Gula/Pemanis
+914,Mujahir acar kuning masakan,Garam
+914,Mujahir acar kuning masakan,Penyedap/Kaldu Bubuk
+914,Mujahir acar kuning masakan,Bawang Putih/Merah
+914,Mujahir acar kuning masakan,Cabai
+914,Mujahir acar kuning masakan,Rempah Aromatik
+914,Mujahir acar kuning masakan,Ikan/Udang/Seafood
+914,Mujahir acar kuning masakan,Sayuran Segar
+924,Nasi Goreng,Garam
+924,Nasi Goreng,Kecap Manis/Asin
+924,Nasi Goreng,Penyedap/Kaldu Bubuk
+924,Nasi Goreng,Saus/Sambal Kemasan
+924,Nasi Goreng,Telur
+924,Nasi Goreng,Bawang Putih/Merah
+924,Nasi Goreng,Cabai
+924,Nasi Goreng,Daging Sapi/Kambing
+925,Nasi gurih,Garam
+925,Nasi gurih,Santan
+925,Nasi gurih,Rempah Aromatik
+928,Nasi rames,Telur
+928,Nasi rames,Ikan/Udang/Seafood
+928,Nasi rames,Daging Ayam
+928,Nasi rames,Tahu/Tempe/Kacang
+929,Nasi tim,Garam
+929,Nasi tim,Kecap Manis/Asin
+929,Nasi tim,Saus/Sambal Kemasan
+929,Nasi tim,Minyak Goreng
+929,Nasi tim,Gula/Pemanis
+929,Nasi tim,Telur
+929,Nasi tim,Tepung
+929,Nasi tim,Bawang Putih/Merah
+929,Nasi tim,Rempah Aromatik
+929,Nasi tim,Daging Ayam
+930,Nasi Uduk,Garam
+930,Nasi Uduk,Kecap Manis/Asin
+930,Nasi Uduk,Santan
+930,Nasi Uduk,Gula/Pemanis
+930,Nasi Uduk,Bawang Putih/Merah
+930,Nasi Uduk,Cabai
+930,Nasi Uduk,Rempah Aromatik
+930,Nasi Uduk,Tahu/Tempe/Kacang
+937,Oncom Goreng,Garam
+937,Oncom Goreng,Minyak Goreng
+937,Oncom Goreng,Bawang Putih/Merah
+937,Oncom Goreng,Rempah Aromatik
+937,Oncom Goreng,Tahu/Tempe/Kacang
+938,Oncom Hitam Goreng,Garam
+938,Oncom Hitam Goreng,Minyak Goreng
+938,Oncom Hitam Goreng,Bawang Putih/Merah
+938,Oncom Hitam Goreng,Rempah Aromatik
+938,Oncom Hitam Goreng,Tahu/Tempe/Kacang
+939,Oncom Hitam Goreng bertepung,Garam
+939,Oncom Hitam Goreng bertepung,Minyak Goreng
+939,Oncom Hitam Goreng bertepung,Tepung
+939,Oncom Hitam Goreng bertepung,Bawang Putih/Merah
+939,Oncom Hitam Goreng bertepung,Tahu/Tempe/Kacang
+941,Oncom Kacang Tanah pepes,Garam
+941,Oncom Kacang Tanah pepes,Bawang Putih/Merah
+941,Oncom Kacang Tanah pepes,Cabai
+941,Oncom Kacang Tanah pepes,Tahu/Tempe/Kacang
+943,Oncom Merah Goreng,Garam
+943,Oncom Merah Goreng,Minyak Goreng
+943,Oncom Merah Goreng,Bawang Putih/Merah
+943,Oncom Merah Goreng,Rempah Aromatik
+943,Oncom Merah Goreng,Tahu/Tempe/Kacang
+944,Oncom Merah Goreng bertepung,Garam
+944,Oncom Merah Goreng bertepung,Minyak Goreng
+944,Oncom Merah Goreng bertepung,Tepung
+944,Oncom Merah Goreng bertepung,Bawang Putih/Merah
+944,Oncom Merah Goreng bertepung,Tahu/Tempe/Kacang
+946,Oncom pepes,Garam
+946,Oncom pepes,Bawang Putih/Merah
+946,Oncom pepes,Cabai
+946,Oncom pepes,Tahu/Tempe/Kacang
+947,Onde-onde,Garam
+947,Onde-onde,Santan
+947,Onde-onde,Minyak Goreng
+947,Onde-onde,Gula/Pemanis
+947,Onde-onde,Tepung
+947,Onde-onde,Tahu/Tempe/Kacang
+959,Papais,Garam
+959,Papais,Santan
+959,Papais,Gula/Pemanis
+959,Papais,Tepung
+965,Pastel,Garam
+965,Pastel,Penyedap/Kaldu Bubuk
+965,Pastel,Gula/Pemanis
+965,Pastel,Mentega/Margarin
+965,Pastel,Telur
+965,Pastel,Tepung
+965,Pastel,Bawang Putih/Merah
+965,Pastel,Daging Ayam
+965,Pastel,Sayuran Segar
+969,Pelecing kangkung,Garam
+969,Pelecing kangkung,Terasi/Petis/Tauco
+969,Pelecing kangkung,Bawang Putih/Merah
+969,Pelecing kangkung,Cabai
+969,Pelecing kangkung,Tahu/Tempe/Kacang
+969,Pelecing kangkung,Sayuran Segar
+971,Pempek adaan,Garam
+971,Pempek adaan,Minyak Goreng
+971,Pempek adaan,Gula/Pemanis
+971,Pempek adaan,Telur
+971,Pempek adaan,Tepung
+971,Pempek adaan,Bawang Putih/Merah
+971,Pempek adaan,Ikan/Udang/Seafood
+972,Pempek belida,Garam
+972,Pempek belida,Gula/Pemanis
+972,Pempek belida,Tepung
+972,Pempek belida,Bawang Putih/Merah
+972,Pempek belida,Cabai
+972,Pempek belida,Ikan/Udang/Seafood
+973,Pempek kapal selam,Garam
+973,Pempek kapal selam,Terasi/Petis/Tauco
+973,Pempek kapal selam,Gula/Pemanis
+973,Pempek kapal selam,Telur
+973,Pempek kapal selam,Ikan/Udang/Seafood
+973,Pempek kapal selam,Daging Ayam
+973,Pempek kapal selam,Sayuran Segar
+974,Pempek kelesan,Garam
+974,Pempek kelesan,Penyedap/Kaldu Bubuk
+974,Pempek kelesan,Gula/Pemanis
+974,Pempek kelesan,Telur
+974,Pempek kelesan,Tepung
+974,Pempek kelesan,Bawang Putih/Merah
+974,Pempek kelesan,Cabai
+974,Pempek kelesan,Ikan/Udang/Seafood
+975,Pempek kulit,Garam
+975,Pempek kulit,Penyedap/Kaldu Bubuk
+975,Pempek kulit,Santan
+975,Pempek kulit,Gula/Pemanis
+975,Pempek kulit,Tepung
+975,Pempek kulit,Bawang Putih/Merah
+975,Pempek kulit,Ikan/Udang/Seafood
+976,Pempek tenggiri,Garam
+976,Pempek tenggiri,Penyedap/Kaldu Bubuk
+976,Pempek tenggiri,Gula/Pemanis
+976,Pempek tenggiri,Telur
+976,Pempek tenggiri,Tepung
+976,Pempek tenggiri,Bawang Putih/Merah
+976,Pempek tenggiri,Cabai
+976,Pempek tenggiri,Ikan/Udang/Seafood
+980,Pepaya lodeh,Garam
+980,Pepaya lodeh,Terasi/Petis/Tauco
+980,Pepaya lodeh,Santan
+980,Pepaya lodeh,Gula/Pemanis
+980,Pepaya lodeh,Bawang Putih/Merah
+980,Pepaya lodeh,Cabai
+980,Pepaya lodeh,Rempah Aromatik
+988,Petis Udang,Garam
+988,Petis Udang,Kecap Manis/Asin
+988,Petis Udang,Terasi/Petis/Tauco
+988,Petis Udang,Gula/Pemanis
+988,Petis Udang,Ikan/Udang/Seafood
+989,Petis udang kering,Garam
+989,Petis udang kering,Kecap Manis/Asin
+989,Petis udang kering,Terasi/Petis/Tauco
+989,Petis udang kering,Gula/Pemanis
+989,Petis udang kering,Ikan/Udang/Seafood
+1002,Pisang Goreng,Garam
+1002,Pisang Goreng,Minyak Goreng
+1002,Pisang Goreng,Gula/Pemanis
+1002,Pisang Goreng,Tepung
+1016,Pisang Siam goreng,Garam
+1016,Pisang Siam goreng,Minyak Goreng
+1021,Punai daging goreng,Garam
+1021,Punai daging goreng,Minyak Goreng
+1021,Punai daging goreng,Bawang Putih/Merah
+1021,Punai daging goreng,Rempah Aromatik
+1037,Rawon masakan,Garam
+1037,Rawon masakan,Bawang Putih/Merah
+1037,Rawon masakan,Rempah Aromatik
+1037,Rawon masakan,Daging Sapi/Kambing
+1045,Rendang sapi masakan,Garam
+1045,Rendang sapi masakan,Penyedap/Kaldu Bubuk
+1045,Rendang sapi masakan,Gula/Pemanis
+1045,Rendang sapi masakan,Bawang Putih/Merah
+1045,Rendang sapi masakan,Cabai
+1045,Rendang sapi masakan,Rempah Aromatik
+1045,Rendang sapi masakan,Daging Sapi/Kambing
+1046,Renggi goreng,Garam
+1046,Renggi goreng,Minyak Goreng
+1046,Renggi goreng,Bawang Putih/Merah
+1046,Renggi goreng,Rempah Aromatik
+1048,Risoles,Garam
+1048,Risoles,Minyak Goreng
+1048,Risoles,Telur
+1048,Risoles,Tepung
+1048,Risoles,Bawang Putih/Merah
+1048,Risoles,Daging Ayam
+1048,Risoles,Sayuran Segar
+1053,Rujak cingur,Garam
+1053,Rujak cingur,Terasi/Petis/Tauco
+1053,Rujak cingur,Gula/Pemanis
+1053,Rujak cingur,Cabai
+1053,Rujak cingur,Ikan/Udang/Seafood
+1053,Rujak cingur,Daging Sapi/Kambing
+1053,Rujak cingur,Tahu/Tempe/Kacang
+1053,Rujak cingur,Sayuran Segar
+1077,Sapi abon,Garam
+1077,Sapi abon,Santan
+1077,Sapi abon,Gula/Pemanis
+1077,Sapi abon,Bawang Putih/Merah
+1077,Sapi abon,Rempah Aromatik
+1077,Sapi abon,Daging Sapi/Kambing
+1094,Sapi paru goreng,Santan
+1094,Sapi paru goreng,Bawang Putih/Merah
+1094,Sapi paru goreng,Rempah Aromatik
+1094,Sapi paru goreng,Daging Sapi/Kambing
+1100,Sate Bandeng,Garam
+1100,Sate Bandeng,Gula/Pemanis
+1100,Sate Bandeng,Telur
+1100,Sate Bandeng,Bawang Putih/Merah
+1100,Sate Bandeng,Cabai
+1100,Sate Bandeng,Rempah Aromatik
+1100,Sate Bandeng,Ikan/Udang/Seafood
+1100,Sate Bandeng,Daging Ayam
+1101,Sate Kulit,Garam
+1101,Sate Kulit,Kecap Manis/Asin
+1101,Sate Kulit,Minyak Goreng
+1101,Sate Kulit,Gula/Pemanis
+1101,Sate Kulit,Bawang Putih/Merah
+1101,Sate Kulit,Rempah Aromatik
+1101,Sate Kulit,Daging Ayam
+1104,Sate Usus,Garam
+1104,Sate Usus,Kecap Manis/Asin
+1104,Sate Usus,Minyak Goreng
+1104,Sate Usus,Gula/Pemanis
+1104,Sate Usus,Bawang Putih/Merah
+1104,Sate Usus,Rempah Aromatik
+1104,Sate Usus,Daging Ayam
+1113,Sayur asem,Garam
+1113,Sayur asem,Terasi/Petis/Tauco
+1113,Sayur asem,Gula/Pemanis
+1113,Sayur asem,Bawang Putih/Merah
+1113,Sayur asem,Cabai
+1113,Sayur asem,Rempah Aromatik
+1113,Sayur asem,Tahu/Tempe/Kacang
+1113,Sayur asem,Sayuran Segar
+1120,Sayur sop,Garam
+1120,Sayur sop,Minyak Goreng
+1120,Sayur sop,Bawang Putih/Merah
+1120,Sayur sop,Sayuran Segar
+1128,Semur Jengkol,Garam
+1128,Semur Jengkol,Kecap Manis/Asin
+1128,Semur Jengkol,Minyak Goreng
+1128,Semur Jengkol,Gula/Pemanis
+1128,Semur Jengkol,Bawang Putih/Merah
+1128,Semur Jengkol,Cabai
+1128,Semur Jengkol,Rempah Aromatik
+1135,Shabu-shabu,Saus/Sambal Kemasan
+1135,Shabu-shabu,Daging Sapi/Kambing
+1135,Shabu-shabu,Tahu/Tempe/Kacang
+1135,Shabu-shabu,Sayuran Segar
+1136,Sie reuboh masakan,Garam
+1136,Sie reuboh masakan,Bawang Putih/Merah
+1136,Sie reuboh masakan,Cabai
+1136,Sie reuboh masakan,Rempah Aromatik
+1136,Sie reuboh masakan,Daging Sapi/Kambing
+1138,Singkong Goreng,Garam
+1138,Singkong Goreng,Minyak Goreng
+1141,Siomay,Garam
+1141,Siomay,Penyedap/Kaldu Bubuk
+1141,Siomay,Gula/Pemanis
+1141,Siomay,Telur
+1141,Siomay,Tepung
+1141,Siomay,Bawang Putih/Merah
+1141,Siomay,Daging Ayam
+1141,Siomay,Sayuran Segar
+1144,Sop buntut masakan,Kecap Manis/Asin
+1144,Sop buntut masakan,Bawang Putih/Merah
+1144,Sop buntut masakan,Rempah Aromatik
+1144,Sop buntut masakan,Daging Sapi/Kambing
+1144,Sop buntut masakan,Sayuran Segar
+1145,Sop daging sapi masakan,Garam
+1145,Sop daging sapi masakan,Gula/Pemanis
+1145,Sop daging sapi masakan,Bawang Putih/Merah
+1145,Sop daging sapi masakan,Rempah Aromatik
+1145,Sop daging sapi masakan,Daging Sapi/Kambing
+1145,Sop daging sapi masakan,Sayuran Segar
+1146,Sop kaki sapi masakan,Garam
+1146,Sop kaki sapi masakan,Gula/Pemanis
+1146,Sop kaki sapi masakan,Bawang Putih/Merah
+1146,Sop kaki sapi masakan,Rempah Aromatik
+1146,Sop kaki sapi masakan,Daging Sapi/Kambing
+1146,Sop kaki sapi masakan,Sayuran Segar
+1147,Sop kambing masakan,Garam
+1147,Sop kambing masakan,Bawang Putih/Merah
+1147,Sop kambing masakan,Daging Sapi/Kambing
+1147,Sop kambing masakan,Sayuran Segar
+1148,Sop konro masakan,Garam
+1148,Sop konro masakan,Bawang Putih/Merah
+1148,Sop konro masakan,Rempah Aromatik
+1148,Sop konro masakan,Daging Sapi/Kambing
+1149,Sop Kool,Garam
+1149,Sop Kool,Minyak Goreng
+1149,Sop Kool,Bawang Putih/Merah
+1149,Sop Kool,Sayuran Segar
+1150,Sop Kool dan Wortel,Garam
+1150,Sop Kool dan Wortel,Minyak Goreng
+1150,Sop Kool dan Wortel,Bawang Putih/Merah
+1150,Sop Kool dan Wortel,Sayuran Segar
+1151,Sop saudara masakan,Telur
+1151,Sop saudara masakan,Bawang Putih/Merah
+1151,Sop saudara masakan,Rempah Aromatik
+1151,Sop saudara masakan,Daging Sapi/Kambing
+1151,Sop saudara masakan,Sayuran Segar
+1152,Soto bandung masakan,Garam
+1152,Soto bandung masakan,Penyedap/Kaldu Bubuk
+1152,Soto bandung masakan,Bawang Putih/Merah
+1152,Soto bandung masakan,Rempah Aromatik
+1152,Soto bandung masakan,Daging Sapi/Kambing
+1152,Soto bandung masakan,Tahu/Tempe/Kacang
+1153,Soto banjar masakan,Garam
+1153,Soto banjar masakan,Telur
+1153,Soto banjar masakan,Bawang Putih/Merah
+1153,Soto banjar masakan,Cabai
+1153,Soto banjar masakan,Rempah Aromatik
+1153,Soto banjar masakan,Daging Ayam
+1154,Soto betawi masakan,Garam
+1154,Soto betawi masakan,Kecap Manis/Asin
+1154,Soto betawi masakan,Penyedap/Kaldu Bubuk
+1154,Soto betawi masakan,Susu
+1154,Soto betawi masakan,Bawang Putih/Merah
+1154,Soto betawi masakan,Cabai
+1154,Soto betawi masakan,Rempah Aromatik
+1154,Soto betawi masakan,Daging Sapi/Kambing
+1154,Soto betawi masakan,Sayuran Segar
+1155,Soto dengan Daging,Garam
+1155,Soto dengan Daging,Bawang Putih/Merah
+1155,Soto dengan Daging,Rempah Aromatik
+1155,Soto dengan Daging,Daging Sapi/Kambing
+1155,Soto dengan Daging,Sayuran Segar
+1156,Soto jeroan masakan,Garam
+1156,Soto jeroan masakan,Bawang Putih/Merah
+1156,Soto jeroan masakan,Rempah Aromatik
+1156,Soto jeroan masakan,Daging Sapi/Kambing
+1156,Soto jeroan masakan,Sayuran Segar
+1157,Soto kudus masakan,Garam
+1157,Soto kudus masakan,Kecap Manis/Asin
+1157,Soto kudus masakan,Gula/Pemanis
+1157,Soto kudus masakan,Bawang Putih/Merah
+1157,Soto kudus masakan,Cabai
+1157,Soto kudus masakan,Rempah Aromatik
+1157,Soto kudus masakan,Daging Ayam
+1157,Soto kudus masakan,Sayuran Segar
+1158,Soto madura masakan,Garam
+1158,Soto madura masakan,Telur
+1158,Soto madura masakan,Bawang Putih/Merah
+1158,Soto madura masakan,Rempah Aromatik
+1158,Soto madura masakan,Ikan/Udang/Seafood
+1158,Soto madura masakan,Daging Ayam
+1158,Soto madura masakan,Sayuran Segar
+1159,Soto padang masakan,Garam
+1159,Soto padang masakan,Bawang Putih/Merah
+1159,Soto padang masakan,Cabai
+1159,Soto padang masakan,Rempah Aromatik
+1159,Soto padang masakan,Daging Sapi/Kambing
+1160,Soto pekalongan masakan,Garam
+1160,Soto pekalongan masakan,Kecap Manis/Asin
+1160,Soto pekalongan masakan,Terasi/Petis/Tauco
+1160,Soto pekalongan masakan,Bawang Putih/Merah
+1160,Soto pekalongan masakan,Cabai
+1160,Soto pekalongan masakan,Rempah Aromatik
+1160,Soto pekalongan masakan,Daging Sapi/Kambing
+1160,Soto pekalongan masakan,Sayuran Segar
+1163,Soto sulung masakan,Garam
+1163,Soto sulung masakan,Kecap Manis/Asin
+1163,Soto sulung masakan,Minyak Goreng
+1163,Soto sulung masakan,Telur
+1163,Soto sulung masakan,Bawang Putih/Merah
+1163,Soto sulung masakan,Rempah Aromatik
+1163,Soto sulung masakan,Daging Sapi/Kambing
+1164,Soto tanpa Daging,Garam
+1164,Soto tanpa Daging,Minyak Goreng
+1164,Soto tanpa Daging,Bawang Putih/Merah
+1164,Soto tanpa Daging,Rempah Aromatik
+1164,Soto tanpa Daging,Sayuran Segar
+1165,Spaghetti,Garam
+1165,Spaghetti,Saus/Sambal Kemasan
+1165,Spaghetti,Minyak Goreng
+1165,Spaghetti,Gula/Pemanis
+1165,Spaghetti,Mentega/Margarin
+1165,Spaghetti,Bawang Putih/Merah
+1165,Spaghetti,Daging Sapi/Kambing
+1165,Spaghetti,Sayuran Segar
+1167,Sukiyaki masakan,Garam
+1167,Sukiyaki masakan,Kecap Manis/Asin
+1167,Sukiyaki masakan,Saus/Sambal Kemasan
+1167,Sukiyaki masakan,Gula/Pemanis
+1167,Sukiyaki masakan,Bawang Putih/Merah
+1167,Sukiyaki masakan,Tahu/Tempe/Kacang
+1187,Tahu goreng,Garam
+1187,Tahu goreng,Tepung
+1187,Tahu goreng,Bawang Putih/Merah
+1187,Tahu goreng,Cabai
+1187,Tahu goreng,Rempah Aromatik
+1187,Tahu goreng,Tahu/Tempe/Kacang
+1188,Tahu telur,Garam
+1188,Tahu telur,Penyedap/Kaldu Bubuk
+1188,Tahu telur,Minyak Goreng
+1188,Tahu telur,Telur
+1188,Tahu telur,Tahu/Tempe/Kacang
+1188,Tahu telur,Sayuran Segar
+1196,Taoge goreng,Garam
+1196,Taoge goreng,Minyak Goreng
+1196,Taoge goreng,Bawang Putih/Merah
+1196,Taoge goreng,Cabai
+1214,Tekwan,Garam
+1214,Tekwan,Gula/Pemanis
+1214,Tekwan,Telur
+1214,Tekwan,Tepung
+1214,Tekwan,Bawang Putih/Merah
+1214,Tekwan,Ikan/Udang/Seafood
+1218,Telur Ayam ceplok,Garam
+1218,Telur Ayam ceplok,Minyak Goreng
+1218,Telur Ayam ceplok,Telur
+1219,Telur Ayam dadar,Garam
+1219,Telur Ayam dadar,Penyedap/Kaldu Bubuk
+1219,Telur Ayam dadar,Telur
+1219,Telur Ayam dadar,Tepung
+1219,Telur Ayam dadar,Bawang Putih/Merah
+1219,Telur Ayam dadar,Cabai
+1219,Telur Ayam dadar,Daging Ayam
+1224,Telur Bebek ceplok,Garam
+1224,Telur Bebek ceplok,Minyak Goreng
+1224,Telur Bebek ceplok,Telur
+1225,Telur Bebek dadar,Garam
+1225,Telur Bebek dadar,Minyak Goreng
+1225,Telur Bebek dadar,Telur
+1225,Telur Bebek dadar,Bawang Putih/Merah
+1225,Telur Bebek dadar,Cabai
+1232,Tempe Gembus,Garam
+1232,Tempe Gembus,Kecap Manis/Asin
+1232,Tempe Gembus,Saus/Sambal Kemasan
+1232,Tempe Gembus,Gula/Pemanis
+1232,Tempe Gembus,Bawang Putih/Merah
+1232,Tempe Gembus,Cabai
+1232,Tempe Gembus,Rempah Aromatik
+1232,Tempe Gembus,Tahu/Tempe/Kacang
+1232,Tempe Gembus,Sayuran Segar
+1234,Tempe Goreng,Garam
+1234,Tempe Goreng,Penyedap/Kaldu Bubuk
+1234,Tempe Goreng,Minyak Goreng
+1234,Tempe Goreng,Tepung
+1234,Tempe Goreng,Bawang Putih/Merah
+1234,Tempe Goreng,Tahu/Tempe/Kacang
+1238,Tempe kedelai murni goreng,Garam
+1238,Tempe kedelai murni goreng,Minyak Goreng
+1238,Tempe kedelai murni goreng,Bawang Putih/Merah
+1238,Tempe kedelai murni goreng,Rempah Aromatik
+1238,Tempe kedelai murni goreng,Tahu/Tempe/Kacang
+1244,Tempe pasar goreng,Garam
+1244,Tempe pasar goreng,Minyak Goreng
+1244,Tempe pasar goreng,Bawang Putih/Merah
+1244,Tempe pasar goreng,Rempah Aromatik
+1244,Tempe pasar goreng,Tahu/Tempe/Kacang
+1245,Tempe Sayur,Garam
+1245,Tempe Sayur,Kecap Manis/Asin
+1245,Tempe Sayur,Saus/Sambal Kemasan
+1245,Tempe Sayur,Gula/Pemanis
+1245,Tempe Sayur,Bawang Putih/Merah
+1245,Tempe Sayur,Cabai
+1245,Tempe Sayur,Rempah Aromatik
+1245,Tempe Sayur,Tahu/Tempe/Kacang
+1245,Tempe Sayur,Sayuran Segar
+1277,Teri balado masakan,Garam
+1277,Teri balado masakan,Penyedap/Kaldu Bubuk
+1277,Teri balado masakan,Minyak Goreng
+1277,Teri balado masakan,Gula/Pemanis
+1277,Teri balado masakan,Telur
+1277,Teri balado masakan,Bawang Putih/Merah
+1277,Teri balado masakan,Cabai
+1277,Teri balado masakan,Ikan/Udang/Seafood
+1277,Teri balado masakan,Daging Ayam
+1291,Tim (nasi tim),Garam
+1291,Tim (nasi tim),Kecap Manis/Asin
+1291,Tim (nasi tim),Saus/Sambal Kemasan
+1291,Tim (nasi tim),Minyak Goreng
+1291,Tim (nasi tim),Gula/Pemanis
+1291,Tim (nasi tim),Telur
+1291,Tim (nasi tim),Tepung
+1291,Tim (nasi tim),Bawang Putih/Merah
+1291,Tim (nasi tim),Rempah Aromatik
+1291,Tim (nasi tim),Daging Ayam
+1294,Tipa-tipa,Garam
+1294,Tipa-tipa,Gula/Pemanis
+1298,Toge Goreng,Garam
+1298,Toge Goreng,Kecap Manis/Asin
+1298,Toge Goreng,Penyedap/Kaldu Bubuk
+1298,Toge Goreng,Terasi/Petis/Tauco
+1298,Toge Goreng,Minyak Goreng
+1298,Toge Goreng,Gula/Pemanis
+1298,Toge Goreng,Bawang Putih/Merah
+1298,Toge Goreng,Cabai
+1298,Toge Goreng,Tahu/Tempe/Kacang
+1298,Toge Goreng,Sayuran Segar
+1307,Tumis bandeng,Garam
+1307,Tumis bandeng,Minyak Goreng
+1307,Tumis bandeng,Bawang Putih/Merah
+1307,Tumis bandeng,Cabai
+1308,Tumis bayam bersantan,Garam
+1308,Tumis bayam bersantan,Santan
+1308,Tumis bayam bersantan,Minyak Goreng
+1308,Tumis bayam bersantan,Bawang Putih/Merah
+1308,Tumis bayam bersantan,Cabai
+1308,Tumis bayam bersantan,Sayuran Segar
+1310,Ubi Jalar Goreng,Garam
+1310,Ubi Jalar Goreng,Minyak Goreng
+1343,Wortel kukus,Sayuran Segar
+1344,Wortel rebus,Sayuran Segar

@@ -1,0 +1,4 @@
+# Dependensi opsional untuk loader langsung ke server Neo4j (load_and_verify_neo4j.py).
+# Catatan: `code/python/build_clean_dataset.py` berjalan 100% dengan Python Standard Library
+# (tidak membutuhkan paket eksternal apa pun).
+neo4j>=5.20.0

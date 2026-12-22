@@ -1,0 +1,22 @@
+nama,name,is_natrium_tinggi,is_laktosa,is_lemak_jenuh,is_pemanis
+Garam,Garam,true,false,false,false
+Kecap Manis/Asin,Kecap Manis/Asin,true,false,false,false
+Penyedap/Kaldu Bubuk,Penyedap/Kaldu Bubuk,true,false,false,false
+Terasi/Petis/Tauco,Terasi/Petis/Tauco,true,false,false,false
+Saus/Sambal Kemasan,Saus/Sambal Kemasan,true,false,false,false
+Santan,Santan,false,false,true,false
+Minyak Goreng,Minyak Goreng,false,false,true,false
+Gula/Pemanis,Gula/Pemanis,false,false,false,true
+Susu,Susu,false,true,false,false
+Keju,Keju,true,true,true,false
+Mentega/Margarin,Mentega/Margarin,false,false,true,false
+Telur,Telur,false,false,true,false
+Tepung,Tepung,false,false,false,false
+Bawang Putih/Merah,Bawang Putih/Merah,false,false,false,false
+Cabai,Cabai,false,false,false,false
+Rempah Aromatik,Rempah Aromatik,false,false,false,false
+Ikan/Udang/Seafood,Ikan/Udang/Seafood,false,false,false,false
+Daging Sapi/Kambing,Daging Sapi/Kambing,false,false,true,false
+Daging Ayam,Daging Ayam,false,false,false,false
+Tahu/Tempe/Kacang,Tahu/Tempe/Kacang,false,false,false,false
+Sayuran Segar,Sayuran Segar,false,false,false,false

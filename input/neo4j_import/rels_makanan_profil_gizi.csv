@@ -1,0 +1,2727 @@
+id_makanan,profil_gizi,bobot
+1,Padat Energi,0.9
+2,Tinggi Protein,0.95
+2,Padat Energi,0.9
+3,Rendah Kalori,0.95
+3,Rendah Lemak,0.85
+4,Rendah Kalori,0.95
+4,Rendah Lemak,0.85
+5,Rendah Kalori,0.95
+5,Rendah Lemak,0.85
+5,Kaya Vitamin C,0.9
+7,Rendah Kalori,0.95
+7,Rendah Lemak,0.85
+8,Tinggi Protein,0.95
+8,Padat Energi,0.9
+8,Tinggi Karbohidrat Kompleks,0.85
+8,Kaya Zat Besi,0.95
+9,Rendah Kalori,0.95
+9,Rendah Lemak,0.85
+10,Rendah Kalori,0.95
+10,Rendah Lemak,0.85
+11,Tinggi Protein,0.95
+12,Tinggi Protein,0.95
+12,Kaya Zat Besi,0.95
+13,Tinggi Protein,0.95
+13,Kaya Zat Besi,0.95
+14,Rendah Kalori,0.95
+14,Rendah Lemak,0.85
+14,Kaya Zat Besi,0.95
+14,Kaya Vitamin C,0.9
+15,Rendah Kalori,0.95
+15,Rendah Lemak,0.85
+16,Rendah Kalori,0.95
+16,Rendah Lemak,0.85
+17,Tinggi Protein,0.95
+17,Padat Energi,0.9
+18,Kaya Zat Besi,0.95
+19,Rendah Kalori,0.95
+19,Rendah Lemak,0.85
+20,Rendah Kalori,0.95
+20,Rendah Lemak,0.85
+21,Rendah Kalori,0.95
+21,Rendah Lemak,0.85
+23,Rendah Kalori,0.95
+23,Rendah Lemak,0.85
+25,Rendah Kalori,0.95
+25,Rendah Lemak,0.85
+25,Kaya Zat Besi,0.95
+26,Rendah Lemak,0.85
+26,Tinggi Gula / Kalori Kosong,0.95
+27,Rendah Lemak,0.85
+27,Kaya Zat Besi,0.95
+28,Rendah Lemak,0.85
+28,Tinggi Gula / Kalori Kosong,0.95
+28,Kaya Zat Besi,0.95
+29,Rendah Kalori,0.95
+29,Rendah Lemak,0.85
+30,Tinggi Protein,0.95
+30,Padat Energi,0.9
+31,Tinggi Protein,0.95
+31,Padat Energi,0.9
+31,Kaya Zat Besi,0.95
+32,Tinggi Protein,0.95
+32,Padat Energi,0.9
+32,Kaya Zat Besi,0.95
+33,Rendah Kalori,0.95
+33,Rendah Lemak,0.85
+34,Tinggi Protein,0.95
+34,Padat Energi,0.9
+34,Kaya Zat Besi,0.95
+35,Tinggi Protein,0.95
+35,Padat Energi,0.9
+35,Kaya Zat Besi,0.95
+36,Tinggi Protein,0.95
+36,Padat Energi,0.9
+36,Kaya Zat Besi,0.95
+37,Tinggi Protein,0.95
+37,Padat Energi,0.9
+37,Kaya Zat Besi,0.95
+38,Tinggi Protein,0.95
+38,Padat Energi,0.9
+38,Kaya Zat Besi,0.95
+39,Tinggi Protein,0.95
+39,Padat Energi,0.9
+39,Kaya Zat Besi,0.95
+40,Tinggi Protein,0.95
+40,Padat Energi,0.9
+40,Kaya Zat Besi,0.95
+41,Tinggi Protein,0.95
+41,Kaya Zat Besi,0.95
+42,Tinggi Protein,0.95
+42,Kaya Zat Besi,0.95
+43,Tinggi Protein,0.95
+43,Padat Energi,0.9
+43,Kaya Zat Besi,0.95
+44,Tinggi Protein,0.95
+44,Kaya Zat Besi,0.95
+45,Tinggi Protein,0.95
+45,Padat Energi,0.9
+45,Kaya Zat Besi,0.95
+46,Tinggi Protein,0.95
+46,Padat Energi,0.9
+46,Kaya Zat Besi,0.95
+47,Tinggi Protein,0.95
+47,Padat Energi,0.9
+48,Tinggi Protein,0.95
+48,Padat Energi,0.9
+48,Kaya Zat Besi,0.95
+49,Tinggi Protein,0.95
+49,Rendah Kalori,0.95
+50,Padat Energi,0.9
+51,Padat Energi,0.9
+52,Tinggi Protein,0.95
+52,Rendah Kalori,0.95
+52,Kaya Zat Besi,0.95
+53,Tinggi Protein,0.95
+53,Kaya Zat Besi,0.95
+53,Kaya Vitamin C,0.9
+54,Tinggi Protein,0.95
+54,Padat Energi,0.9
+55,Rendah Kalori,0.95
+55,Rendah Lemak,0.85
+57,Tinggi Gula / Kalori Kosong,0.95
+60,Kaya Zat Besi,0.95
+61,Tinggi Gula / Kalori Kosong,0.95
+61,Kaya Zat Besi,0.95
+63,Padat Energi,0.9
+63,Kaya Zat Besi,0.95
+64,Rendah Kalori,0.95
+64,Rendah Lemak,0.85
+65,Rendah Kalori,0.95
+65,Rendah Lemak,0.85
+65,Kaya Vitamin C,0.9
+66,Padat Energi,0.9
+66,Kaya Zat Besi,0.95
+67,Rendah Kalori,0.95
+67,Rendah Lemak,0.85
+68,Rendah Lemak,0.85
+71,Rendah Kalori,0.95
+71,Rendah Lemak,0.85
+72,Rendah Kalori,0.95
+72,Rendah Lemak,0.85
+73,Rendah Kalori,0.95
+73,Rendah Lemak,0.85
+74,Rendah Kalori,0.95
+74,Rendah Lemak,0.85
+75,Rendah Kalori,0.95
+75,Rendah Lemak,0.85
+76,Rendah Lemak,0.85
+76,Tinggi Karbohidrat Kompleks,0.85
+77,Rendah Kalori,0.95
+77,Rendah Lemak,0.85
+78,Rendah Kalori,0.95
+78,Rendah Lemak,0.85
+79,Rendah Kalori,0.95
+79,Rendah Lemak,0.85
+80,Rendah Kalori,0.95
+80,Rendah Lemak,0.85
+80,Kaya Zat Besi,0.95
+80,Kaya Vitamin C,0.9
+81,Rendah Kalori,0.95
+81,Rendah Lemak,0.85
+82,Rendah Kalori,0.95
+82,Rendah Lemak,0.85
+82,Kaya Zat Besi,0.95
+82,Kaya Vitamin C,0.9
+83,Rendah Kalori,0.95
+83,Rendah Lemak,0.85
+83,Kaya Vitamin C,0.9
+84,Rendah Kalori,0.95
+84,Rendah Lemak,0.85
+86,Rendah Kalori,0.95
+86,Kaya Vitamin C,0.9
+87,Tinggi Protein,0.95
+87,Padat Energi,0.9
+88,Padat Energi,0.9
+88,Kaya Zat Besi,0.95
+89,Tinggi Protein,0.95
+89,Padat Energi,0.9
+89,Kaya Zat Besi,0.95
+90,Kaya Zat Besi,0.95
+91,Padat Energi,0.9
+91,Kaya Zat Besi,0.95
+93,Rendah Lemak,0.85
+94,Rendah Kalori,0.95
+94,Kaya Zat Besi,0.95
+95,Rendah Kalori,0.95
+95,Rendah Lemak,0.85
+95,Kaya Zat Besi,0.95
+96,Tinggi Protein,0.95
+96,Kaya Zat Besi,0.95
+97,Rendah Kalori,0.95
+97,Rendah Lemak,0.85
+97,Kaya Vitamin C,0.9
+98,Rendah Lemak,0.85
+98,Tinggi Karbohidrat Kompleks,0.85
+99,Tinggi Protein,0.95
+99,Padat Energi,0.9
+99,Kaya Zat Besi,0.95
+100,Rendah Kalori,0.95
+100,Rendah Lemak,0.85
+101,Rendah Kalori,0.95
+101,Rendah Lemak,0.85
+102,Rendah Kalori,0.95
+102,Rendah Lemak,0.85
+103,Rendah Kalori,0.95
+103,Rendah Lemak,0.85
+104,Rendah Kalori,0.95
+104,Rendah Lemak,0.85
+104,Kaya Vitamin C,0.9
+105,Rendah Lemak,0.85
+105,Tinggi Karbohidrat Kompleks,0.85
+105,Kaya Zat Besi,0.95
+106,Rendah Lemak,0.85
+106,Tinggi Karbohidrat Kompleks,0.85
+106,Kaya Zat Besi,0.95
+107,Rendah Lemak,0.85
+107,Tinggi Karbohidrat Kompleks,0.85
+108,Rendah Lemak,0.85
+108,Tinggi Karbohidrat Kompleks,0.85
+109,Padat Energi,0.9
+109,Rendah Lemak,0.85
+109,Tinggi Karbohidrat Kompleks,0.85
+110,Padat Energi,0.9
+110,Rendah Lemak,0.85
+110,Tinggi Karbohidrat Kompleks,0.85
+111,Padat Energi,0.9
+111,Rendah Lemak,0.85
+111,Tinggi Karbohidrat Kompleks,0.85
+112,Padat Energi,0.9
+112,Rendah Lemak,0.85
+112,Tinggi Karbohidrat Kompleks,0.85
+113,Rendah Lemak,0.85
+113,Tinggi Karbohidrat Kompleks,0.85
+114,Rendah Lemak,0.85
+114,Tinggi Karbohidrat Kompleks,0.85
+115,Rendah Lemak,0.85
+115,Tinggi Karbohidrat Kompleks,0.85
+116,Rendah Lemak,0.85
+116,Tinggi Karbohidrat Kompleks,0.85
+117,Rendah Lemak,0.85
+117,Tinggi Karbohidrat Kompleks,0.85
+118,Padat Energi,0.9
+118,Rendah Lemak,0.85
+118,Tinggi Karbohidrat Kompleks,0.85
+118,Kaya Zat Besi,0.95
+119,Padat Energi,0.9
+119,Rendah Lemak,0.85
+119,Tinggi Karbohidrat Kompleks,0.85
+119,Kaya Zat Besi,0.95
+120,Rendah Lemak,0.85
+120,Tinggi Karbohidrat Kompleks,0.85
+121,Rendah Lemak,0.85
+121,Tinggi Karbohidrat Kompleks,0.85
+122,Rendah Lemak,0.85
+122,Tinggi Karbohidrat Kompleks,0.85
+123,Rendah Lemak,0.85
+123,Tinggi Karbohidrat Kompleks,0.85
+123,Kaya Zat Besi,0.95
+124,Rendah Lemak,0.85
+124,Tinggi Karbohidrat Kompleks,0.85
+124,Kaya Zat Besi,0.95
+125,Tinggi Karbohidrat Kompleks,0.85
+126,Tinggi Karbohidrat Kompleks,0.85
+127,Tinggi Karbohidrat Kompleks,0.85
+127,Kaya Zat Besi,0.95
+128,Rendah Lemak,0.85
+128,Tinggi Karbohidrat Kompleks,0.85
+129,Rendah Lemak,0.85
+129,Tinggi Karbohidrat Kompleks,0.85
+130,Rendah Lemak,0.85
+130,Tinggi Karbohidrat Kompleks,0.85
+131,Rendah Lemak,0.85
+131,Tinggi Karbohidrat Kompleks,0.85
+132,Rendah Lemak,0.85
+132,Tinggi Karbohidrat Kompleks,0.85
+133,Rendah Lemak,0.85
+133,Kaya Zat Besi,0.95
+134,Rendah Lemak,0.85
+134,Tinggi Karbohidrat Kompleks,0.85
+135,Rendah Lemak,0.85
+135,Tinggi Karbohidrat Kompleks,0.85
+135,Kaya Zat Besi,0.95
+136,Tinggi Protein,0.95
+137,Rendah Lemak,0.85
+137,Tinggi Karbohidrat Kompleks,0.85
+139,Tinggi Karbohidrat Kompleks,0.85
+139,Kaya Zat Besi,0.95
+140,Rendah Lemak,0.85
+140,Tinggi Karbohidrat Kompleks,0.85
+141,Rendah Lemak,0.85
+141,Tinggi Karbohidrat Kompleks,0.85
+142,Tinggi Protein,0.95
+142,Padat Energi,0.9
+143,Tinggi Protein,0.95
+143,Padat Energi,0.9
+145,Rendah Lemak,0.85
+146,Rendah Lemak,0.85
+147,Rendah Kalori,0.95
+147,Rendah Lemak,0.85
+148,Kaya Zat Besi,0.95
+149,Rendah Kalori,0.95
+149,Rendah Lemak,0.85
+150,Rendah Kalori,0.95
+150,Rendah Lemak,0.85
+151,Rendah Kalori,0.95
+151,Rendah Lemak,0.85
+152,Rendah Lemak,0.85
+153,Rendah Kalori,0.95
+153,Kaya Zat Besi,0.95
+154,Rendah Kalori,0.95
+154,Rendah Lemak,0.85
+155,Rendah Kalori,0.95
+155,Rendah Lemak,0.85
+156,Kaya Zat Besi,0.95
+157,Rendah Lemak,0.85
+158,Rendah Lemak,0.85
+159,Tinggi Protein,0.95
+159,Kaya Zat Besi,0.95
+160,Rendah Kalori,0.95
+160,Rendah Lemak,0.85
+160,Kaya Zat Besi,0.95
+160,Kaya Vitamin C,0.9
+161,Rendah Kalori,0.95
+161,Rendah Lemak,0.85
+162,Rendah Kalori,0.95
+162,Rendah Lemak,0.85
+162,Kaya Vitamin C,0.9
+163,Rendah Lemak,0.85
+164,Rendah Kalori,0.95
+164,Rendah Lemak,0.85
+164,Kaya Vitamin C,0.9
+165,Rendah Kalori,0.95
+165,Rendah Lemak,0.85
+165,Kaya Vitamin C,0.9
+166,Rendah Kalori,0.95
+167,Rendah Kalori,0.95
+167,Rendah Lemak,0.85
+168,Rendah Kalori,0.95
+168,Rendah Lemak,0.85
+169,Rendah Kalori,0.95
+169,Rendah Lemak,0.85
+169,Kaya Vitamin C,0.9
+170,Rendah Kalori,0.95
+170,Rendah Lemak,0.85
+170,Kaya Zat Besi,0.95
+171,Rendah Kalori,0.95
+171,Rendah Lemak,0.85
+171,Kaya Vitamin C,0.9
+172,Rendah Kalori,0.95
+172,Rendah Lemak,0.85
+173,Rendah Kalori,0.95
+173,Rendah Lemak,0.85
+174,Tinggi Protein,0.95
+174,Padat Energi,0.9
+174,Kaya Zat Besi,0.95
+175,Rendah Kalori,0.95
+175,Rendah Lemak,0.85
+176,Tinggi Karbohidrat Kompleks,0.85
+177,Rendah Lemak,0.85
+177,Kaya Vitamin C,0.9
+178,Rendah Kalori,0.95
+178,Kaya Zat Besi,0.95
+179,Tinggi Protein,0.95
+179,Rendah Lemak,0.85
+180,Rendah Lemak,0.85
+181,Rendah Kalori,0.95
+181,Rendah Lemak,0.85
+182,Rendah Kalori,0.95
+182,Rendah Lemak,0.85
+183,Rendah Kalori,0.95
+183,Rendah Lemak,0.85
+184,Rendah Kalori,0.95
+184,Rendah Lemak,0.85
+184,Kaya Zat Besi,0.95
+184,Kaya Vitamin C,0.9
+185,Rendah Kalori,0.95
+185,Rendah Lemak,0.85
+186,Tinggi Protein,0.95
+186,Padat Energi,0.9
+186,Tinggi Karbohidrat Kompleks,0.85
+186,Kaya Zat Besi,0.95
+187,Tinggi Protein,0.95
+187,Padat Energi,0.9
+187,Tinggi Karbohidrat Kompleks,0.85
+187,Kaya Zat Besi,0.95
+188,Tinggi Protein,0.95
+188,Padat Energi,0.9
+188,Tinggi Karbohidrat Kompleks,0.85
+188,Kaya Zat Besi,0.95
+190,Kaya Zat Besi,0.95
+191,Rendah Lemak,0.85
+192,Tinggi Protein,0.95
+192,Padat Energi,0.9
+192,Rendah Lemak,0.85
+192,Kaya Zat Besi,0.95
+193,Rendah Kalori,0.95
+193,Rendah Lemak,0.85
+193,Kaya Vitamin C,0.9
+194,Rendah Kalori,0.95
+194,Rendah Lemak,0.85
+194,Kaya Vitamin C,0.9
+195,Tinggi Protein,0.95
+195,Padat Energi,0.9
+195,Kaya Vitamin C,0.9
+196,Rendah Kalori,0.95
+196,Rendah Lemak,0.85
+196,Kaya Vitamin C,0.9
+197,Rendah Kalori,0.95
+197,Rendah Lemak,0.85
+197,Kaya Zat Besi,0.95
+197,Kaya Vitamin C,0.9
+198,Rendah Kalori,0.95
+198,Rendah Lemak,0.85
+199,Tinggi Protein,0.95
+200,Kaya Zat Besi,0.95
+201,Kaya Vitamin C,0.9
+202,Padat Energi,0.9
+202,Tinggi Karbohidrat Kompleks,0.85
+202,Kaya Zat Besi,0.95
+204,Rendah Kalori,0.95
+204,Rendah Lemak,0.85
+204,Kaya Vitamin C,0.9
+205,Tinggi Gula / Kalori Kosong,0.95
+205,Kaya Zat Besi,0.95
+206,Rendah Kalori,0.95
+206,Rendah Lemak,0.85
+206,Kaya Vitamin C,0.9
+207,Kaya Zat Besi,0.95
+208,Padat Energi,0.9
+208,Tinggi Karbohidrat Kompleks,0.85
+209,Tinggi Gula / Kalori Kosong,0.95
+209,Kaya Zat Besi,0.95
+210,Kaya Zat Besi,0.95
+211,Rendah Lemak,0.85
+212,Padat Energi,0.9
+212,Kaya Zat Besi,0.95
+213,Tinggi Gula / Kalori Kosong,0.95
+215,Padat Energi,0.9
+216,Tinggi Gula / Kalori Kosong,0.95
+217,Tinggi Protein,0.95
+219,Kaya Zat Besi,0.95
+220,Tinggi Protein,0.95
+220,Rendah Lemak,0.85
+221,Rendah Kalori,0.95
+221,Rendah Lemak,0.85
+222,Tinggi Protein,0.95
+222,Padat Energi,0.9
+222,Kaya Zat Besi,0.95
+223,Tinggi Protein,0.95
+223,Rendah Kalori,0.95
+223,Rendah Lemak,0.85
+224,Tinggi Protein,0.95
+224,Kaya Zat Besi,0.95
+225,Tinggi Protein,0.95
+226,Padat Energi,0.9
+227,Padat Energi,0.9
+228,Tinggi Protein,0.95
+229,Tinggi Protein,0.95
+230,Tinggi Protein,0.95
+230,Rendah Kalori,0.95
+230,Rendah Lemak,0.85
+231,Tinggi Protein,0.95
+231,Rendah Kalori,0.95
+232,Tinggi Protein,0.95
+233,Rendah Kalori,0.95
+233,Rendah Lemak,0.85
+233,Kaya Zat Besi,0.95
+234,Rendah Kalori,0.95
+234,Rendah Lemak,0.85
+235,Rendah Kalori,0.95
+235,Rendah Lemak,0.85
+236,Rendah Kalori,0.95
+236,Rendah Lemak,0.85
+237,Rendah Kalori,0.95
+237,Rendah Lemak,0.85
+237,Kaya Zat Besi,0.95
+237,Kaya Vitamin C,0.9
+238,Rendah Kalori,0.95
+238,Rendah Lemak,0.85
+238,Kaya Zat Besi,0.95
+238,Kaya Vitamin C,0.9
+239,Rendah Lemak,0.85
+240,Rendah Kalori,0.95
+240,Rendah Lemak,0.85
+241,Rendah Kalori,0.95
+241,Rendah Lemak,0.85
+242,Rendah Kalori,0.95
+242,Rendah Lemak,0.85
+242,Kaya Zat Besi,0.95
+243,Rendah Kalori,0.95
+243,Rendah Lemak,0.85
+243,Kaya Vitamin C,0.9
+244,Rendah Kalori,0.95
+244,Rendah Lemak,0.85
+244,Kaya Vitamin C,0.9
+245,Rendah Kalori,0.95
+245,Rendah Lemak,0.85
+246,Rendah Kalori,0.95
+246,Rendah Lemak,0.85
+247,Rendah Kalori,0.95
+247,Rendah Lemak,0.85
+247,Kaya Zat Besi,0.95
+248,Rendah Kalori,0.95
+248,Rendah Lemak,0.85
+248,Kaya Zat Besi,0.95
+249,Rendah Kalori,0.95
+249,Rendah Lemak,0.85
+250,Rendah Kalori,0.95
+250,Rendah Lemak,0.85
+251,Rendah Kalori,0.95
+251,Rendah Lemak,0.85
+251,Kaya Zat Besi,0.95
+252,Rendah Kalori,0.95
+252,Rendah Lemak,0.85
+252,Kaya Zat Besi,0.95
+252,Kaya Vitamin C,0.9
+253,Rendah Kalori,0.95
+253,Kaya Vitamin C,0.9
+254,Rendah Kalori,0.95
+254,Rendah Lemak,0.85
+255,Rendah Kalori,0.95
+255,Rendah Lemak,0.85
+255,Kaya Zat Besi,0.95
+255,Kaya Vitamin C,0.9
+256,Rendah Kalori,0.95
+256,Rendah Lemak,0.85
+256,Kaya Zat Besi,0.95
+256,Kaya Vitamin C,0.9
+257,Rendah Kalori,0.95
+257,Rendah Lemak,0.85
+258,Rendah Kalori,0.95
+258,Rendah Lemak,0.85
+259,Rendah Kalori,0.95
+259,Rendah Lemak,0.85
+260,Rendah Kalori,0.95
+260,Rendah Lemak,0.85
+261,Rendah Kalori,0.95
+261,Rendah Lemak,0.85
+262,Rendah Kalori,0.95
+262,Rendah Lemak,0.85
+262,Kaya Zat Besi,0.95
+263,Rendah Kalori,0.95
+263,Rendah Lemak,0.85
+263,Kaya Zat Besi,0.95
+264,Rendah Kalori,0.95
+264,Rendah Lemak,0.85
+264,Kaya Zat Besi,0.95
+265,Rendah Kalori,0.95
+265,Rendah Lemak,0.85
+265,Kaya Zat Besi,0.95
+265,Kaya Vitamin C,0.9
+266,Rendah Kalori,0.95
+266,Rendah Lemak,0.85
+266,Kaya Zat Besi,0.95
+266,Kaya Vitamin C,0.9
+267,Rendah Kalori,0.95
+267,Rendah Lemak,0.85
+267,Kaya Zat Besi,0.95
+268,Rendah Kalori,0.95
+268,Rendah Lemak,0.85
+269,Rendah Kalori,0.95
+269,Rendah Lemak,0.85
+270,Rendah Kalori,0.95
+270,Rendah Lemak,0.85
+270,Kaya Zat Besi,0.95
+270,Kaya Vitamin C,0.9
+271,Rendah Kalori,0.95
+271,Rendah Lemak,0.85
+271,Kaya Zat Besi,0.95
+271,Kaya Vitamin C,0.9
+272,Rendah Kalori,0.95
+272,Rendah Lemak,0.85
+273,Rendah Kalori,0.95
+273,Rendah Lemak,0.85
+273,Kaya Zat Besi,0.95
+273,Kaya Vitamin C,0.9
+274,Rendah Kalori,0.95
+274,Rendah Lemak,0.85
+275,Rendah Kalori,0.95
+275,Rendah Lemak,0.85
+276,Rendah Kalori,0.95
+276,Rendah Lemak,0.85
+276,Kaya Zat Besi,0.95
+276,Kaya Vitamin C,0.9
+277,Rendah Kalori,0.95
+277,Rendah Lemak,0.85
+278,Rendah Kalori,0.95
+278,Rendah Lemak,0.85
+278,Kaya Zat Besi,0.95
+279,Rendah Lemak,0.85
+279,Kaya Vitamin C,0.9
+280,Rendah Kalori,0.95
+280,Rendah Lemak,0.85
+280,Kaya Vitamin C,0.9
+281,Rendah Kalori,0.95
+281,Rendah Lemak,0.85
+281,Kaya Vitamin C,0.9
+282,Rendah Kalori,0.95
+282,Rendah Lemak,0.85
+283,Rendah Kalori,0.95
+284,Rendah Kalori,0.95
+284,Rendah Lemak,0.85
+285,Rendah Kalori,0.95
+285,Rendah Lemak,0.85
+286,Rendah Kalori,0.95
+286,Rendah Lemak,0.85
+287,Rendah Kalori,0.95
+287,Rendah Lemak,0.85
+288,Rendah Kalori,0.95
+288,Rendah Lemak,0.85
+288,Kaya Zat Besi,0.95
+289,Rendah Kalori,0.95
+289,Rendah Lemak,0.85
+289,Kaya Vitamin C,0.9
+291,Rendah Kalori,0.95
+291,Rendah Lemak,0.85
+292,Padat Energi,0.9
+292,Kaya Zat Besi,0.95
+293,Rendah Kalori,0.95
+293,Rendah Lemak,0.85
+293,Kaya Zat Besi,0.95
+293,Kaya Vitamin C,0.9
+295,Rendah Kalori,0.95
+295,Rendah Lemak,0.85
+295,Kaya Zat Besi,0.95
+296,Rendah Kalori,0.95
+296,Rendah Lemak,0.85
+296,Kaya Zat Besi,0.95
+297,Rendah Kalori,0.95
+297,Rendah Lemak,0.85
+298,Rendah Kalori,0.95
+298,Rendah Lemak,0.85
+299,Rendah Lemak,0.85
+299,Kaya Zat Besi,0.95
+299,Kaya Vitamin C,0.9
+300,Rendah Kalori,0.95
+300,Rendah Lemak,0.85
+300,Kaya Zat Besi,0.95
+300,Kaya Vitamin C,0.9
+301,Rendah Kalori,0.95
+301,Rendah Lemak,0.85
+301,Kaya Vitamin C,0.9
+302,Rendah Kalori,0.95
+302,Rendah Lemak,0.85
+303,Rendah Kalori,0.95
+303,Rendah Lemak,0.85
+303,Kaya Zat Besi,0.95
+303,Kaya Vitamin C,0.9
+304,Rendah Kalori,0.95
+304,Rendah Lemak,0.85
+304,Kaya Vitamin C,0.9
+305,Rendah Kalori,0.95
+305,Rendah Lemak,0.85
+305,Kaya Zat Besi,0.95
+306,Rendah Kalori,0.95
+306,Rendah Lemak,0.85
+307,Rendah Kalori,0.95
+307,Rendah Lemak,0.85
+307,Kaya Vitamin C,0.9
+308,Rendah Kalori,0.95
+308,Rendah Lemak,0.85
+309,Rendah Kalori,0.95
+309,Rendah Lemak,0.85
+310,Rendah Kalori,0.95
+310,Rendah Lemak,0.85
+310,Kaya Zat Besi,0.95
+310,Kaya Vitamin C,0.9
+311,Rendah Kalori,0.95
+311,Rendah Lemak,0.85
+312,Rendah Kalori,0.95
+312,Rendah Lemak,0.85
+312,Kaya Zat Besi,0.95
+313,Rendah Kalori,0.95
+313,Rendah Lemak,0.85
+314,Rendah Kalori,0.95
+314,Rendah Lemak,0.85
+314,Kaya Zat Besi,0.95
+315,Rendah Kalori,0.95
+315,Rendah Lemak,0.85
+315,Kaya Zat Besi,0.95
+315,Kaya Vitamin C,0.9
+316,Rendah Kalori,0.95
+316,Rendah Lemak,0.85
+317,Rendah Kalori,0.95
+317,Rendah Lemak,0.85
+318,Tinggi Gula / Kalori Kosong,0.95
+319,Tinggi Protein,0.95
+319,Padat Energi,0.9
+319,Kaya Zat Besi,0.95
+320,Tinggi Protein,0.95
+320,Padat Energi,0.9
+321,Tinggi Protein,0.95
+321,Padat Energi,0.9
+322,Rendah Kalori,0.95
+322,Rendah Lemak,0.85
+323,Tinggi Protein,0.95
+323,Rendah Kalori,0.95
+323,Rendah Lemak,0.85
+324,Rendah Lemak,0.85
+324,Kaya Zat Besi,0.95
+326,Rendah Lemak,0.85
+326,Kaya Zat Besi,0.95
+327,Tinggi Gula / Kalori Kosong,0.95
+327,Kaya Zat Besi,0.95
+328,Tinggi Gula / Kalori Kosong,0.95
+328,Kaya Zat Besi,0.95
+329,Tinggi Gula / Kalori Kosong,0.95
+331,Rendah Kalori,0.95
+331,Rendah Lemak,0.85
+332,Tinggi Protein,0.95
+332,Padat Energi,0.9
+333,Tinggi Protein,0.95
+333,Kaya Zat Besi,0.95
+334,Tinggi Protein,0.95
+334,Rendah Kalori,0.95
+334,Kaya Zat Besi,0.95
+335,Rendah Kalori,0.95
+335,Rendah Lemak,0.85
+336,Rendah Lemak,0.85
+336,Kaya Vitamin C,0.9
+337,Rendah Kalori,0.95
+337,Rendah Lemak,0.85
+337,Kaya Vitamin C,0.9
+338,Rendah Kalori,0.95
+338,Rendah Lemak,0.85
+338,Kaya Zat Besi,0.95
+338,Kaya Vitamin C,0.9
+339,Rendah Kalori,0.95
+339,Rendah Lemak,0.85
+339,Kaya Vitamin C,0.9
+340,Tinggi Protein,0.95
+340,Kaya Zat Besi,0.95
+341,Tinggi Protein,0.95
+341,Padat Energi,0.9
+342,Padat Energi,0.9
+342,Rendah Lemak,0.85
+342,Kaya Zat Besi,0.95
+343,Padat Energi,0.9
+343,Rendah Lemak,0.85
+344,Tinggi Protein,0.95
+344,Padat Energi,0.9
+344,Kaya Zat Besi,0.95
+345,Kaya Zat Besi,0.95
+346,Padat Energi,0.9
+347,Padat Energi,0.9
+348,Tinggi Protein,0.95
+348,Padat Energi,0.9
+348,Kaya Zat Besi,0.95
+349,Rendah Kalori,0.95
+349,Rendah Lemak,0.85
+351,Rendah Lemak,0.85
+352,Rendah Lemak,0.85
+353,Rendah Kalori,0.95
+353,Rendah Lemak,0.85
+354,Padat Energi,0.9
+355,Rendah Lemak,0.85
+355,Tinggi Karbohidrat Kompleks,0.85
+356,Kaya Zat Besi,0.95
+357,Rendah Kalori,0.95
+357,Rendah Lemak,0.85
+358,Rendah Kalori,0.95
+358,Rendah Lemak,0.85
+359,Rendah Kalori,0.95
+359,Rendah Lemak,0.85
+360,Rendah Kalori,0.95
+360,Rendah Lemak,0.85
+361,Rendah Kalori,0.95
+361,Rendah Lemak,0.85
+362,Rendah Kalori,0.95
+362,Rendah Lemak,0.85
+363,Rendah Kalori,0.95
+363,Rendah Lemak,0.85
+363,Kaya Vitamin C,0.9
+364,Rendah Kalori,0.95
+364,Rendah Lemak,0.85
+365,Rendah Kalori,0.95
+365,Rendah Lemak,0.85
+366,Rendah Kalori,0.95
+366,Rendah Lemak,0.85
+367,Rendah Kalori,0.95
+367,Rendah Lemak,0.85
+368,Rendah Lemak,0.85
+368,Tinggi Karbohidrat Kompleks,0.85
+369,Rendah Lemak,0.85
+369,Kaya Zat Besi,0.95
+370,Rendah Lemak,0.85
+370,Tinggi Karbohidrat Kompleks,0.85
+370,Kaya Zat Besi,0.95
+371,Rendah Lemak,0.85
+372,Rendah Lemak,0.85
+372,Tinggi Gula / Kalori Kosong,0.95
+373,Rendah Kalori,0.95
+373,Rendah Lemak,0.85
+374,Rendah Lemak,0.85
+374,Tinggi Karbohidrat Kompleks,0.85
+375,Tinggi Gula / Kalori Kosong,0.95
+375,Kaya Zat Besi,0.95
+377,Rendah Kalori,0.95
+377,Rendah Lemak,0.85
+377,Kaya Vitamin C,0.9
+378,Tinggi Gula / Kalori Kosong,0.95
+379,Kaya Zat Besi,0.95
+380,Rendah Kalori,0.95
+380,Rendah Lemak,0.85
+381,Tinggi Gula / Kalori Kosong,0.95
+381,Kaya Zat Besi,0.95
+383,Rendah Lemak,0.85
+384,Rendah Lemak,0.85
+384,Tinggi Gula / Kalori Kosong,0.95
+385,Tinggi Protein,0.95
+385,Rendah Kalori,0.95
+386,Tinggi Protein,0.95
+386,Rendah Kalori,0.95
+387,Tinggi Protein,0.95
+388,Rendah Kalori,0.95
+388,Rendah Lemak,0.85
+389,Kaya Zat Besi,0.95
+390,Rendah Lemak,0.85
+390,Tinggi Gula / Kalori Kosong,0.95
+391,Kaya Zat Besi,0.95
+392,Rendah Lemak,0.85
+392,Tinggi Gula / Kalori Kosong,0.95
+393,Rendah Lemak,0.85
+393,Tinggi Gula / Kalori Kosong,0.95
+394,Rendah Kalori,0.95
+394,Rendah Lemak,0.85
+395,Tinggi Protein,0.95
+395,Rendah Kalori,0.95
+395,Kaya Zat Besi,0.95
+401,Kaya Zat Besi,0.95
+403,Rendah Lemak,0.85
+403,Tinggi Gula / Kalori Kosong,0.95
+403,Kaya Zat Besi,0.95
+404,Tinggi Protein,0.95
+404,Padat Energi,0.9
+404,Kaya Zat Besi,0.95
+405,Rendah Kalori,0.95
+405,Rendah Lemak,0.85
+406,Tinggi Protein,0.95
+407,Tinggi Protein,0.95
+408,Padat Energi,0.9
+408,Tinggi Karbohidrat Kompleks,0.85
+409,Rendah Lemak,0.85
+410,Tinggi Protein,0.95
+410,Kaya Zat Besi,0.95
+411,Tinggi Protein,0.95
+411,Padat Energi,0.9
+412,Tinggi Protein,0.95
+412,Padat Energi,0.9
+413,Tinggi Protein,0.95
+413,Padat Energi,0.9
+414,Tinggi Protein,0.95
+414,Rendah Lemak,0.85
+415,Tinggi Protein,0.95
+415,Padat Energi,0.9
+416,Tinggi Protein,0.95
+416,Padat Energi,0.9
+418,Tinggi Protein,0.95
+418,Padat Energi,0.9
+419,Tinggi Protein,0.95
+420,Tinggi Protein,0.95
+420,Rendah Kalori,0.95
+421,Tinggi Protein,0.95
+421,Rendah Kalori,0.95
+421,Rendah Lemak,0.85
+421,Kaya Zat Besi,0.95
+422,Tinggi Protein,0.95
+423,Tinggi Protein,0.95
+423,Padat Energi,0.9
+423,Kaya Vitamin C,0.9
+424,Tinggi Protein,0.95
+424,Rendah Kalori,0.95
+424,Rendah Lemak,0.85
+424,Kaya Zat Besi,0.95
+425,Rendah Kalori,0.95
+425,Rendah Lemak,0.85
+425,Kaya Zat Besi,0.95
+426,Tinggi Protein,0.95
+427,Tinggi Protein,0.95
+428,Tinggi Protein,0.95
+428,Rendah Kalori,0.95
+428,Rendah Lemak,0.85
+429,Rendah Lemak,0.85
+430,Tinggi Protein,0.95
+430,Rendah Lemak,0.85
+431,Rendah Kalori,0.95
+431,Rendah Lemak,0.85
+432,Tinggi Protein,0.95
+432,Padat Energi,0.9
+432,Kaya Zat Besi,0.95
+433,Rendah Kalori,0.95
+433,Rendah Lemak,0.85
+434,Rendah Kalori,0.95
+434,Rendah Lemak,0.85
+435,Rendah Kalori,0.95
+435,Rendah Lemak,0.85
+436,Rendah Kalori,0.95
+436,Rendah Lemak,0.85
+437,Rendah Kalori,0.95
+437,Rendah Lemak,0.85
+438,Tinggi Protein,0.95
+438,Rendah Lemak,0.85
+439,Tinggi Protein,0.95
+440,Tinggi Protein,0.95
+440,Rendah Lemak,0.85
+440,Kaya Zat Besi,0.95
+441,Rendah Kalori,0.95
+442,Rendah Kalori,0.95
+442,Rendah Lemak,0.85
+442,Kaya Zat Besi,0.95
+443,Rendah Kalori,0.95
+443,Rendah Lemak,0.85
+444,Tinggi Protein,0.95
+444,Rendah Kalori,0.95
+444,Rendah Lemak,0.85
+444,Kaya Zat Besi,0.95
+445,Rendah Kalori,0.95
+445,Rendah Lemak,0.85
+445,Kaya Zat Besi,0.95
+446,Rendah Kalori,0.95
+447,Tinggi Protein,0.95
+447,Rendah Kalori,0.95
+448,Tinggi Protein,0.95
+448,Padat Energi,0.9
+448,Rendah Lemak,0.85
+448,Kaya Zat Besi,0.95
+449,Tinggi Protein,0.95
+449,Padat Energi,0.9
+450,Tinggi Protein,0.95
+450,Rendah Kalori,0.95
+450,Rendah Lemak,0.85
+451,Tinggi Protein,0.95
+451,Padat Energi,0.9
+452,Rendah Kalori,0.95
+453,Tinggi Protein,0.95
+453,Padat Energi,0.9
+453,Kaya Zat Besi,0.95
+454,Rendah Kalori,0.95
+454,Rendah Lemak,0.85
+455,Tinggi Protein,0.95
+455,Rendah Kalori,0.95
+455,Rendah Lemak,0.85
+456,Tinggi Protein,0.95
+456,Rendah Kalori,0.95
+456,Rendah Lemak,0.85
+457,Rendah Kalori,0.95
+457,Rendah Lemak,0.85
+458,Tinggi Protein,0.95
+459,Tinggi Protein,0.95
+459,Rendah Lemak,0.85
+459,Kaya Zat Besi,0.95
+460,Rendah Kalori,0.95
+461,Tinggi Protein,0.95
+461,Padat Energi,0.9
+461,Rendah Lemak,0.85
+461,Kaya Zat Besi,0.95
+462,Tinggi Protein,0.95
+462,Rendah Kalori,0.95
+462,Rendah Lemak,0.85
+463,Rendah Kalori,0.95
+463,Rendah Lemak,0.85
+464,Tinggi Protein,0.95
+465,Tinggi Protein,0.95
+465,Rendah Kalori,0.95
+465,Rendah Lemak,0.85
+466,Tinggi Protein,0.95
+466,Rendah Kalori,0.95
+466,Rendah Lemak,0.85
+467,Tinggi Protein,0.95
+467,Rendah Kalori,0.95
+467,Rendah Lemak,0.85
+468,Tinggi Protein,0.95
+468,Padat Energi,0.9
+469,Tinggi Protein,0.95
+469,Rendah Kalori,0.95
+469,Rendah Lemak,0.85
+470,Tinggi Protein,0.95
+470,Rendah Kalori,0.95
+471,Tinggi Protein,0.95
+471,Padat Energi,0.9
+471,Rendah Lemak,0.85
+472,Tinggi Protein,0.95
+472,Rendah Kalori,0.95
+472,Rendah Lemak,0.85
+473,Tinggi Protein,0.95
+473,Rendah Kalori,0.95
+473,Rendah Lemak,0.85
+474,Tinggi Protein,0.95
+475,Tinggi Protein,0.95
+475,Kaya Zat Besi,0.95
+476,Tinggi Protein,0.95
+476,Rendah Kalori,0.95
+476,Rendah Lemak,0.85
+476,Kaya Zat Besi,0.95
+477,Tinggi Protein,0.95
+477,Padat Energi,0.9
+478,Tinggi Protein,0.95
+478,Padat Energi,0.9
+479,Tinggi Protein,0.95
+479,Padat Energi,0.9
+480,Tinggi Protein,0.95
+480,Rendah Lemak,0.85
+481,Tinggi Protein,0.95
+481,Rendah Kalori,0.95
+481,Rendah Lemak,0.85
+482,Tinggi Protein,0.95
+483,Tinggi Protein,0.95
+484,Tinggi Protein,0.95
+484,Kaya Zat Besi,0.95
+485,Rendah Kalori,0.95
+486,Tinggi Protein,0.95
+487,Tinggi Protein,0.95
+488,Tinggi Protein,0.95
+488,Kaya Zat Besi,0.95
+489,Tinggi Protein,0.95
+490,Tinggi Protein,0.95
+491,Tinggi Protein,0.95
+492,Tinggi Protein,0.95
+492,Rendah Lemak,0.85
+492,Kaya Zat Besi,0.95
+493,Tinggi Protein,0.95
+493,Rendah Lemak,0.85
+493,Kaya Zat Besi,0.95
+494,Tinggi Protein,0.95
+494,Padat Energi,0.9
+494,Kaya Zat Besi,0.95
+495,Tinggi Protein,0.95
+495,Padat Energi,0.9
+495,Kaya Zat Besi,0.95
+496,Tinggi Protein,0.95
+496,Padat Energi,0.9
+496,Kaya Zat Besi,0.95
+497,Rendah Kalori,0.95
+498,Tinggi Protein,0.95
+498,Kaya Zat Besi,0.95
+499,Tinggi Protein,0.95
+499,Rendah Kalori,0.95
+499,Rendah Lemak,0.85
+500,Tinggi Protein,0.95
+500,Rendah Kalori,0.95
+501,Tinggi Protein,0.95
+502,Tinggi Protein,0.95
+503,Tinggi Protein,0.95
+503,Rendah Kalori,0.95
+503,Rendah Lemak,0.85
+504,Tinggi Protein,0.95
+504,Padat Energi,0.9
+505,Tinggi Protein,0.95
+505,Rendah Kalori,0.95
+505,Rendah Lemak,0.85
+506,Rendah Kalori,0.95
+506,Rendah Lemak,0.85
+506,Kaya Zat Besi,0.95
+507,Tinggi Protein,0.95
+508,Rendah Kalori,0.95
+509,Tinggi Protein,0.95
+509,Rendah Kalori,0.95
+509,Rendah Lemak,0.85
+510,Tinggi Protein,0.95
+510,Rendah Kalori,0.95
+510,Rendah Lemak,0.85
+511,Tinggi Protein,0.95
+511,Rendah Kalori,0.95
+511,Rendah Lemak,0.85
+512,Tinggi Protein,0.95
+512,Padat Energi,0.9
+512,Kaya Zat Besi,0.95
+513,Tinggi Protein,0.95
+514,Tinggi Protein,0.95
+514,Rendah Kalori,0.95
+515,Tinggi Protein,0.95
+515,Padat Energi,0.9
+515,Kaya Zat Besi,0.95
+516,Tinggi Protein,0.95
+516,Rendah Kalori,0.95
+516,Rendah Lemak,0.85
+517,Tinggi Protein,0.95
+517,Padat Energi,0.9
+517,Rendah Lemak,0.85
+517,Kaya Zat Besi,0.95
+518,Tinggi Protein,0.95
+518,Rendah Lemak,0.85
+518,Kaya Zat Besi,0.95
+519,Tinggi Protein,0.95
+519,Padat Energi,0.9
+519,Kaya Zat Besi,0.95
+520,Tinggi Protein,0.95
+520,Rendah Lemak,0.85
+520,Kaya Zat Besi,0.95
+521,Rendah Kalori,0.95
+521,Rendah Lemak,0.85
+521,Kaya Zat Besi,0.95
+522,Tinggi Protein,0.95
+522,Padat Energi,0.9
+522,Kaya Zat Besi,0.95
+523,Tinggi Protein,0.95
+523,Rendah Kalori,0.95
+523,Rendah Lemak,0.85
+524,Rendah Kalori,0.95
+524,Rendah Lemak,0.85
+525,Tinggi Protein,0.95
+525,Rendah Kalori,0.95
+525,Rendah Lemak,0.85
+526,Kaya Zat Besi,0.95
+527,Tinggi Protein,0.95
+527,Padat Energi,0.9
+527,Kaya Zat Besi,0.95
+528,Rendah Lemak,0.85
+528,Tinggi Karbohidrat Kompleks,0.85
+529,Padat Energi,0.9
+529,Tinggi Karbohidrat Kompleks,0.85
+530,Rendah Lemak,0.85
+530,Tinggi Karbohidrat Kompleks,0.85
+531,Tinggi Karbohidrat Kompleks,0.85
+532,Padat Energi,0.9
+532,Tinggi Karbohidrat Kompleks,0.85
+533,Padat Energi,0.9
+533,Tinggi Karbohidrat Kompleks,0.85
+535,Rendah Lemak,0.85
+535,Tinggi Karbohidrat Kompleks,0.85
+536,Padat Energi,0.9
+536,Tinggi Karbohidrat Kompleks,0.85
+537,Rendah Kalori,0.95
+537,Rendah Lemak,0.85
+538,Rendah Lemak,0.85
+538,Tinggi Karbohidrat Kompleks,0.85
+539,Rendah Lemak,0.85
+539,Tinggi Karbohidrat Kompleks,0.85
+540,Tinggi Karbohidrat Kompleks,0.85
+540,Kaya Zat Besi,0.95
+541,Tinggi Karbohidrat Kompleks,0.85
+542,Padat Energi,0.9
+542,Tinggi Karbohidrat Kompleks,0.85
+543,Rendah Lemak,0.85
+543,Tinggi Karbohidrat Kompleks,0.85
+544,Tinggi Karbohidrat Kompleks,0.85
+545,Padat Energi,0.9
+545,Tinggi Karbohidrat Kompleks,0.85
+546,Rendah Lemak,0.85
+546,Tinggi Karbohidrat Kompleks,0.85
+547,Rendah Lemak,0.85
+547,Tinggi Karbohidrat Kompleks,0.85
+549,Padat Energi,0.9
+549,Rendah Lemak,0.85
+549,Tinggi Karbohidrat Kompleks,0.85
+549,Kaya Zat Besi,0.95
+550,Rendah Kalori,0.95
+550,Rendah Lemak,0.85
+551,Padat Energi,0.9
+551,Tinggi Karbohidrat Kompleks,0.85
+552,Rendah Lemak,0.85
+552,Tinggi Gula / Kalori Kosong,0.95
+553,Tinggi Protein,0.95
+553,Padat Energi,0.9
+553,Kaya Zat Besi,0.95
+554,Rendah Kalori,0.95
+554,Rendah Lemak,0.85
+555,Rendah Kalori,0.95
+555,Rendah Lemak,0.85
+555,Kaya Vitamin C,0.9
+556,Rendah Kalori,0.95
+556,Rendah Lemak,0.85
+557,Rendah Kalori,0.95
+557,Rendah Lemak,0.85
+558,Rendah Kalori,0.95
+558,Rendah Lemak,0.85
+558,Kaya Vitamin C,0.9
+559,Rendah Lemak,0.85
+559,Tinggi Karbohidrat Kompleks,0.85
+559,Kaya Zat Besi,0.95
+560,Rendah Kalori,0.95
+561,Padat Energi,0.9
+561,Rendah Lemak,0.85
+561,Kaya Zat Besi,0.95
+562,Tinggi Protein,0.95
+562,Padat Energi,0.9
+562,Rendah Lemak,0.85
+562,Kaya Zat Besi,0.95
+563,Rendah Kalori,0.95
+563,Rendah Lemak,0.85
+564,Rendah Kalori,0.95
+564,Rendah Lemak,0.85
+565,Rendah Kalori,0.95
+566,Rendah Kalori,0.95
+567,Rendah Kalori,0.95
+567,Rendah Lemak,0.85
+568,Rendah Kalori,0.95
+568,Rendah Lemak,0.85
+568,Kaya Zat Besi,0.95
+569,Rendah Kalori,0.95
+569,Rendah Lemak,0.85
+570,Tinggi Gula / Kalori Kosong,0.95
+570,Kaya Zat Besi,0.95
+571,Rendah Kalori,0.95
+572,Padat Energi,0.9
+572,Tinggi Karbohidrat Kompleks,0.85
+573,Padat Energi,0.9
+574,Rendah Lemak,0.85
+574,Tinggi Karbohidrat Kompleks,0.85
+574,Kaya Vitamin C,0.9
+575,Rendah Kalori,0.95
+575,Rendah Lemak,0.85
+575,Kaya Vitamin C,0.9
+576,Rendah Kalori,0.95
+576,Rendah Lemak,0.85
+576,Kaya Vitamin C,0.9
+577,Rendah Kalori,0.95
+577,Rendah Lemak,0.85
+577,Kaya Vitamin C,0.9
+578,Rendah Kalori,0.95
+578,Rendah Lemak,0.85
+578,Kaya Vitamin C,0.9
+579,Rendah Kalori,0.95
+579,Rendah Lemak,0.85
+579,Kaya Vitamin C,0.9
+580,Rendah Kalori,0.95
+580,Rendah Lemak,0.85
+581,Rendah Kalori,0.95
+581,Rendah Lemak,0.85
+581,Kaya Vitamin C,0.9
+582,Rendah Kalori,0.95
+582,Rendah Lemak,0.85
+582,Kaya Zat Besi,0.95
+582,Kaya Vitamin C,0.9
+583,Tinggi Protein,0.95
+583,Rendah Kalori,0.95
+584,Rendah Lemak,0.85
+584,Kaya Vitamin C,0.9
+585,Rendah Lemak,0.85
+585,Tinggi Karbohidrat Kompleks,0.85
+586,Rendah Lemak,0.85
+586,Tinggi Karbohidrat Kompleks,0.85
+587,Tinggi Protein,0.95
+587,Padat Energi,0.9
+587,Tinggi Karbohidrat Kompleks,0.85
+588,Tinggi Protein,0.95
+588,Padat Energi,0.9
+588,Rendah Lemak,0.85
+588,Tinggi Karbohidrat Kompleks,0.85
+588,Kaya Zat Besi,0.95
+589,Tinggi Protein,0.95
+589,Padat Energi,0.9
+589,Kaya Zat Besi,0.95
+590,Tinggi Protein,0.95
+590,Padat Energi,0.9
+590,Tinggi Karbohidrat Kompleks,0.85
+590,Kaya Zat Besi,0.95
+591,Tinggi Protein,0.95
+591,Padat Energi,0.9
+591,Tinggi Karbohidrat Kompleks,0.85
+591,Kaya Zat Besi,0.95
+592,Tinggi Protein,0.95
+592,Kaya Zat Besi,0.95
+593,Tinggi Protein,0.95
+594,Rendah Kalori,0.95
+594,Rendah Lemak,0.85
+595,Padat Energi,0.9
+595,Tinggi Karbohidrat Kompleks,0.85
+595,Kaya Zat Besi,0.95
+596,Tinggi Protein,0.95
+596,Padat Energi,0.9
+596,Tinggi Karbohidrat Kompleks,0.85
+596,Kaya Zat Besi,0.95
+597,Rendah Lemak,0.85
+598,Kaya Zat Besi,0.95
+599,Tinggi Protein,0.95
+599,Padat Energi,0.9
+599,Rendah Lemak,0.85
+599,Tinggi Karbohidrat Kompleks,0.85
+599,Kaya Zat Besi,0.95
+600,Rendah Lemak,0.85
+601,Tinggi Protein,0.95
+601,Padat Energi,0.9
+601,Rendah Lemak,0.85
+601,Tinggi Karbohidrat Kompleks,0.85
+601,Kaya Zat Besi,0.95
+602,Padat Energi,0.9
+602,Tinggi Karbohidrat Kompleks,0.85
+603,Tinggi Protein,0.95
+603,Padat Energi,0.9
+603,Rendah Lemak,0.85
+603,Tinggi Karbohidrat Kompleks,0.85
+604,Tinggi Protein,0.95
+604,Padat Energi,0.9
+604,Rendah Lemak,0.85
+604,Tinggi Karbohidrat Kompleks,0.85
+604,Kaya Zat Besi,0.95
+605,Rendah Kalori,0.95
+605,Rendah Lemak,0.85
+605,Kaya Vitamin C,0.9
+606,Rendah Lemak,0.85
+607,Rendah Lemak,0.85
+608,Tinggi Protein,0.95
+608,Padat Energi,0.9
+608,Rendah Lemak,0.85
+608,Tinggi Karbohidrat Kompleks,0.85
+608,Kaya Zat Besi,0.95
+609,Rendah Kalori,0.95
+609,Rendah Lemak,0.85
+610,Tinggi Protein,0.95
+610,Padat Energi,0.9
+610,Rendah Lemak,0.85
+610,Tinggi Karbohidrat Kompleks,0.85
+610,Kaya Zat Besi,0.95
+611,Tinggi Protein,0.95
+611,Padat Energi,0.9
+611,Rendah Lemak,0.85
+611,Tinggi Karbohidrat Kompleks,0.85
+611,Kaya Zat Besi,0.95
+612,Tinggi Protein,0.95
+612,Padat Energi,0.9
+612,Rendah Lemak,0.85
+612,Tinggi Karbohidrat Kompleks,0.85
+612,Kaya Zat Besi,0.95
+613,Tinggi Protein,0.95
+613,Padat Energi,0.9
+613,Rendah Lemak,0.85
+613,Tinggi Karbohidrat Kompleks,0.85
+614,Padat Energi,0.9
+614,Tinggi Karbohidrat Kompleks,0.85
+615,Rendah Kalori,0.95
+615,Rendah Lemak,0.85
+615,Kaya Vitamin C,0.9
+616,Tinggi Protein,0.95
+616,Padat Energi,0.9
+616,Tinggi Karbohidrat Kompleks,0.85
+616,Kaya Zat Besi,0.95
+617,Tinggi Protein,0.95
+617,Padat Energi,0.9
+617,Kaya Zat Besi,0.95
+618,Tinggi Protein,0.95
+618,Padat Energi,0.9
+618,Kaya Zat Besi,0.95
+619,Rendah Kalori,0.95
+619,Rendah Lemak,0.85
+620,Tinggi Protein,0.95
+620,Kaya Zat Besi,0.95
+621,Tinggi Protein,0.95
+621,Padat Energi,0.9
+621,Tinggi Karbohidrat Kompleks,0.85
+621,Kaya Zat Besi,0.95
+622,Tinggi Protein,0.95
+622,Padat Energi,0.9
+622,Tinggi Karbohidrat Kompleks,0.85
+622,Kaya Zat Besi,0.95
+623,Tinggi Protein,0.95
+623,Padat Energi,0.9
+623,Rendah Lemak,0.85
+623,Tinggi Karbohidrat Kompleks,0.85
+623,Kaya Zat Besi,0.95
+624,Tinggi Protein,0.95
+624,Padat Energi,0.9
+624,Rendah Lemak,0.85
+624,Tinggi Karbohidrat Kompleks,0.85
+624,Kaya Zat Besi,0.95
+625,Rendah Kalori,0.95
+625,Rendah Lemak,0.85
+626,Tinggi Protein,0.95
+626,Padat Energi,0.9
+626,Rendah Lemak,0.85
+626,Tinggi Karbohidrat Kompleks,0.85
+626,Kaya Zat Besi,0.95
+627,Tinggi Protein,0.95
+627,Padat Energi,0.9
+627,Rendah Lemak,0.85
+627,Tinggi Karbohidrat Kompleks,0.85
+627,Kaya Zat Besi,0.95
+628,Padat Energi,0.9
+628,Rendah Lemak,0.85
+628,Tinggi Karbohidrat Kompleks,0.85
+628,Kaya Zat Besi,0.95
+629,Tinggi Protein,0.95
+629,Padat Energi,0.9
+629,Rendah Lemak,0.85
+629,Tinggi Karbohidrat Kompleks,0.85
+629,Kaya Zat Besi,0.95
+630,Rendah Lemak,0.85
+630,Kaya Zat Besi,0.95
+631,Rendah Lemak,0.85
+631,Kaya Zat Besi,0.95
+632,Rendah Lemak,0.85
+632,Kaya Zat Besi,0.95
+633,Tinggi Protein,0.95
+633,Padat Energi,0.9
+633,Rendah Lemak,0.85
+633,Tinggi Karbohidrat Kompleks,0.85
+633,Kaya Zat Besi,0.95
+634,Tinggi Protein,0.95
+634,Padat Energi,0.9
+634,Kaya Zat Besi,0.95
+635,Tinggi Protein,0.95
+635,Padat Energi,0.9
+635,Kaya Zat Besi,0.95
+636,Tinggi Protein,0.95
+636,Padat Energi,0.9
+636,Tinggi Karbohidrat Kompleks,0.85
+636,Kaya Zat Besi,0.95
+637,Rendah Kalori,0.95
+637,Rendah Lemak,0.85
+638,Tinggi Protein,0.95
+638,Padat Energi,0.9
+638,Rendah Lemak,0.85
+638,Tinggi Karbohidrat Kompleks,0.85
+639,Rendah Kalori,0.95
+639,Rendah Lemak,0.85
+639,Kaya Vitamin C,0.9
+641,Rendah Kalori,0.95
+641,Rendah Lemak,0.85
+642,Padat Energi,0.9
+642,Tinggi Karbohidrat Kompleks,0.85
+642,Kaya Zat Besi,0.95
+643,Padat Energi,0.9
+643,Tinggi Karbohidrat Kompleks,0.85
+643,Kaya Zat Besi,0.95
+644,Tinggi Protein,0.95
+644,Padat Energi,0.9
+644,Kaya Zat Besi,0.95
+645,Tinggi Protein,0.95
+645,Padat Energi,0.9
+645,Kaya Zat Besi,0.95
+646,Tinggi Protein,0.95
+646,Padat Energi,0.9
+646,Kaya Zat Besi,0.95
+647,Tinggi Protein,0.95
+647,Padat Energi,0.9
+647,Kaya Zat Besi,0.95
+648,Padat Energi,0.9
+649,Padat Energi,0.9
+650,Tinggi Protein,0.95
+650,Padat Energi,0.9
+650,Kaya Zat Besi,0.95
+651,Tinggi Protein,0.95
+651,Padat Energi,0.9
+652,Tinggi Protein,0.95
+652,Padat Energi,0.9
+653,Tinggi Protein,0.95
+653,Padat Energi,0.9
+653,Kaya Zat Besi,0.95
+654,Padat Energi,0.9
+654,Tinggi Karbohidrat Kompleks,0.85
+655,Tinggi Protein,0.95
+655,Padat Energi,0.9
+655,Rendah Lemak,0.85
+655,Tinggi Karbohidrat Kompleks,0.85
+655,Kaya Zat Besi,0.95
+656,Rendah Lemak,0.85
+656,Kaya Zat Besi,0.95
+657,Tinggi Protein,0.95
+657,Padat Energi,0.9
+657,Rendah Lemak,0.85
+657,Tinggi Karbohidrat Kompleks,0.85
+658,Rendah Lemak,0.85
+658,Kaya Zat Besi,0.95
+659,Padat Energi,0.9
+659,Kaya Zat Besi,0.95
+660,Padat Energi,0.9
+660,Rendah Lemak,0.85
+660,Tinggi Karbohidrat Kompleks,0.85
+660,Kaya Zat Besi,0.95
+661,Tinggi Protein,0.95
+661,Padat Energi,0.9
+661,Rendah Lemak,0.85
+661,Tinggi Karbohidrat Kompleks,0.85
+662,Padat Energi,0.9
+662,Rendah Lemak,0.85
+662,Tinggi Karbohidrat Kompleks,0.85
+662,Kaya Zat Besi,0.95
+663,Kaya Vitamin C,0.9
+664,Tinggi Protein,0.95
+664,Padat Energi,0.9
+665,Tinggi Protein,0.95
+665,Rendah Kalori,0.95
+665,Rendah Lemak,0.85
+667,Tinggi Protein,0.95
+667,Kaya Zat Besi,0.95
+668,Kaya Zat Besi,0.95
+669,Kaya Zat Besi,0.95
+670,Kaya Zat Besi,0.95
+671,Tinggi Protein,0.95
+672,Rendah Lemak,0.85
+672,Tinggi Karbohidrat Kompleks,0.85
+673,Rendah Kalori,0.95
+673,Rendah Lemak,0.85
+674,Rendah Kalori,0.95
+674,Rendah Lemak,0.85
+674,Kaya Zat Besi,0.95
+675,Rendah Kalori,0.95
+675,Rendah Lemak,0.85
+675,Kaya Zat Besi,0.95
+676,Rendah Kalori,0.95
+676,Rendah Lemak,0.85
+676,Kaya Vitamin C,0.9
+677,Rendah Kalori,0.95
+678,Rendah Kalori,0.95
+678,Rendah Lemak,0.85
+678,Kaya Vitamin C,0.9
+679,Rendah Kalori,0.95
+679,Rendah Lemak,0.85
+680,Rendah Kalori,0.95
+680,Rendah Lemak,0.85
+680,Kaya Vitamin C,0.9
+682,Rendah Kalori,0.95
+682,Rendah Lemak,0.85
+682,Kaya Vitamin C,0.9
+684,Rendah Kalori,0.95
+685,Padat Energi,0.9
+686,Tinggi Protein,0.95
+686,Rendah Kalori,0.95
+686,Rendah Lemak,0.85
+687,Padat Energi,0.9
+687,Tinggi Karbohidrat Kompleks,0.85
+688,Padat Energi,0.9
+688,Tinggi Karbohidrat Kompleks,0.85
+689,Rendah Kalori,0.95
+689,Rendah Lemak,0.85
+690,Rendah Kalori,0.95
+690,Rendah Lemak,0.85
+691,Tinggi Gula / Kalori Kosong,0.95
+691,Kaya Zat Besi,0.95
+692,Tinggi Protein,0.95
+692,Padat Energi,0.9
+693,Rendah Kalori,0.95
+693,Rendah Lemak,0.85
+694,Rendah Kalori,0.95
+694,Rendah Lemak,0.85
+694,Kaya Vitamin C,0.9
+695,Rendah Kalori,0.95
+695,Rendah Lemak,0.85
+696,Rendah Kalori,0.95
+696,Rendah Lemak,0.85
+696,Kaya Vitamin C,0.9
+697,Tinggi Protein,0.95
+697,Padat Energi,0.9
+698,Tinggi Protein,0.95
+698,Padat Energi,0.9
+699,Kaya Zat Besi,0.95
+700,Rendah Kalori,0.95
+700,Rendah Lemak,0.85
+701,Rendah Kalori,0.95
+701,Rendah Lemak,0.85
+705,Rendah Kalori,0.95
+705,Rendah Lemak,0.85
+706,Tinggi Protein,0.95
+707,Rendah Kalori,0.95
+707,Rendah Lemak,0.85
+707,Kaya Vitamin C,0.9
+708,Tinggi Protein,0.95
+708,Padat Energi,0.9
+709,Rendah Kalori,0.95
+709,Rendah Lemak,0.85
+710,Tinggi Protein,0.95
+710,Padat Energi,0.9
+711,Tinggi Protein,0.95
+711,Padat Energi,0.9
+711,Kaya Zat Besi,0.95
+712,Padat Energi,0.9
+713,Rendah Kalori,0.95
+713,Rendah Lemak,0.85
+714,Rendah Lemak,0.85
+714,Tinggi Karbohidrat Kompleks,0.85
+714,Kaya Vitamin C,0.9
+715,Rendah Kalori,0.95
+715,Rendah Lemak,0.85
+718,Tinggi Protein,0.95
+718,Rendah Kalori,0.95
+718,Rendah Lemak,0.85
+719,Tinggi Protein,0.95
+719,Padat Energi,0.9
+719,Kaya Zat Besi,0.95
+720,Tinggi Protein,0.95
+720,Padat Energi,0.9
+720,Kaya Zat Besi,0.95
+721,Tinggi Protein,0.95
+721,Rendah Kalori,0.95
+721,Rendah Lemak,0.85
+721,Kaya Zat Besi,0.95
+722,Tinggi Gula / Kalori Kosong,0.95
+723,Rendah Lemak,0.85
+724,Kaya Zat Besi,0.95
+725,Tinggi Gula / Kalori Kosong,0.95
+726,Tinggi Gula / Kalori Kosong,0.95
+727,Tinggi Gula / Kalori Kosong,0.95
+728,Padat Energi,0.9
+728,Kaya Zat Besi,0.95
+729,Tinggi Gula / Kalori Kosong,0.95
+730,Tinggi Gula / Kalori Kosong,0.95
+731,Padat Energi,0.9
+731,Kaya Zat Besi,0.95
+732,Tinggi Protein,0.95
+732,Padat Energi,0.9
+732,Kaya Zat Besi,0.95
+733,Padat Energi,0.9
+733,Kaya Zat Besi,0.95
+734,Tinggi Protein,0.95
+734,Padat Energi,0.9
+734,Kaya Zat Besi,0.95
+735,Tinggi Gula / Kalori Kosong,0.95
+736,Rendah Kalori,0.95
+736,Rendah Lemak,0.85
+736,Kaya Zat Besi,0.95
+736,Kaya Vitamin C,0.9
+737,Rendah Lemak,0.85
+737,Tinggi Gula / Kalori Kosong,0.95
+739,Tinggi Protein,0.95
+739,Padat Energi,0.9
+739,Rendah Lemak,0.85
+740,Rendah Lemak,0.85
+740,Tinggi Gula / Kalori Kosong,0.95
+741,Kaya Zat Besi,0.95
+742,Padat Energi,0.9
+742,Rendah Lemak,0.85
+742,Kaya Zat Besi,0.95
+743,Tinggi Protein,0.95
+743,Padat Energi,0.9
+744,Padat Energi,0.9
+744,Rendah Lemak,0.85
+744,Kaya Zat Besi,0.95
+745,Padat Energi,0.9
+746,Padat Energi,0.9
+747,Padat Energi,0.9
+748,Tinggi Gula / Kalori Kosong,0.95
+748,Kaya Zat Besi,0.95
+749,Tinggi Gula / Kalori Kosong,0.95
+751,Tinggi Protein,0.95
+751,Padat Energi,0.9
+753,Tinggi Protein,0.95
+753,Padat Energi,0.9
+754,Rendah Kalori,0.95
+754,Rendah Lemak,0.85
+755,Rendah Lemak,0.85
+755,Tinggi Karbohidrat Kompleks,0.85
+756,Rendah Lemak,0.85
+756,Tinggi Karbohidrat Kompleks,0.85
+757,Padat Energi,0.9
+758,Rendah Lemak,0.85
+758,Tinggi Karbohidrat Kompleks,0.85
+759,Rendah Lemak,0.85
+759,Tinggi Karbohidrat Kompleks,0.85
+759,Kaya Vitamin C,0.9
+760,Rendah Lemak,0.85
+760,Tinggi Karbohidrat Kompleks,0.85
+760,Kaya Vitamin C,0.9
+761,Rendah Kalori,0.95
+761,Rendah Lemak,0.85
+762,Rendah Kalori,0.95
+762,Rendah Lemak,0.85
+763,Kaya Zat Besi,0.95
+764,Padat Energi,0.9
+765,Tinggi Karbohidrat Kompleks,0.85
+766,Rendah Kalori,0.95
+766,Rendah Lemak,0.85
+767,Padat Energi,0.9
+767,Kaya Vitamin C,0.9
+768,Tinggi Protein,0.95
+768,Rendah Kalori,0.95
+768,Rendah Lemak,0.85
+769,Rendah Kalori,0.95
+769,Rendah Lemak,0.85
+770,Rendah Kalori,0.95
+770,Rendah Lemak,0.85
+770,Kaya Zat Besi,0.95
+771,Rendah Kalori,0.95
+771,Rendah Lemak,0.85
+771,Kaya Vitamin C,0.9
+772,Rendah Kalori,0.95
+772,Rendah Lemak,0.85
+773,Tinggi Protein,0.95
+773,Padat Energi,0.9
+773,Rendah Lemak,0.85
+774,Rendah Lemak,0.85
+775,Tinggi Protein,0.95
+775,Padat Energi,0.9
+775,Tinggi Karbohidrat Kompleks,0.85
+775,Kaya Zat Besi,0.95
+776,Tinggi Protein,0.95
+776,Padat Energi,0.9
+776,Rendah Lemak,0.85
+776,Tinggi Karbohidrat Kompleks,0.85
+777,Rendah Lemak,0.85
+777,Kaya Zat Besi,0.95
+778,Rendah Lemak,0.85
+778,Kaya Zat Besi,0.95
+778,Kaya Vitamin C,0.9
+779,Rendah Kalori,0.95
+779,Rendah Lemak,0.85
+780,Padat Energi,0.9
+780,Rendah Lemak,0.85
+780,Tinggi Karbohidrat Kompleks,0.85
+781,Tinggi Protein,0.95
+781,Padat Energi,0.9
+781,Rendah Lemak,0.85
+781,Tinggi Karbohidrat Kompleks,0.85
+781,Kaya Zat Besi,0.95
+782,Rendah Kalori,0.95
+782,Rendah Lemak,0.85
+783,Rendah Kalori,0.95
+783,Rendah Lemak,0.85
+783,Kaya Vitamin C,0.9
+784,Rendah Kalori,0.95
+784,Rendah Lemak,0.85
+785,Kaya Zat Besi,0.95
+786,Padat Energi,0.9
+786,Rendah Lemak,0.85
+786,Kaya Zat Besi,0.95
+787,Rendah Lemak,0.85
+787,Kaya Zat Besi,0.95
+788,Tinggi Protein,0.95
+788,Padat Energi,0.9
+789,Rendah Kalori,0.95
+789,Rendah Lemak,0.85
+790,Rendah Kalori,0.95
+790,Rendah Lemak,0.85
+791,Rendah Kalori,0.95
+791,Rendah Lemak,0.85
+791,Kaya Zat Besi,0.95
+791,Kaya Vitamin C,0.9
+792,Tinggi Protein,0.95
+792,Rendah Kalori,0.95
+792,Kaya Zat Besi,0.95
+793,Kaya Zat Besi,0.95
+794,Rendah Lemak,0.85
+795,Rendah Lemak,0.85
+795,Tinggi Gula / Kalori Kosong,0.95
+796,Tinggi Gula / Kalori Kosong,0.95
+797,Tinggi Gula / Kalori Kosong,0.95
+797,Kaya Zat Besi,0.95
+799,Kaya Zat Besi,0.95
+801,Rendah Lemak,0.85
+802,Rendah Lemak,0.85
+803,Rendah Lemak,0.85
+803,Tinggi Gula / Kalori Kosong,0.95
+804,Kaya Zat Besi,0.95
+805,Rendah Lemak,0.85
+805,Tinggi Gula / Kalori Kosong,0.95
+806,Rendah Lemak,0.85
+806,Tinggi Gula / Kalori Kosong,0.95
+807,Rendah Lemak,0.85
+807,Tinggi Gula / Kalori Kosong,0.95
+808,Kaya Zat Besi,0.95
+810,Padat Energi,0.9
+811,Tinggi Gula / Kalori Kosong,0.95
+812,Rendah Kalori,0.95
+812,Rendah Lemak,0.85
+812,Kaya Zat Besi,0.95
+813,Rendah Kalori,0.95
+813,Rendah Lemak,0.85
+814,Rendah Kalori,0.95
+814,Rendah Lemak,0.85
+815,Tinggi Protein,0.95
+815,Rendah Kalori,0.95
+815,Rendah Lemak,0.85
+816,Tinggi Protein,0.95
+816,Padat Energi,0.9
+816,Kaya Zat Besi,0.95
+817,Tinggi Protein,0.95
+818,Rendah Kalori,0.95
+818,Rendah Lemak,0.85
+819,Rendah Kalori,0.95
+819,Rendah Lemak,0.85
+820,Rendah Kalori,0.95
+820,Rendah Lemak,0.85
+821,Rendah Kalori,0.95
+821,Rendah Lemak,0.85
+821,Kaya Vitamin C,0.9
+823,Rendah Kalori,0.95
+823,Rendah Lemak,0.85
+823,Kaya Zat Besi,0.95
+823,Kaya Vitamin C,0.9
+824,Rendah Lemak,0.85
+824,Kaya Vitamin C,0.9
+825,Rendah Lemak,0.85
+826,Tinggi Protein,0.95
+826,Padat Energi,0.9
+826,Tinggi Karbohidrat Kompleks,0.85
+826,Kaya Zat Besi,0.95
+827,Tinggi Protein,0.95
+827,Padat Energi,0.9
+827,Rendah Lemak,0.85
+827,Tinggi Karbohidrat Kompleks,0.85
+827,Kaya Vitamin C,0.9
+828,Rendah Kalori,0.95
+828,Rendah Lemak,0.85
+829,Rendah Kalori,0.95
+829,Rendah Lemak,0.85
+830,Tinggi Gula / Kalori Kosong,0.95
+830,Kaya Zat Besi,0.95
+832,Tinggi Protein,0.95
+832,Kaya Zat Besi,0.95
+833,Tinggi Protein,0.95
+833,Rendah Lemak,0.85
+833,Kaya Zat Besi,0.95
+835,Kaya Zat Besi,0.95
+836,Kaya Zat Besi,0.95
+837,Rendah Kalori,0.95
+837,Rendah Lemak,0.85
+837,Kaya Zat Besi,0.95
+838,Tinggi Gula / Kalori Kosong,0.95
+839,Padat Energi,0.9
+840,Padat Energi,0.9
+840,Kaya Zat Besi,0.95
+841,Tinggi Gula / Kalori Kosong,0.95
+842,Rendah Kalori,0.95
+842,Rendah Lemak,0.85
+842,Kaya Vitamin C,0.9
+843,Rendah Kalori,0.95
+843,Rendah Lemak,0.85
+844,Rendah Kalori,0.95
+844,Rendah Lemak,0.85
+846,Kaya Zat Besi,0.95
+847,Rendah Lemak,0.85
+847,Tinggi Karbohidrat Kompleks,0.85
+847,Kaya Zat Besi,0.95
+848,Rendah Kalori,0.95
+848,Rendah Lemak,0.85
+849,Rendah Lemak,0.85
+849,Tinggi Karbohidrat Kompleks,0.85
+850,Tinggi Protein,0.95
+850,Padat Energi,0.9
+851,Kaya Vitamin C,0.9
+852,Rendah Kalori,0.95
+852,Rendah Lemak,0.85
+852,Kaya Vitamin C,0.9
+853,Rendah Lemak,0.85
+853,Kaya Zat Besi,0.95
+854,Rendah Kalori,0.95
+854,Rendah Lemak,0.85
+855,Rendah Lemak,0.85
+856,Rendah Kalori,0.95
+856,Rendah Lemak,0.85
+856,Kaya Vitamin C,0.9
+857,Rendah Lemak,0.85
+858,Rendah Lemak,0.85
+858,Tinggi Gula / Kalori Kosong,0.95
+859,Rendah Lemak,0.85
+859,Tinggi Karbohidrat Kompleks,0.85
+860,Padat Energi,0.9
+860,Rendah Lemak,0.85
+860,Tinggi Karbohidrat Kompleks,0.85
+861,Rendah Kalori,0.95
+861,Rendah Lemak,0.85
+861,Kaya Vitamin C,0.9
+862,Rendah Kalori,0.95
+862,Rendah Lemak,0.85
+863,Rendah Kalori,0.95
+863,Rendah Lemak,0.85
+863,Kaya Vitamin C,0.9
+864,Rendah Kalori,0.95
+864,Rendah Lemak,0.85
+865,Rendah Kalori,0.95
+865,Rendah Lemak,0.85
+865,Kaya Vitamin C,0.9
+866,Rendah Kalori,0.95
+866,Rendah Lemak,0.85
+866,Kaya Vitamin C,0.9
+867,Rendah Kalori,0.95
+867,Rendah Lemak,0.85
+867,Kaya Vitamin C,0.9
+868,Rendah Lemak,0.85
+868,Kaya Vitamin C,0.9
+869,Rendah Kalori,0.95
+869,Rendah Lemak,0.85
+870,Rendah Kalori,0.95
+870,Rendah Lemak,0.85
+871,Rendah Kalori,0.95
+871,Rendah Lemak,0.85
+872,Tinggi Gula / Kalori Kosong,0.95
+873,Rendah Lemak,0.85
+874,Rendah Lemak,0.85
+875,Rendah Kalori,0.95
+875,Rendah Lemak,0.85
+878,Kaya Zat Besi,0.95
+880,Tinggi Gula / Kalori Kosong,0.95
+881,Rendah Kalori,0.95
+881,Rendah Lemak,0.85
+881,Kaya Vitamin C,0.9
+882,Rendah Lemak,0.85
+882,Tinggi Gula / Kalori Kosong,0.95
+883,Rendah Kalori,0.95
+883,Rendah Lemak,0.85
+884,Rendah Kalori,0.95
+884,Rendah Lemak,0.85
+885,Tinggi Protein,0.95
+885,Padat Energi,0.9
+885,Rendah Lemak,0.85
+887,Rendah Kalori,0.95
+887,Rendah Lemak,0.85
+888,Padat Energi,0.9
+889,Rendah Kalori,0.95
+889,Kaya Zat Besi,0.95
+890,Rendah Kalori,0.95
+890,Rendah Lemak,0.85
+891,Padat Energi,0.9
+891,Rendah Lemak,0.85
+891,Kaya Zat Besi,0.95
+892,Rendah Kalori,0.95
+893,Rendah Kalori,0.95
+894,Rendah Kalori,0.95
+894,Rendah Lemak,0.85
+895,Rendah Kalori,0.95
+895,Kaya Zat Besi,0.95
+896,Rendah Lemak,0.85
+896,Tinggi Karbohidrat Kompleks,0.85
+896,Kaya Zat Besi,0.95
+897,Rendah Kalori,0.95
+897,Rendah Lemak,0.85
+898,Tinggi Karbohidrat Kompleks,0.85
+899,Tinggi Karbohidrat Kompleks,0.85
+900,Rendah Kalori,0.95
+901,Rendah Lemak,0.85
+901,Tinggi Karbohidrat Kompleks,0.85
+902,Tinggi Gula / Kalori Kosong,0.95
+905,Tinggi Gula / Kalori Kosong,0.95
+906,Tinggi Gula / Kalori Kosong,0.95
+907,Tinggi Gula / Kalori Kosong,0.95
+908,Tinggi Gula / Kalori Kosong,0.95
+909,Tinggi Gula / Kalori Kosong,0.95
+910,Padat Energi,0.9
+910,Rendah Lemak,0.85
+910,Tinggi Karbohidrat Kompleks,0.85
+910,Kaya Zat Besi,0.95
+911,Tinggi Gula / Kalori Kosong,0.95
+912,Kaya Zat Besi,0.95
+913,Rendah Kalori,0.95
+913,Rendah Lemak,0.85
+913,Kaya Zat Besi,0.95
+914,Tinggi Protein,0.95
+914,Padat Energi,0.9
+914,Kaya Zat Besi,0.95
+915,Tinggi Protein,0.95
+915,Padat Energi,0.9
+915,Kaya Zat Besi,0.95
+916,Rendah Kalori,0.95
+916,Rendah Lemak,0.85
+917,Rendah Kalori,0.95
+917,Rendah Lemak,0.85
+918,Rendah Lemak,0.85
+919,Rendah Kalori,0.95
+919,Rendah Lemak,0.85
+920,Rendah Kalori,0.95
+920,Rendah Lemak,0.85
+921,Rendah Lemak,0.85
+921,Tinggi Karbohidrat Kompleks,0.85
+922,Rendah Lemak,0.85
+922,Tinggi Karbohidrat Kompleks,0.85
+924,Tinggi Karbohidrat Kompleks,0.85
+926,Padat Energi,0.9
+926,Rendah Lemak,0.85
+926,Tinggi Karbohidrat Kompleks,0.85
+927,Tinggi Karbohidrat Kompleks,0.85
+929,Rendah Kalori,0.95
+929,Rendah Lemak,0.85
+932,Padat Energi,0.9
+933,Kaya Zat Besi,0.95
+935,Kaya Zat Besi,0.95
+936,Padat Energi,0.9
+936,Tinggi Karbohidrat Kompleks,0.85
+936,Kaya Zat Besi,0.95
+937,Tinggi Protein,0.95
+937,Padat Energi,0.9
+937,Tinggi Karbohidrat Kompleks,0.85
+938,Padat Energi,0.9
+939,Padat Energi,0.9
+940,Padat Energi,0.9
+940,Tinggi Karbohidrat Kompleks,0.85
+940,Kaya Zat Besi,0.95
+941,Kaya Zat Besi,0.95
+942,Kaya Zat Besi,0.95
+944,Tinggi Karbohidrat Kompleks,0.85
+945,Rendah Kalori,0.95
+945,Rendah Lemak,0.85
+946,Rendah Kalori,0.95
+946,Rendah Lemak,0.85
+947,Padat Energi,0.9
+949,Rendah Kalori,0.95
+949,Rendah Lemak,0.85
+951,Rendah Kalori,0.95
+953,Rendah Lemak,0.85
+953,Tinggi Karbohidrat Kompleks,0.85
+954,Rendah Lemak,0.85
+954,Tinggi Karbohidrat Kompleks,0.85
+955,Rendah Kalori,0.95
+957,Rendah Kalori,0.95
+957,Rendah Lemak,0.85
+957,Kaya Vitamin C,0.9
+958,Tinggi Protein,0.95
+958,Padat Energi,0.9
+958,Kaya Zat Besi,0.95
+959,Rendah Lemak,0.85
+960,Rendah Kalori,0.95
+960,Rendah Lemak,0.85
+961,Rendah Kalori,0.95
+961,Rendah Lemak,0.85
+962,Rendah Kalori,0.95
+962,Rendah Lemak,0.85
+963,Rendah Kalori,0.95
+963,Rendah Lemak,0.85
+963,Kaya Vitamin C,0.9
+964,Rendah Kalori,0.95
+964,Rendah Lemak,0.85
+964,Kaya Vitamin C,0.9
+965,Kaya Zat Besi,0.95
+966,Rendah Lemak,0.85
+966,Tinggi Karbohidrat Kompleks,0.85
+967,Rendah Kalori,0.95
+967,Rendah Lemak,0.85
+968,Tinggi Protein,0.95
+969,Rendah Kalori,0.95
+969,Rendah Lemak,0.85
+970,Tinggi Protein,0.95
+971,Rendah Lemak,0.85
+972,Rendah Lemak,0.85
+972,Kaya Zat Besi,0.95
+973,Rendah Lemak,0.85
+976,Rendah Lemak,0.85
+976,Kaya Zat Besi,0.95
+977,Kaya Zat Besi,0.95
+978,Kaya Zat Besi,0.95
+979,Rendah Kalori,0.95
+979,Rendah Lemak,0.85
+980,Padat Energi,0.9
+981,Rendah Kalori,0.95
+981,Rendah Lemak,0.85
+982,Rendah Kalori,0.95
+982,Rendah Lemak,0.85
+982,Kaya Vitamin C,0.9
+983,Rendah Kalori,0.95
+983,Rendah Lemak,0.85
+983,Kaya Zat Besi,0.95
+984,Rendah Lemak,0.85
+984,Tinggi Gula / Kalori Kosong,0.95
+985,Rendah Lemak,0.85
+986,Rendah Kalori,0.95
+986,Rendah Lemak,0.85
+987,Tinggi Protein,0.95
+987,Rendah Lemak,0.85
+988,Tinggi Protein,0.95
+988,Rendah Lemak,0.85
+989,Tinggi Protein,0.95
+989,Padat Energi,0.9
+989,Rendah Lemak,0.85
+989,Kaya Zat Besi,0.95
+990,Tinggi Protein,0.95
+990,Rendah Lemak,0.85
+990,Kaya Zat Besi,0.95
+991,Tinggi Gula / Kalori Kosong,0.95
+992,Tinggi Protein,0.95
+992,Rendah Kalori,0.95
+992,Rendah Lemak,0.85
+993,Tinggi Protein,0.95
+994,Tinggi Protein,0.95
+995,Tinggi Protein,0.95
+995,Rendah Lemak,0.85
+995,Kaya Zat Besi,0.95
+996,Tinggi Protein,0.95
+996,Rendah Lemak,0.85
+996,Kaya Zat Besi,0.95
+998,Rendah Kalori,0.95
+998,Rendah Lemak,0.85
+999,Rendah Kalori,0.95
+999,Rendah Lemak,0.85
+1000,Rendah Kalori,0.95
+1000,Rendah Lemak,0.85
+1000,Kaya Vitamin C,0.9
+1001,Rendah Lemak,0.85
+1002,Rendah Lemak,0.85
+1002,Tinggi Gula / Kalori Kosong,0.95
+1003,Rendah Kalori,0.95
+1003,Rendah Lemak,0.85
+1004,Rendah Kalori,0.95
+1004,Rendah Lemak,0.85
+1005,Rendah Kalori,0.95
+1005,Rendah Lemak,0.85
+1006,Rendah Kalori,0.95
+1006,Rendah Lemak,0.85
+1007,Rendah Lemak,0.85
+1007,Kaya Vitamin C,0.9
+1008,Rendah Kalori,0.95
+1008,Rendah Lemak,0.85
+1009,Rendah Kalori,0.95
+1009,Rendah Lemak,0.85
+1010,Rendah Lemak,0.85
+1011,Rendah Lemak,0.85
+1011,Kaya Vitamin C,0.9
+1012,Rendah Lemak,0.85
+1013,Rendah Kalori,0.95
+1013,Rendah Lemak,0.85
+1014,Rendah Kalori,0.95
+1014,Rendah Lemak,0.85
+1015,Rendah Kalori,0.95
+1015,Rendah Lemak,0.85
+1016,Rendah Lemak,0.85
+1016,Tinggi Gula / Kalori Kosong,0.95
+1017,Rendah Kalori,0.95
+1017,Rendah Lemak,0.85
+1018,Rendah Kalori,0.95
+1018,Rendah Lemak,0.85
+1019,Rendah Kalori,0.95
+1019,Rendah Lemak,0.85
+1019,Kaya Zat Besi,0.95
+1019,Kaya Vitamin C,0.9
+1020,Tinggi Karbohidrat Kompleks,0.85
+1020,Kaya Zat Besi,0.95
+1021,Tinggi Protein,0.95
+1021,Kaya Zat Besi,0.95
+1022,Rendah Kalori,0.95
+1023,Rendah Kalori,0.95
+1023,Rendah Lemak,0.85
+1024,Rendah Kalori,0.95
+1024,Rendah Lemak,0.85
+1025,Rendah Kalori,0.95
+1025,Rendah Lemak,0.85
+1025,Kaya Zat Besi,0.95
+1026,Kaya Zat Besi,0.95
+1027,Rendah Lemak,0.85
+1027,Tinggi Gula / Kalori Kosong,0.95
+1028,Tinggi Protein,0.95
+1028,Rendah Lemak,0.85
+1029,Rendah Kalori,0.95
+1029,Rendah Lemak,0.85
+1030,Rendah Kalori,0.95
+1030,Rendah Lemak,0.85
+1030,Kaya Vitamin C,0.9
+1031,Rendah Kalori,0.95
+1031,Rendah Lemak,0.85
+1032,Rendah Kalori,0.95
+1032,Rendah Lemak,0.85
+1033,Rendah Kalori,0.95
+1033,Rendah Lemak,0.85
+1035,Tinggi Karbohidrat Kompleks,0.85
+1036,Rendah Lemak,0.85
+1036,Tinggi Karbohidrat Kompleks,0.85
+1037,Rendah Kalori,0.95
+1037,Rendah Lemak,0.85
+1037,Kaya Zat Besi,0.95
+1038,Tinggi Protein,0.95
+1038,Rendah Kalori,0.95
+1038,Rendah Lemak,0.85
+1039,Tinggi Protein,0.95
+1039,Padat Energi,0.9
+1040,Tinggi Protein,0.95
+1040,Rendah Kalori,0.95
+1040,Rendah Lemak,0.85
+1041,Rendah Kalori,0.95
+1041,Rendah Lemak,0.85
+1042,Kaya Zat Besi,0.95
+1043,Padat Energi,0.9
+1043,Kaya Zat Besi,0.95
+1044,Tinggi Protein,0.95
+1044,Padat Energi,0.9
+1044,Kaya Zat Besi,0.95
+1045,Tinggi Protein,0.95
+1045,Kaya Zat Besi,0.95
+1047,Rendah Kalori,0.95
+1047,Rendah Lemak,0.85
+1047,Kaya Vitamin C,0.9
+1050,Rendah Lemak,0.85
+1051,Rendah Lemak,0.85
+1052,Rendah Lemak,0.85
+1052,Kaya Zat Besi,0.95
+1053,Kaya Zat Besi,0.95
+1054,Rendah Kalori,0.95
+1054,Rendah Lemak,0.85
+1055,Tinggi Protein,0.95
+1055,Padat Energi,0.9
+1055,Kaya Zat Besi,0.95
+1056,Rendah Kalori,0.95
+1056,Rendah Lemak,0.85
+1056,Kaya Zat Besi,0.95
+1057,Tinggi Protein,0.95
+1057,Kaya Zat Besi,0.95
+1058,Tinggi Protein,0.95
+1058,Padat Energi,0.9
+1058,Tinggi Karbohidrat Kompleks,0.85
+1059,Rendah Lemak,0.85
+1059,Tinggi Karbohidrat Kompleks,0.85
+1060,Rendah Lemak,0.85
+1060,Tinggi Karbohidrat Kompleks,0.85
+1061,Rendah Lemak,0.85
+1061,Tinggi Karbohidrat Kompleks,0.85
+1062,Tinggi Karbohidrat Kompleks,0.85
+1063,Rendah Lemak,0.85
+1063,Tinggi Karbohidrat Kompleks,0.85
+1064,Tinggi Gula / Kalori Kosong,0.95
+1065,Rendah Lemak,0.85
+1065,Tinggi Karbohidrat Kompleks,0.85
+1066,Rendah Lemak,0.85
+1066,Tinggi Karbohidrat Kompleks,0.85
+1066,Kaya Zat Besi,0.95
+1067,Rendah Lemak,0.85
+1067,Tinggi Karbohidrat Kompleks,0.85
+1068,Tinggi Karbohidrat Kompleks,0.85
+1069,Rendah Kalori,0.95
+1069,Rendah Lemak,0.85
+1070,Rendah Kalori,0.95
+1070,Rendah Lemak,0.85
+1070,Kaya Vitamin C,0.9
+1071,Rendah Kalori,0.95
+1071,Rendah Lemak,0.85
+1071,Kaya Zat Besi,0.95
+1072,Rendah Lemak,0.85
+1072,Tinggi Gula / Kalori Kosong,0.95
+1076,Rendah Kalori,0.95
+1076,Rendah Lemak,0.85
+1077,Tinggi Protein,0.95
+1077,Kaya Zat Besi,0.95
+1078,Tinggi Protein,0.95
+1078,Rendah Kalori,0.95
+1079,Tinggi Protein,0.95
+1079,Kaya Zat Besi,0.95
+1080,Tinggi Protein,0.95
+1080,Padat Energi,0.9
+1080,Kaya Zat Besi,0.95
+1081,Tinggi Protein,0.95
+1081,Padat Energi,0.9
+1081,Kaya Zat Besi,0.95
+1082,Tinggi Protein,0.95
+1082,Padat Energi,0.9
+1082,Kaya Zat Besi,0.95
+1083,Tinggi Protein,0.95
+1083,Kaya Zat Besi,0.95
+1084,Tinggi Protein,0.95
+1084,Kaya Zat Besi,0.95
+1085,Padat Energi,0.9
+1087,Tinggi Protein,0.95
+1087,Rendah Kalori,0.95
+1087,Rendah Lemak,0.85
+1088,Tinggi Protein,0.95
+1088,Kaya Zat Besi,0.95
+1089,Tinggi Protein,0.95
+1089,Padat Energi,0.9
+1089,Kaya Zat Besi,0.95
+1090,Rendah Kalori,0.95
+1091,Tinggi Protein,0.95
+1091,Kaya Zat Besi,0.95
+1091,Kaya Vitamin C,0.9
+1092,Kaya Zat Besi,0.95
+1092,Kaya Vitamin C,0.9
+1093,Tinggi Protein,0.95
+1093,Padat Energi,0.9
+1093,Kaya Zat Besi,0.95
+1094,Tinggi Protein,0.95
+1094,Padat Energi,0.9
+1094,Kaya Zat Besi,0.95
+1095,Kaya Zat Besi,0.95
+1096,Tinggi Protein,0.95
+1096,Padat Energi,0.9
+1096,Rendah Lemak,0.85
+1096,Kaya Zat Besi,0.95
+1097,Tinggi Protein,0.95
+1097,Padat Energi,0.9
+1097,Kaya Zat Besi,0.95
+1098,Tinggi Protein,0.95
+1098,Padat Energi,0.9
+1098,Kaya Zat Besi,0.95
+1099,Rendah Lemak,0.85
+1100,Padat Energi,0.9
+1101,Tinggi Protein,0.95
+1101,Rendah Kalori,0.95
+1101,Rendah Lemak,0.85
+1102,Tinggi Protein,0.95
+1102,Kaya Zat Besi,0.95
+1103,Padat Energi,0.9
+1103,Kaya Zat Besi,0.95
+1104,Kaya Zat Besi,0.95
+1105,Rendah Kalori,0.95
+1105,Rendah Lemak,0.85
+1106,Rendah Kalori,0.95
+1106,Rendah Lemak,0.85
+1107,Rendah Kalori,0.95
+1107,Rendah Lemak,0.85
+1107,Kaya Vitamin C,0.9
+1108,Rendah Kalori,0.95
+1108,Rendah Lemak,0.85
+1108,Kaya Vitamin C,0.9
+1109,Rendah Kalori,0.95
+1109,Rendah Lemak,0.85
+1110,Rendah Kalori,0.95
+1111,Rendah Kalori,0.95
+1111,Rendah Lemak,0.85
+1111,Kaya Vitamin C,0.9
+1112,Rendah Kalori,0.95
+1112,Rendah Lemak,0.85
+1112,Kaya Vitamin C,0.9
+1113,Rendah Kalori,0.95
+1113,Rendah Lemak,0.85
+1113,Kaya Zat Besi,0.95
+1114,Rendah Kalori,0.95
+1114,Rendah Lemak,0.85
+1117,Rendah Kalori,0.95
+1117,Rendah Lemak,0.85
+1118,Rendah Kalori,0.95
+1118,Rendah Lemak,0.85
+1118,Kaya Vitamin C,0.9
+1119,Rendah Kalori,0.95
+1119,Rendah Lemak,0.85
+1119,Kaya Vitamin C,0.9
+1120,Rendah Kalori,0.95
+1120,Rendah Lemak,0.85
+1121,Rendah Kalori,0.95
+1121,Rendah Lemak,0.85
+1121,Kaya Zat Besi,0.95
+1122,Rendah Kalori,0.95
+1122,Rendah Lemak,0.85
+1123,Rendah Kalori,0.95
+1123,Rendah Lemak,0.85
+1124,Rendah Kalori,0.95
+1124,Rendah Lemak,0.85
+1125,Rendah Kalori,0.95
+1125,Rendah Lemak,0.85
+1125,Kaya Vitamin C,0.9
+1126,Rendah Kalori,0.95
+1126,Rendah Lemak,0.85
+1127,Rendah Kalori,0.95
+1127,Rendah Lemak,0.85
+1128,Tinggi Karbohidrat Kompleks,0.85
+1129,Rendah Kalori,0.95
+1129,Rendah Lemak,0.85
+1130,Rendah Lemak,0.85
+1130,Tinggi Karbohidrat Kompleks,0.85
+1131,Rendah Kalori,0.95
+1131,Rendah Lemak,0.85
+1132,Padat Energi,0.9
+1133,Tinggi Karbohidrat Kompleks,0.85
+1134,Rendah Lemak,0.85
+1134,Tinggi Gula / Kalori Kosong,0.95
+1135,Kaya Zat Besi,0.95
+1136,Padat Energi,0.9
+1137,Rendah Kalori,0.95
+1139,Rendah Lemak,0.85
+1139,Tinggi Karbohidrat Kompleks,0.85
+1140,Rendah Lemak,0.85
+1140,Tinggi Karbohidrat Kompleks,0.85
+1141,Rendah Kalori,0.95
+1141,Rendah Lemak,0.85
+1142,Rendah Kalori,0.95
+1142,Rendah Lemak,0.85
+1142,Kaya Vitamin C,0.9
+1143,Rendah Lemak,0.85
+1143,Tinggi Gula / Kalori Kosong,0.95
+1144,Rendah Kalori,0.95
+1144,Kaya Zat Besi,0.95
+1145,Rendah Kalori,0.95
+1145,Rendah Lemak,0.85
+1146,Rendah Kalori,0.95
+1146,Rendah Lemak,0.85
+1147,Rendah Kalori,0.95
+1147,Rendah Lemak,0.85
+1148,Rendah Kalori,0.95
+1148,Rendah Lemak,0.85
+1148,Kaya Zat Besi,0.95
+1149,Rendah Kalori,0.95
+1149,Rendah Lemak,0.85
+1150,Rendah Kalori,0.95
+1150,Rendah Lemak,0.85
+1151,Rendah Kalori,0.95
+1151,Kaya Zat Besi,0.95
+1152,Rendah Kalori,0.95
+1152,Rendah Lemak,0.85
+1156,Rendah Kalori,0.95
+1157,Rendah Kalori,0.95
+1157,Rendah Lemak,0.85
+1158,Rendah Kalori,0.95
+1158,Kaya Zat Besi,0.95
+1162,Rendah Kalori,0.95
+1163,Kaya Zat Besi,0.95
+1165,Rendah Lemak,0.85
+1165,Kaya Zat Besi,0.95
+1166,Rendah Kalori,0.95
+1166,Rendah Lemak,0.85
+1167,Rendah Kalori,0.95
+1167,Rendah Lemak,0.85
+1168,Rendah Kalori,0.95
+1168,Rendah Lemak,0.85
+1168,Kaya Vitamin C,0.9
+1169,Rendah Lemak,0.85
+1169,Kaya Vitamin C,0.9
+1170,Tinggi Protein,0.95
+1170,Padat Energi,0.9
+1170,Kaya Zat Besi,0.95
+1170,Kaya Vitamin C,0.9
+1171,Tinggi Protein,0.95
+1171,Padat Energi,0.9
+1172,Rendah Kalori,0.95
+1172,Rendah Lemak,0.85
+1172,Kaya Zat Besi,0.95
+1173,Rendah Kalori,0.95
+1173,Rendah Lemak,0.85
+1174,Padat Energi,0.9
+1177,Rendah Kalori,0.95
+1178,Rendah Kalori,0.95
+1178,Rendah Lemak,0.85
+1179,Tinggi Protein,0.95
+1179,Padat Energi,0.9
+1179,Rendah Lemak,0.85
+1180,Rendah Kalori,0.95
+1180,Rendah Lemak,0.85
+1182,Rendah Kalori,0.95
+1182,Rendah Lemak,0.85
+1183,Rendah Kalori,0.95
+1183,Rendah Lemak,0.85
+1184,Rendah Kalori,0.95
+1184,Rendah Lemak,0.85
+1185,Rendah Lemak,0.85
+1185,Tinggi Gula / Kalori Kosong,0.95
+1185,Kaya Zat Besi,0.95
+1186,Rendah Kalori,0.95
+1187,Kaya Zat Besi,0.95
+1188,Padat Energi,0.9
+1188,Kaya Zat Besi,0.95
+1189,Kaya Zat Besi,0.95
+1190,Rendah Kalori,0.95
+1190,Rendah Lemak,0.85
+1191,Rendah Lemak,0.85
+1191,Tinggi Karbohidrat Kompleks,0.85
+1192,Rendah Kalori,0.95
+1192,Rendah Lemak,0.85
+1193,Rendah Kalori,0.95
+1193,Rendah Lemak,0.85
+1194,Rendah Kalori,0.95
+1194,Rendah Lemak,0.85
+1196,Rendah Kalori,0.95
+1196,Rendah Lemak,0.85
+1196,Kaya Zat Besi,0.95
+1197,Rendah Kalori,0.95
+1197,Rendah Lemak,0.85
+1197,Kaya Vitamin C,0.9
+1198,Rendah Kalori,0.95
+1198,Rendah Lemak,0.85
+1199,Rendah Kalori,0.95
+1199,Rendah Lemak,0.85
+1201,Rendah Kalori,0.95
+1201,Rendah Lemak,0.85
+1202,Rendah Lemak,0.85
+1202,Tinggi Karbohidrat Kompleks,0.85
+1203,Rendah Lemak,0.85
+1203,Tinggi Karbohidrat Kompleks,0.85
+1204,Rendah Lemak,0.85
+1204,Tinggi Karbohidrat Kompleks,0.85
+1205,Kaya Zat Besi,0.95
+1206,Padat Energi,0.9
+1206,Tinggi Karbohidrat Kompleks,0.85
+1206,Kaya Zat Besi,0.95
+1207,Rendah Kalori,0.95
+1207,Rendah Lemak,0.85
+1208,Rendah Kalori,0.95
+1208,Kaya Zat Besi,0.95
+1209,Tinggi Protein,0.95
+1209,Rendah Lemak,0.85
+1210,Tinggi Protein,0.95
+1210,Padat Energi,0.9
+1211,Tinggi Protein,0.95
+1211,Padat Energi,0.9
+1212,Rendah Kalori,0.95
+1212,Rendah Lemak,0.85
+1213,Padat Energi,0.9
+1213,Rendah Lemak,0.85
+1214,Rendah Kalori,0.95
+1214,Rendah Lemak,0.85
+1216,Tinggi Protein,0.95
+1216,Padat Energi,0.9
+1217,Rendah Kalori,0.95
+1217,Rendah Lemak,0.85
+1218,Tinggi Protein,0.95
+1218,Padat Energi,0.9
+1219,Tinggi Protein,0.95
+1219,Padat Energi,0.9
+1219,Kaya Zat Besi,0.95
+1221,Tinggi Protein,0.95
+1221,Padat Energi,0.9
+1221,Kaya Zat Besi,0.95
+1222,Rendah Kalori,0.95
+1222,Rendah Lemak,0.85
+1223,Rendah Kalori,0.95
+1223,Rendah Lemak,0.85
+1224,Tinggi Protein,0.95
+1224,Padat Energi,0.9
+1225,Tinggi Protein,0.95
+1225,Padat Energi,0.9
+1225,Kaya Zat Besi,0.95
+1226,Kaya Zat Besi,0.95
+1228,Kaya Zat Besi,0.95
+1230,Tinggi Protein,0.95
+1230,Padat Energi,0.9
+1231,Rendah Kalori,0.95
+1231,Kaya Zat Besi,0.95
+1232,Rendah Kalori,0.95
+1232,Rendah Lemak,0.85
+1233,Rendah Kalori,0.95
+1233,Rendah Lemak,0.85
+1233,Kaya Zat Besi,0.95
+1234,Tinggi Protein,0.95
+1234,Padat Energi,0.9
+1235,Rendah Lemak,0.85
+1235,Kaya Zat Besi,0.95
+1236,Tinggi Protein,0.95
+1237,Kaya Zat Besi,0.95
+1238,Tinggi Protein,0.95
+1238,Padat Energi,0.9
+1238,Kaya Zat Besi,0.95
+1239,Tinggi Protein,0.95
+1239,Kaya Zat Besi,0.95
+1240,Rendah Lemak,0.85
+1240,Kaya Zat Besi,0.95
+1241,Rendah Lemak,0.85
+1241,Kaya Zat Besi,0.95
+1242,Tinggi Protein,0.95
+1242,Rendah Lemak,0.85
+1242,Kaya Zat Besi,0.95
+1244,Tinggi Protein,0.95
+1244,Padat Energi,0.9
+1244,Kaya Zat Besi,0.95
+1245,Rendah Lemak,0.85
+1246,Rendah Kalori,0.95
+1246,Rendah Lemak,0.85
+1246,Kaya Zat Besi,0.95
+1247,Rendah Lemak,0.85
+1248,Rendah Lemak,0.85
+1248,Tinggi Karbohidrat Kompleks,0.85
+1249,Rendah Lemak,0.85
+1249,Tinggi Karbohidrat Kompleks,0.85
+1250,Rendah Lemak,0.85
+1250,Tinggi Karbohidrat Kompleks,0.85
+1251,Rendah Lemak,0.85
+1251,Tinggi Karbohidrat Kompleks,0.85
+1251,Kaya Zat Besi,0.95
+1252,Rendah Lemak,0.85
+1252,Tinggi Karbohidrat Kompleks,0.85
+1253,Rendah Lemak,0.85
+1253,Tinggi Karbohidrat Kompleks,0.85
+1254,Rendah Lemak,0.85
+1254,Tinggi Karbohidrat Kompleks,0.85
+1255,Tinggi Protein,0.95
+1255,Padat Energi,0.9
+1255,Kaya Zat Besi,0.95
+1256,Padat Energi,0.9
+1256,Tinggi Karbohidrat Kompleks,0.85
+1257,Padat Energi,0.9
+1257,Tinggi Karbohidrat Kompleks,0.85
+1258,Tinggi Protein,0.95
+1258,Padat Energi,0.9
+1258,Tinggi Karbohidrat Kompleks,0.85
+1259,Tinggi Protein,0.95
+1259,Padat Energi,0.9
+1259,Kaya Zat Besi,0.95
+1260,Rendah Lemak,0.85
+1260,Tinggi Karbohidrat Kompleks,0.85
+1261,Rendah Lemak,0.85
+1261,Tinggi Karbohidrat Kompleks,0.85
+1261,Kaya Zat Besi,0.95
+1262,Rendah Lemak,0.85
+1262,Tinggi Karbohidrat Kompleks,0.85
+1262,Kaya Zat Besi,0.95
+1263,Rendah Lemak,0.85
+1263,Tinggi Karbohidrat Kompleks,0.85
+1264,Rendah Lemak,0.85
+1264,Tinggi Karbohidrat Kompleks,0.85
+1264,Kaya Zat Besi,0.95
+1265,Rendah Lemak,0.85
+1265,Tinggi Karbohidrat Kompleks,0.85
+1266,Rendah Lemak,0.85
+1266,Tinggi Karbohidrat Kompleks,0.85
+1266,Kaya Zat Besi,0.95
+1267,Tinggi Protein,0.95
+1267,Padat Energi,0.9
+1268,Tinggi Protein,0.95
+1268,Padat Energi,0.9
+1268,Kaya Zat Besi,0.95
+1268,Kaya Vitamin C,0.9
+1269,Tinggi Protein,0.95
+1269,Padat Energi,0.9
+1269,Rendah Lemak,0.85
+1270,Rendah Lemak,0.85
+1270,Tinggi Karbohidrat Kompleks,0.85
+1270,Kaya Zat Besi,0.95
+1271,Padat Energi,0.9
+1271,Rendah Lemak,0.85
+1271,Tinggi Karbohidrat Kompleks,0.85
+1272,Rendah Lemak,0.85
+1272,Tinggi Karbohidrat Kompleks,0.85
+1272,Kaya Zat Besi,0.95
+1273,Tinggi Protein,0.95
+1273,Rendah Lemak,0.85
+1273,Kaya Zat Besi,0.95
+1274,Tinggi Protein,0.95
+1274,Kaya Zat Besi,0.95
+1275,Tinggi Protein,0.95
+1275,Kaya Zat Besi,0.95
+1276,Tinggi Protein,0.95
+1276,Kaya Zat Besi,0.95
+1277,Tinggi Protein,0.95
+1277,Padat Energi,0.9
+1277,Kaya Zat Besi,0.95
+1278,Tinggi Protein,0.95
+1278,Padat Energi,0.9
+1278,Kaya Zat Besi,0.95
+1279,Rendah Kalori,0.95
+1279,Rendah Lemak,0.85
+1281,Rendah Kalori,0.95
+1281,Rendah Lemak,0.85
+1282,Rendah Kalori,0.95
+1282,Rendah Lemak,0.85
+1283,Rendah Kalori,0.95
+1283,Rendah Lemak,0.85
+1284,Rendah Kalori,0.95
+1284,Rendah Lemak,0.85
+1285,Rendah Kalori,0.95
+1285,Rendah Lemak,0.85
+1286,Rendah Kalori,0.95
+1286,Rendah Lemak,0.85
+1287,Rendah Kalori,0.95
+1287,Rendah Lemak,0.85
+1288,Rendah Kalori,0.95
+1288,Rendah Lemak,0.85
+1289,Rendah Kalori,0.95
+1289,Rendah Lemak,0.85
+1290,Rendah Kalori,0.95
+1290,Rendah Lemak,0.85
+1291,Rendah Kalori,0.95
+1291,Rendah Lemak,0.85
+1292,Rendah Kalori,0.95
+1292,Rendah Lemak,0.85
+1293,Tinggi Protein,0.95
+1293,Padat Energi,0.9
+1293,Kaya Zat Besi,0.95
+1294,Rendah Lemak,0.85
+1295,Rendah Lemak,0.85
+1295,Tinggi Karbohidrat Kompleks,0.85
+1295,Kaya Zat Besi,0.95
+1296,Tinggi Karbohidrat Kompleks,0.85
+1296,Kaya Zat Besi,0.95
+1298,Rendah Kalori,0.95
+1298,Rendah Lemak,0.85
+1299,Rendah Kalori,0.95
+1299,Rendah Lemak,0.85
+1300,Rendah Kalori,0.95
+1300,Rendah Lemak,0.85
+1301,Rendah Kalori,0.95
+1301,Rendah Lemak,0.85
+1302,Rendah Kalori,0.95
+1302,Rendah Lemak,0.85
+1303,Rendah Kalori,0.95
+1303,Rendah Lemak,0.85
+1304,Rendah Kalori,0.95
+1304,Rendah Lemak,0.85
+1305,Rendah Kalori,0.95
+1305,Rendah Lemak,0.85
+1305,Kaya Vitamin C,0.9
+1306,Rendah Kalori,0.95
+1306,Rendah Lemak,0.85
+1306,Kaya Vitamin C,0.9
+1308,Rendah Kalori,0.95
+1308,Kaya Vitamin C,0.9
+1309,Rendah Lemak,0.85
+1309,Tinggi Karbohidrat Kompleks,0.85
+1310,Rendah Lemak,0.85
+1310,Tinggi Karbohidrat Kompleks,0.85
+1311,Rendah Kalori,0.95
+1311,Rendah Lemak,0.85
+1311,Kaya Vitamin C,0.9
+1312,Rendah Kalori,0.95
+1312,Rendah Lemak,0.85
+1312,Kaya Vitamin C,0.9
+1313,Rendah Kalori,0.95
+1313,Rendah Lemak,0.85
+1314,Rendah Lemak,0.85
+1315,Rendah Lemak,0.85
+1315,Tinggi Karbohidrat Kompleks,0.85
+1316,Rendah Lemak,0.85
+1318,Rendah Lemak,0.85
+1319,Rendah Kalori,0.95
+1319,Rendah Lemak,0.85
+1319,Kaya Vitamin C,0.9
+1320,Rendah Lemak,0.85
+1320,Tinggi Karbohidrat Kompleks,0.85
+1321,Rendah Kalori,0.95
+1321,Rendah Lemak,0.85
+1322,Rendah Kalori,0.95
+1322,Rendah Lemak,0.85
+1323,Tinggi Protein,0.95
+1323,Rendah Kalori,0.95
+1323,Rendah Lemak,0.85
+1324,Tinggi Protein,0.95
+1324,Padat Energi,0.9
+1324,Rendah Lemak,0.85
+1325,Tinggi Protein,0.95
+1325,Padat Energi,0.9
+1325,Kaya Zat Besi,0.95
+1326,Tinggi Protein,0.95
+1326,Padat Energi,0.9
+1327,Tinggi Protein,0.95
+1327,Rendah Kalori,0.95
+1327,Rendah Lemak,0.85
+1327,Kaya Zat Besi,0.95
+1328,Padat Energi,0.9
+1330,Rendah Kalori,0.95
+1330,Rendah Lemak,0.85
+1330,Tinggi Karbohidrat Kompleks,0.85
+1331,Rendah Kalori,0.95
+1331,Rendah Lemak,0.85
+1333,Rendah Kalori,0.95
+1333,Rendah Lemak,0.85
+1334,Padat Energi,0.9
+1334,Rendah Lemak,0.85
+1334,Tinggi Karbohidrat Kompleks,0.85
+1335,Rendah Lemak,0.85
+1335,Kaya Zat Besi,0.95
+1336,Rendah Kalori,0.95
+1336,Rendah Lemak,0.85
+1337,Tinggi Gula / Kalori Kosong,0.95
+1337,Kaya Zat Besi,0.95
+1338,Tinggi Protein,0.95
+1338,Padat Energi,0.9
+1338,Kaya Zat Besi,0.95
+1340,Kaya Zat Besi,0.95
+1340,Kaya Vitamin C,0.9
+1341,Padat Energi,0.9
+1342,Rendah Kalori,0.95
+1342,Rendah Lemak,0.85
+1343,Rendah Kalori,0.95
+1343,Rendah Lemak,0.85
+1344,Rendah Kalori,0.95
+1344,Rendah Lemak,0.85
+1345,Rendah Lemak,0.85
+1345,Kaya Zat Besi,0.95
+1346,Rendah Kalori,0.95
+1346,Rendah Lemak,0.85

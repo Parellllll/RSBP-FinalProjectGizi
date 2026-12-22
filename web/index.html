@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GiziGraph ID — Sistem Berbasis Pengetahuan Gizi Pangan Indonesia (Neo4j Semantic Network)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>
+          GiziGraph ID
+          <span class="brand-badge">RSBP v2.0 • Semantic Network + FOL</span>
+        </h1>
+        <p>Sistem Rekomendasi Gizi Pangan Indonesia Berbasis Semantic Network &amp; Neo4j • Teknik Informatika ITS</p>
+      </div>
+      <div class="top-stats" id="topStats"></div>
+    </div>
+  </header>
+
+  <nav class="tabs-wrap">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="consult">1. Konsultasi Menu (CQ1)</button>
+      <button class="tab-btn" data-tab="graph">2. Visualisasi Graf Semantik</button>
+      <button class="tab-btn" data-tab="reasoning">3. Uji Penalaran (CQ2–CQ4, CQ6)</button>
+      <button class="tab-btn" data-tab="eval">4. Evaluasi Topologi &amp; PageRank (CQ5)</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ==================== TAB 1: KONSULTASI ==================== -->
+    <section id="tab-consult" class="tab-panel active">
+      <div class="grid-main">
+        <aside>
+          <div class="card">
+            <h2>Parameter Konsultasi Gizi</h2>
+            <p class="section-sub">Asumsi Dunia Tertutup (CWA): hanya kondisi yang dicentang yang mengaktifkan aturan larangan.</p>
+
+            <label class="field-label" for="selectTujuan">Tujuan Gizi (:TujuanGizi)</label>
+            <select id="selectTujuan"></select>
+
+            <label class="field-label">Kondisi Khusus (:KondisiKhusus)</label>
+            <div class="check-list" id="kondisiChecks"></div>
+
+            <label class="field-label" for="selectKategori">Filter Kategori Pangan</label>
+            <select id="selectKategori">
+              <option value="">Semua 13 Kategori Pangan</option>
+            </select>
+
+            <label class="field-label" for="searchFood">Cari Nama Pangan</label>
+            <input type="text" id="searchFood" placeholder="Mis. ikan, tempe, ayam, pisang, soto..." />
+
+            <label class="field-label">Filter Kualitas Menu (v2.0)</label>
+            <div class="toggle-row">
+              <span>Hanya Menu Konsumsi Lazim</span>
+              <input type="checkbox" id="toggleLazim" checked />
+            </div>
+            <div class="toggle-row">
+              <span>Hanya Pangan Halal</span>
+              <input type="checkbox" id="toggleHalal" />
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Kueri Cypher Ekuivalen (Neo4j)</h3>
+            <p class="section-sub">Otomatis tersinkron dengan pilihan Anda — siap tempel ke Neo4j Browser.</p>
+            <button class="btn btn-outline btn-sm" id="btnCopyCypher">Salin Kueri Cypher</button>
+            <div class="cypher-box" id="liveCypherBox"></div>
+          </div>
+        </aside>
+
+        <div>
+          <div class="results-header">
+            <div class="results-count" id="consultSummary">Memuat basis pengetahuan...</div>
+            <div style="display:flex; gap:0.5rem; align-items:center;">
+              <label for="limitSelect" style="font-size:0.82rem; color:var(--muted);">Tampilkan:</label>
+              <select id="limitSelect" style="width:auto; padding:0.35rem 0.6rem;">
+                <option value="12" selected>Top 12</option>
+                <option value="24">Top 24</option>
+                <option value="50">Top 50</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="food-grid" id="foodResults"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: GRAPH EXPLORER ==================== -->
+    <section id="tab-graph" class="tab-panel">
+      <div class="card" style="margin-bottom:1rem;">
+        <div style="display:flex; flex-wrap:wrap; gap:0.85rem; align-items:flex-end;">
+          <div style="flex:1; min-width:260px;">
+            <label class="field-label" style="margin-top:0;" for="graphFoodInput">Pilih Entitas Makanan (:Makanan) untuk Inspeksi Subgraf Multi-Hop</label>
+            <input type="text" id="graphFoodInput" list="foodDatalist" placeholder="Ketik nama makanan, mis. Keju, Es Krim (Coconut milk), Ares sayur..." />
+            <datalist id="foodDatalist"></datalist>
+          </div>
+          <button class="btn btn-primary" id="btnRenderGraph">Tampilkan Subgraf</button>
+        </div>
+        <div class="preset-chips" id="graphPresets"></div>
+      </div>
+
+      <div class="graph-layout">
+        <div class="graph-canvas-wrap">
+          <div class="graph-legend">
+            <span class="legend-chip"><span class="legend-dot" style="background:#EC4899"></span>Makanan</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#F59E0B"></span>KategoriPangan</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#10B981"></span>Bahan</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#06B6D4"></span>ProfilGizi</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#3B82F6"></span>TujuanGizi</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#8B5CF6"></span>ZatGizi</span>
+            <span class="legend-chip"><span class="legend-dot" style="background:#EF4444"></span>KondisiKhusus</span>
+          </div>
+          <svg id="graphSvg" viewBox="0 0 880 540"></svg>
+        </div>
+
+        <div class="card" id="nodeInspector">
+          <h3>Detail Simpul (Node Inspector)</h3>
+          <p class="section-sub">Klik simpul mana saja pada kanvas graf untuk melihat properti lengkapnya. Setiap gelembung menampilkan properti <code>name</code>/<code>nama</code> asli (bukan <code>false</code>).</p>
+          <div id="inspectorContent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: CQ2, CQ3, CQ4, CQ6 ==================== -->
+    <section id="tab-reasoning" class="tab-panel">
+      <div class="card">
+        <h2>CQ2 — Audit Pewarisan Taksonomi <code>[:IS_A]</code>, Multi-Hop <code>:Bahan</code>, &amp; Defeasible Exception Handling</h2>
+        <p class="section-sub">Pengujian 38 item terdampak Intoleransi Laktosa: pemblokiran kategori Olahan Susu, deteksi bahan tersembunyi resep (Susu/Keju), vs pengecualian <code>bebas_laktosa = true</code>.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.85rem;" id="cq2Filters"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Nama Pangan</th>
+                <th>Kategori Pangan</th>
+                <th>Bahan Terdeteksi</th>
+                <th>bebas_laktosa</th>
+                <th>Keputusan Penalaran</th>
+              </tr>
+            </thead>
+            <tbody id="cq2TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>CQ4 — Substitusi Pangan Cerdas (Hibrida Louvain + Kemiripan Profil &amp; Zat Gizi)</h2>
+        <p class="section-sub">Jika suatu makanan diblokir oleh kondisi kesehatan, mesin inferensi mencari pengganti aman dalam kluster Louvain serupa atau lintas-kluster berdasarkan kesamaan profil gizi &amp; zat gizi (Jaccard).</p>
+        <div style="display:grid; grid-template-columns: 1fr 1fr auto; gap:0.75rem; align-items:end; margin-bottom:1rem;">
+          <div>
+            <label class="field-label" style="margin-top:0;" for="subTargetInput">Pangan yang Diblokir</label>
+            <input type="text" id="subTargetInput" list="foodDatalist" value="Keju" />
+          </div>
+          <div>
+            <label class="field-label" style="margin-top:0;" for="subCondSelect">Kondisi Pembatas</label>
+            <select id="subCondSelect">
+              <option value="Intoleransi Laktosa,Kolesterol Tinggi">Intoleransi Laktosa + Kolesterol Tinggi</option>
+              <option value="Intoleransi Laktosa">Intoleransi Laktosa</option>
+              <option value="Diabetes Melitus,Hipertensi">Diabetes Melitus + Hipertensi</option>
+              <option value="Asam Urat,Kolesterol Tinggi">Asam Urat + Kolesterol Tinggi</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="btnRunSub">Cari Substitusi Aman</button>
+        </div>
+        <div id="cq4Banner" class="alert-banner" style="display:none;"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Alternatif Aman</th>
+                <th>Kategori</th>
+                <th>Mode Substitusi</th>
+                <th>Protein / Lemak / Kalori</th>
+                <th>Kalsium</th>
+                <th>Fitur Serupa (Jaccard)</th>
+              </tr>
+            </thead>
+            <tbody id="cq4TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:1rem;">
+        <div class="card" style="margin-top:0;">
+          <h2>CQ3 — Sinergi Penyerapan Zat Besi + Vitamin C</h2>
+          <p class="section-sub">Relasi kausal <code>[:MENINGKATKAN_PENYERAPAN]</code> (Vit C mereduksi Fe3+ menjadi Fe2+), menu lazim &amp; aman Hipertensi.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Sumber Zat Besi</th><th>Fe (mg)</th><th>Pasangan Vit C</th><th>Vit C (mg)</th></tr>
+              </thead>
+              <tbody id="cq3SinergiBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:0;">
+          <h2>CQ3b &amp; CQ6 — Peringatan Inhibitor Penyerapan Zat Besi</h2>
+          <p class="section-sub">Relasi <code>[:MENGHAMBAT_PENYERAPAN]</code> oleh <strong>Tanin/Kafein</strong> (teh/kopi) dan <strong>Kalsium dosis tinggi</strong> (&ge; 400 mg/100g, pasca perbaikan 21 bug ribuan TKPI).</p>
+          <h3 style="font-size:0.9rem; margin-top:0.5rem;">Inhibitor Tanin / Kafein (5 Minuman)</h3>
+          <div id="cq3InhibitorList" style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.9rem;"></div>
+          <h3 style="font-size:0.9rem;">Top-8 Pangan Kalsium Tinggi (Beri Jeda 1–2 Jam dari Sumber Fe)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Nama Pangan</th><th>Kategori</th><th>Kalsium (mg)</th></tr></thead>
+              <tbody id="cq6CaBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: EVALUASI & PERBAIKAN ==================== -->
+    <section id="tab-eval" class="tab-panel">
+      <div class="kpi-grid" id="evalKpis"></div>
+
+      <div class="two-col">
+        <div class="card" style="margin-top:0;">
+          <h2>CQ5 — Sentralitas PageRank 8 Simpul <code>:ProfilGizi</code></h2>
+          <p class="section-sub">Dihitung pada proyeksi graf tak berarah (damping = 0,85; 50 iterasi).</p>
+          <div id="pagerankBars"></div>
+        </div>
+
+        <div class="card" style="margin-top:0;">
+          <h2>Distribusi Komponen Graf (7 Simpul &amp; 8 Relasi)</h2>
+          <div class="two-col">
+            <div>
+              <h3 style="font-size:0.88rem;">7 Label Simpul</h3>
+              <table><tbody id="nodeDistBody"></tbody></table>
+            </div>
+            <div>
+              <h3 style="font-size:0.88rem;">8 Kosakata Relasi</h3>
+              <table><tbody id="relDistBody"></tbody></table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1rem;">
+        <h2>Ringkasan Perbaikan Pasca-Demo (Versi 2.0)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Aspek Perbaikan</th><th>Masalah Sebelumnya (Demo v1.0)</th><th>Solusi v2.0 &amp; Dampak Terukur</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Visualisasi Node Neo4j</strong></td>
+                <td>Gelembung <code>:Makanan</code> muncul tulisan <code>false</code> karena Neo4j Browser tidak mengenali properti Bahasa Indonesia <code>nama</code> dan mengambil properti alfabet pertama (<code>bebas_laktosa</code>).</td>
+                <td>Menambahkan properti <code>name</code> (sinkron dengan <code>nama</code>) pada seluruh 7 label simpul di CSV &amp; Cypher, mengubah string kosong menjadi <code>null</code>, serta menyediakan <code>neo4j_style.grass</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Bug Pemisah Ribuan TKPI</strong></td>
+                <td>49 nilai mikronutrien TKPI &ge; 1.000 mg (28 Natrium + 21 Kalsium) terparsing 1/1000x (mis. Keju 1.410 mg &rarr; 1,41; Misoa 3.064 mg &rarr; 3,064; Ikan Teri Nasi 1.000 mg &rarr; 1,0).</td>
+                <td>Seluruh 49 nilai dikoreksi ke satuan mg sebenarnya; menutup <strong>6 false negative Hipertensi</strong>, memulihkan <strong>26 relasi Natrium</strong> dan <strong>21 relasi Kalsium</strong> (total relasi naik 9.445 &rarr; 9.498).</td>
+              </tr>
+              <tr>
+                <td><strong>Kelayakan Menu &amp; Halal</strong></td>
+                <td>Rekomendasi Top-10 CQ1/CQ1b/CQ4 masih memunculkan produk samping/ekstrem (<em>Bungkil Biji Karet</em>, <em>Sapi dideh/darah</em>, <em>Buaya dendeng mentah</em>).</td>
+                <td>Pengayaan atribut <code>status_halal</code> (1.318 Halal / 28 Non-Halal) &amp; <code>kelayakan_menu</code> (1.240 Lazim / 71 Bahan Baku / 35 Terbatas) + pembersihan 7 typo spasi ganda nama makanan.</td>
+              </tr>
+              <tr>
+                <td><strong>Logika CQ4 &amp; Portabilitas</strong></td>
+                <td>CQ4 lupa cek larangan Kategori &amp; Bahan dan gagal saat kluster Louvain murni diblokir; skrip Cypher memuat path Linux hardcoded &amp; belum ada skrip Python ETL/loader.</td>
+                <td>CQ4 diperbarui menjadi Substitusi Hibrida (3-lapis kontraindikasi + fallback kemiripan profil Jaccard), ditambahkan CQ6 (inhibitor Kalsium-Fe), skrip Python lintas-OS, dan antarmuka web interaktif ini.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Resep & Detail -->
+  <div class="modal-backdrop" id="recipeModal">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+        <h2 id="modalTitle" style="margin:0;">Detail Pangan &amp; Resep</h2>
+        <button class="btn btn-outline btn-sm" id="btnCloseModal">Tutup</button>
+      </div>
+      <div id="modalBody" style="margin-top:0.9rem;"></div>
+    </div>
+  </div>
+
+  <footer>
+    <strong>GiziGraph ID</strong> — Proyek Akhir Rekayasa Sistem Berbasis Pengetahuan (RSBP) 2026 • Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember (ITS)<br />
+    Kelompok: Ageng Prayogo (5025241225), Farrel Prastita Ramadhan (5025241219), Safa Maulana Efendi (5025241227) • Dosen Pengampu: Dr. Adhatus Solichah Ahmadiyah, S.Kom., M.Sc.
+  </footer>
+
+  <script src="data/kg_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

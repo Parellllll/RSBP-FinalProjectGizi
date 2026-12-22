@@ -1,0 +1,116 @@
+/* ============================================================================
+ * neo4j_style.grass
+ * Stylesheet Visualisasi Neo4j Browser untuk Knowledge Graph Gizi Indonesia
+ *
+ * Cara Pakai di Neo4j Browser:
+ *   1. Ketik perintah `:style` pada kotak kueri Neo4j Browser lalu tekan Enter.
+ *   2. Drag & drop file `neo4j_style.grass` ini ke area drop stylesheet.
+ *   3. Seluruh gelembung node akan otomatis berwarna kontras per label dan
+ *      menampilkan nama makanan/kategori/kondisi (tidak lagi muncul `false`).
+ * ============================================================================ */
+
+node {
+  diameter: 56px;
+  color: #64748B;
+  border-color: #334155;
+  border-width: 2px;
+  text-color-internal: #FFFFFF;
+  font-size: 11px;
+  caption: "{name}";
+}
+
+node.Makanan {
+  color: #EC4899;
+  border-color: #BE185D;
+  text-color-internal: #FFFFFF;
+  diameter: 62px;
+  caption: "{nama}";
+}
+
+node.KategoriPangan {
+  color: #F59E0B;
+  border-color: #B45309;
+  text-color-internal: #1E293B;
+  diameter: 72px;
+  caption: "{nama}";
+}
+
+node.Bahan {
+  color: #10B981;
+  border-color: #047857;
+  text-color-internal: #FFFFFF;
+  diameter: 56px;
+  caption: "{nama}";
+}
+
+node.ProfilGizi {
+  color: #06B6D4;
+  border-color: #0E7490;
+  text-color-internal: #FFFFFF;
+  diameter: 66px;
+  caption: "{nama}";
+}
+
+node.TujuanGizi {
+  color: #3B82F6;
+  border-color: #1D4ED8;
+  text-color-internal: #FFFFFF;
+  diameter: 74px;
+  caption: "{nama}";
+}
+
+node.ZatGizi {
+  color: #8B5CF6;
+  border-color: #6D28D9;
+  text-color-internal: #FFFFFF;
+  diameter: 64px;
+  caption: "{nama}";
+}
+
+node.KondisiKhusus {
+  color: #EF4444;
+  border-color: #B91C1C;
+  text-color-internal: #FFFFFF;
+  diameter: 76px;
+  caption: "{nama}";
+}
+
+relationship {
+  color: #94A3B8;
+  shaft-width: 1.5px;
+  font-size: 9px;
+  padding: 3px;
+  text-color-external: #334155;
+  text-color-internal: #FFFFFF;
+  caption: "<type>";
+}
+
+relationship.MELARANG {
+  color: #EF4444;
+  shaft-width: 2.2px;
+}
+
+relationship.MEREKOMENDASIKAN {
+  color: #10B981;
+  shaft-width: 2px;
+}
+
+relationship.MENINGKATKAN_PENYERAPAN {
+  color: #059669;
+  shaft-width: 3px;
+}
+
+relationship.MENGHAMBAT_PENYERAPAN {
+  color: #DC2626;
+  shaft-width: 3px;
+}
+
+relationship.IS_A {
+  color: #F59E0B;
+  shaft-width: 1.8px;
+}
+
+relationship.MENDUKUNG {
+  color: #3B82F6;
+  shaft-width: 2.2px;
+}

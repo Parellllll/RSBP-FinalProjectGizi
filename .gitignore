@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & credentials
+.env
+*.local
+
+# Dokumen laporan, HKI, dan file lokal non-kode
+docs/
+hki/
+*.pdf
+*.docx
+.agents/
+.gemini/

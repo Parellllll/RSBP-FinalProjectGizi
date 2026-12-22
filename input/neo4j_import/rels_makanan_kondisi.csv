@@ -1,0 +1,2284 @@
+id_makanan,kondisi,rel,alasan
+1,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+2,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+2,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.3 g/100 g
+2,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+2,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+5,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (46.0 mg/100 g) meningkatkan absorpsi Fe
+7,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+8,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+8,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+8,Diabetes Melitus,MELARANG,Mengandung karbohidrat 41.3 g/100 g
+8,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.3 g/100 g
+9,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+10,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+11,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+11,Kolesterol Tinggi,MELARANG,Mengandung lemak 14 g/100 g
+12,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+12,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+12,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+13,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+13,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+13,Kolesterol Tinggi,MELARANG,Mengandung lemak 12 g/100 g
+14,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+17,Kolesterol Tinggi,MELARANG,Mengandung lemak 31.5 g/100 g
+18,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+18,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+22,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (1413 mg/100 g >= 400 mg)
+23,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.1 g/100 g
+24,Kolesterol Tinggi,MELARANG,Mengandung lemak 25 g/100 g
+25,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+26,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62.5 g/100 g
+27,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.7 mg/100 g)
+27,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.1 g/100 g
+28,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.4 mg/100 g)
+28,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.3 g/100 g
+29,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+30,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+30,Kolesterol Tinggi,MELARANG,Mengandung lemak 25 g/100 g
+31,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.4 mg/100 g)
+31,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+31,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (807 mg/100 g)
+31,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+31,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.2 g/100 g
+32,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+32,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+32,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (980 mg/100 g)
+32,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+33,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+33,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (kategori jeroan)
+34,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+34,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+34,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (771 mg/100 g)
+34,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+34,Kolesterol Tinggi,MELARANG,Mengandung lemak 16 g/100 g
+35,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.6 mg/100 g)
+35,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+35,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (800 mg/100 g)
+35,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+35,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (20.6 g/100 g), digoreng"
+36,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.8 mg/100 g)
+36,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+36,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+36,Kolesterol Tinggi,MELARANG,Mengandung lemak 12.2 g/100 g
+37,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.5 mg/100 g)
+37,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+37,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk) | Natrium TKPI tinggi (741 mg/100 g)"
+37,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+37,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.8 g/100 g
+38,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.9 mg/100 g)
+38,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+38,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk) | Natrium TKPI tinggi (746 mg/100 g)"
+38,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+38,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.1 g/100 g
+39,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.4 mg/100 g)
+39,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+39,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+39,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.6 g/100 g
+40,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.1 mg/100 g)
+40,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+40,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk) | Natrium TKPI tinggi (723 mg/100 g)"
+40,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.7 g/100 g
+41,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+41,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+41,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+41,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+42,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.3 mg/100 g)
+42,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+42,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+42,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.4 g/100 g
+43,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+43,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+43,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+43,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+43,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.7 g/100 g
+44,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.1 mg/100 g)
+44,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+44,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+44,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+45,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.4 mg/100 g)
+45,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+45,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+45,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.3 g/100 g
+46,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (15.8 mg/100 g)
+46,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+46,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (1068 mg/100 g >= 400 mg)
+46,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+47,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+47,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+47,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.1 g/100 g
+48,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.4 mg/100 g)
+48,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+48,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+48,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+49,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+49,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+50,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+50,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+51,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+51,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+52,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.0 mg/100 g)
+52,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+52,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+53,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (18.0 mg/100 g)
+53,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+53,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+54,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+54,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+54,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+55,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+56,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.1 g/100 g
+56,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+56,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.9 g/100 g
+57,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.6 g/100 g
+57,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.8 g/100 g
+58,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.6 g/100 g
+58,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+58,Kolesterol Tinggi,MELARANG,Mengandung lemak 29.1 g/100 g
+59,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.2 g/100 g
+59,Kolesterol Tinggi,MELARANG,Mengandung lemak 28.2 g/100 g
+60,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+60,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.3 g/100 g
+61,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.6 mg/100 g)
+61,Diabetes Melitus,MELARANG,Mengandung karbohidrat 87.2 g/100 g
+63,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.5 mg/100 g)
+63,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+63,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+64,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+65,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (42.0 mg/100 g) meningkatkan absorpsi Fe
+66,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+66,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39 g/100 g
+66,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.2 g/100 g
+68,Diabetes Melitus,MELARANG,Mengandung karbohidrat 43.5 g/100 g
+69,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.5 g/100 g
+73,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.4 g/100 g
+74,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21 g/100 g
+75,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21 g/100 g
+76,Diabetes Melitus,MELARANG,Mengandung karbohidrat 42.2 g/100 g
+79,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.1 g/100 g
+80,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.7 mg/100 g)
+80,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+81,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+82,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+82,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+83,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (19.0 mg/100 g) meningkatkan absorpsi Fe
+83,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+84,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+85,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+85,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+86,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (22.0 mg/100 g) meningkatkan absorpsi Fe
+86,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+86,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+87,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+87,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+88,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.8 mg/100 g)
+88,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+88,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+89,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.1 mg/100 g)
+89,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+89,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+89,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (20.7 g/100 g), digoreng"
+90,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.3 mg/100 g)
+91,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+91,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.5 g/100 g
+91,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Saus/Sambal Kemasan) | Natrium TKPI tinggi (572 mg/100 g)"
+91,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Keju)
+92,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.3 g/100 g
+92,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+93,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.7 g/100 g
+93,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+94,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+94,Hipertensi,MELARANG,Natrium TKPI tinggi (711 mg/100 g)
+95,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+95,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+96,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.6 mg/100 g)
+96,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+97,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (35.0 mg/100 g) meningkatkan absorpsi Fe
+98,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.2 g/100 g
+99,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+99,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+99,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32 g/100 g
+99,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+99,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.4 g/100 g
+100,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+103,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.9 g/100 g
+104,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (21.0 mg/100 g) meningkatkan absorpsi Fe
+105,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+105,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.3 g/100 g
+106,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+106,Diabetes Melitus,MELARANG,Mengandung karbohidrat 86.3 g/100 g
+107,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.9 g/100 g
+108,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.6 g/100 g
+109,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.1 g/100 g
+110,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.1 g/100 g
+111,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.1 g/100 g
+112,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.9 g/100 g
+113,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.7 g/100 g
+114,Diabetes Melitus,MELARANG,Mengandung karbohidrat 71.8 g/100 g
+115,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78 g/100 g
+116,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.3 g/100 g
+117,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.4 g/100 g
+118,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.2 mg/100 g)
+118,Diabetes Melitus,MELARANG,Mengandung karbohidrat 74.5 g/100 g
+119,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.2 mg/100 g)
+119,Diabetes Melitus,MELARANG,Mengandung karbohidrat 74.5 g/100 g
+120,Diabetes Melitus,MELARANG,Mengandung karbohidrat 79.4 g/100 g
+121,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.7 g/100 g
+122,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.5 g/100 g
+123,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+123,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.4 g/100 g
+124,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+124,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.4 g/100 g
+125,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78 g/100 g
+126,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73 g/100 g
+127,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+127,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73 g/100 g
+128,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.6 g/100 g
+129,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.1 g/100 g
+130,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80 g/100 g
+131,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.2 g/100 g
+132,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.3 g/100 g
+133,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.6 mg/100 g)
+133,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.3 g/100 g
+134,Diabetes Melitus,MELARANG,Mengandung karbohidrat 79.9 g/100 g
+135,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.2 mg/100 g)
+135,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.2 g/100 g
+136,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+137,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.1 g/100 g
+138,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.5 g/100 g
+138,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Penyedap/Kaldu Bubuk)"
+138,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+139,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+139,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.3 g/100 g
+139,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+139,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+140,Diabetes Melitus,MELARANG,Mengandung karbohidrat 87.4 g/100 g
+141,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.1 g/100 g
+142,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.6 g/100 g
+142,Kolesterol Tinggi,MELARANG,Mengandung lemak 49.6 g/100 g
+143,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+143,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (56.6 g/100 g), digoreng"
+144,Diabetes Melitus,MELARANG,Mengandung karbohidrat 51.1 g/100 g
+145,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.4 g/100 g
+145,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+146,Diabetes Melitus,MELARANG,Mengandung karbohidrat 52.9 g/100 g
+146,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+147,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+148,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+148,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+148,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.4 g/100 g
+152,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66.2 g/100 g
+153,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+153,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+156,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (26.0 mg/100 g)
+156,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+157,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58 g/100 g
+158,Diabetes Melitus,MELARANG,Mengandung karbohidrat 95.3 g/100 g
+159,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.1 mg/100 g)
+159,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+160,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+161,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.4 g/100 g
+162,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (25.0 mg/100 g) meningkatkan absorpsi Fe
+163,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.6 g/100 g
+164,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (33.0 mg/100 g) meningkatkan absorpsi Fe
+165,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+169,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (22.0 mg/100 g) meningkatkan absorpsi Fe
+169,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.2 g/100 g
+170,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+171,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+171,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.8 g/100 g
+174,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.3 mg/100 g)
+174,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+174,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.8 g/100 g
+174,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+175,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+176,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33 g/100 g
+176,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+177,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+177,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (486 mg/100 g)
+178,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+178,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+179,Diabetes Melitus,MELARANG,Mengandung karbohidrat 47.6 g/100 g
+180,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56 g/100 g
+181,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+182,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+183,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+184,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.2 mg/100 g)
+186,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.0 mg/100 g)
+186,Diabetes Melitus,MELARANG,Mengandung karbohidrat 50 g/100 g
+187,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (30.7 mg/100 g)
+187,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+187,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.5 g/100 g
+187,Kolesterol Tinggi,MELARANG,Mengandung lemak 13 g/100 g
+188,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (41.5 mg/100 g)
+188,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40 g/100 g
+188,Kolesterol Tinggi,MELARANG,Mengandung lemak 15 g/100 g
+189,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+190,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (14.5 mg/100 g)
+190,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+190,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.2 g/100 g
+191,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.9 g/100 g
+192,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+192,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.1 g/100 g
+193,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (16.0 mg/100 g) meningkatkan absorpsi Fe
+194,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (84.0 mg/100 g) meningkatkan absorpsi Fe
+195,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (50.0 mg/100 g) meningkatkan absorpsi Fe
+195,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61.8 g/100 g
+196,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (18.0 mg/100 g) meningkatkan absorpsi Fe
+197,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+200,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+200,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+200,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.5 g/100 g
+201,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (19.0 mg/100 g) meningkatkan absorpsi Fe
+201,Hipertensi,MELARANG,Natrium TKPI tinggi (443 mg/100 g)
+202,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.4 mg/100 g)
+202,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73 g/100 g
+203,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Saus/Sambal Kemasan) | Natrium TKPI tinggi (405 mg/100 g)"
+204,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (85.0 mg/100 g) meningkatkan absorpsi Fe
+205,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+205,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.7 g/100 g
+206,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+206,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.6 g/100 g
+207,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+207,Diabetes Melitus,MELARANG,Mengandung karbohidrat 57.4 g/100 g
+208,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73 g/100 g
+209,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.8 mg/100 g)
+209,Diabetes Melitus,MELARANG,Mengandung karbohidrat 67.7 g/100 g
+209,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.7 g/100 g
+210,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+210,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+210,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+211,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.8 g/100 g
+211,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+212,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (11.6 mg/100 g)
+212,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+213,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+213,Kolesterol Tinggi,MELARANG,Mengandung lemak 29.8 g/100 g
+214,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+214,Kolesterol Tinggi,MELARANG,Mengandung lemak 52.9 g/100 g
+215,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+215,Intoleransi Laktosa,MELARANG,Mengandung susu (produk coklat susu)
+215,Kolesterol Tinggi,MELARANG,Mengandung lemak 35 g/100 g
+216,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.8 g/100 g
+216,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+217,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+217,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+218,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+218,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+219,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+219,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+219,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+222,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+222,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+222,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+222,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+223,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+223,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+224,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+224,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+224,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+225,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+225,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+226,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+226,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+227,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+227,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+228,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+228,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+229,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+229,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+230,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+230,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+231,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+231,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+232,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+232,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+233,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (13.6 mg/100 g)
+237,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+238,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.6 mg/100 g)
+239,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+242,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (11.9 mg/100 g)
+243,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+244,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+247,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+248,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.5 mg/100 g)
+251,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+252,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.5 mg/100 g)
+253,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (74.0 mg/100 g) meningkatkan absorpsi Fe
+255,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+256,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+262,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+263,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+264,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+264,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+265,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.2 mg/100 g)
+266,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+267,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+270,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+271,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+273,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+276,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.2 mg/100 g)
+277,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+277,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.3 g/100 g
+278,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.0 mg/100 g)
+279,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (30.0 mg/100 g) meningkatkan absorpsi Fe
+279,Diabetes Melitus,MELARANG,Mengandung karbohidrat 38.8 g/100 g
+280,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (150.0 mg/100 g) meningkatkan absorpsi Fe
+281,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (150.0 mg/100 g) meningkatkan absorpsi Fe
+288,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+289,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (140.0 mg/100 g) meningkatkan absorpsi Fe
+292,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (44.1 mg/100 g)
+292,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49 g/100 g
+292,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.9 g/100 g
+293,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (13.9 mg/100 g)
+295,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+296,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+299,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+299,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.2 g/100 g
+300,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+301,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (211.0 mg/100 g) meningkatkan absorpsi Fe
+302,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+303,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+304,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (103.0 mg/100 g) meningkatkan absorpsi Fe
+305,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.3 mg/100 g)
+307,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (24.0 mg/100 g) meningkatkan absorpsi Fe
+310,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+312,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.3 mg/100 g)
+314,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.3 mg/100 g)
+315,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.4 mg/100 g)
+318,Diabetes Melitus,MELARANG,Mengandung karbohidrat 53 g/100 g
+318,Kolesterol Tinggi,MELARANG,Mengandung lemak 15 g/100 g
+319,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (15.4 mg/100 g)
+319,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+319,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+319,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+320,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+320,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+320,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+321,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+321,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+321,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (26.9 g/100 g), digoreng"
+322,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+322,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (kategori jeroan)
+323,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+323,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (kategori jeroan)
+324,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+324,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.9 g/100 g
+324,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+325,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+326,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+326,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+327,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+327,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+328,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+328,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+329,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+330,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+330,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.5 g/100 g
+331,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.5 g/100 g
+332,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+332,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+333,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+333,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+333,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+334,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.2 mg/100 g)
+334,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+334,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+336,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (53.0 mg/100 g) meningkatkan absorpsi Fe
+336,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28 g/100 g
+337,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (130.0 mg/100 g) meningkatkan absorpsi Fe
+338,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+339,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (56.0 mg/100 g) meningkatkan absorpsi Fe
+339,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.4 g/100 g
+340,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.4 mg/100 g)
+340,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+340,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+340,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+341,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Penyedap/Kaldu Bubuk)"
+341,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (57 g/100 g), digoreng"
+342,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+342,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+342,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (71.5 g/100 g)
+342,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+343,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+343,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (85.3 g/100 g)
+343,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+344,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.3 mg/100 g)
+344,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+344,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (60.7 g/100 g)
+344,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+345,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+346,Diabetes Melitus,MELARANG,Mengandung karbohidrat 52.6 g/100 g
+346,Kolesterol Tinggi,MELARANG,Mengandung lemak 30.3 g/100 g
+347,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+347,Diabetes Melitus,MELARANG,Mengandung karbohidrat 52 g/100 g
+347,Kolesterol Tinggi,MELARANG,Mengandung lemak 29.2 g/100 g
+348,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.9 mg/100 g)
+348,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.8 g/100 g
+348,Kolesterol Tinggi,MELARANG,Mengandung lemak 38.4 g/100 g
+350,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+350,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+350,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+351,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+351,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+351,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+352,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.6 g/100 g
+353,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+354,Hipertensi,MELARANG,Natrium TKPI tinggi (439 mg/100 g)
+354,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.9 g/100 g
+355,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.6 g/100 g
+356,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+356,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21 g/100 g
+356,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+357,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.9 g/100 g
+358,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.2 g/100 g
+359,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.9 g/100 g
+360,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.5 g/100 g
+362,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+363,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (111.0 mg/100 g) meningkatkan absorpsi Fe
+364,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.8 g/100 g
+365,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+366,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.8 g/100 g
+368,Diabetes Melitus,MELARANG,Mengandung karbohidrat 81.3 g/100 g
+369,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+369,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.7 g/100 g
+370,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (17.1 mg/100 g)
+370,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.8 g/100 g
+371,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.4 g/100 g
+372,Diabetes Melitus,MELARANG,Mengandung karbohidrat 91 g/100 g
+373,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+374,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.3 g/100 g
+375,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+375,Diabetes Melitus,MELARANG,Mengandung karbohidrat 55.5 g/100 g
+376,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32 g/100 g
+376,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+376,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (28.2 g/100 g), digoreng"
+377,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (54.0 mg/100 g) meningkatkan absorpsi Fe
+378,Diabetes Melitus,MELARANG,Mengandung karbohidrat 53.6 g/100 g
+378,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.4 g/100 g
+379,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.6 mg/100 g)
+379,Diabetes Melitus,MELARANG,Mengandung karbohidrat 57.7 g/100 g
+379,Kolesterol Tinggi,MELARANG,Mengandung lemak 24.4 g/100 g
+380,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+381,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+381,Diabetes Melitus,MELARANG,Mengandung karbohidrat 74.3 g/100 g
+381,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+381,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+382,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32 g/100 g
+382,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+383,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.1 g/100 g
+384,Diabetes Melitus,MELARANG,Mengandung karbohidrat 47.4 g/100 g
+385,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+385,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+386,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+386,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+387,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+387,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+388,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+389,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.8 mg/100 g)
+389,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+389,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+390,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+391,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+391,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+391,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+392,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+393,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+394,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+394,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+395,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.8 mg/100 g)
+395,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+395,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+395,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+396,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+396,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+396,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+396,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+397,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+397,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+397,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+397,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+398,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+398,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+399,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+399,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+399,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.4 g/100 g
+400,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+400,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+400,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.9 g/100 g
+401,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+401,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+401,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+401,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+402,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+402,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.1 g/100 g
+403,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+403,Diabetes Melitus,MELARANG,Mengandung karbohidrat 48.5 g/100 g
+404,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+404,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+405,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+406,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+406,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+407,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+407,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+408,Diabetes Melitus,MELARANG,Mengandung karbohidrat 68.2 g/100 g
+409,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.5 g/100 g
+410,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+410,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+410,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+411,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+411,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+411,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (27.5 g/100 g), digoreng"
+412,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+412,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+412,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (24.4 g/100 g), digoreng"
+413,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+413,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+413,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (29.5 g/100 g), digoreng"
+414,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+414,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+415,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+415,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+415,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (23.6 g/100 g), digoreng"
+416,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+416,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+416,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (54.3 g/100 g), digoreng"
+417,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+417,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+417,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (31.7 g/100 g), digoreng"
+418,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+418,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+418,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (32.4 g/100 g), digoreng"
+419,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+419,Kolesterol Tinggi,MELARANG,Mengandung lemak 13 g/100 g
+420,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+421,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+421,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+422,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+423,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (69.0 mg/100 g) meningkatkan absorpsi Fe
+423,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+423,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+423,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.3 g/100 g
+424,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.3 mg/100 g)
+424,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+425,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+425,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+426,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+426,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+427,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+428,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+429,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+429,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+430,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+430,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+431,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+432,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+432,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+432,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32 g/100 g
+432,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+432,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.4 g/100 g
+433,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+434,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+435,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+436,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+437,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+438,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+439,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+440,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+440,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+440,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+441,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+441,Hipertensi,MELARANG,Natrium TKPI tinggi (420 mg/100 g)
+441,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+442,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+442,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+442,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+443,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+444,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+444,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+445,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (22.6 mg/100 g)
+445,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+446,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+447,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+448,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+448,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+448,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.9 g/100 g
+449,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+449,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+450,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+451,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+451,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (590 mg/100 g)
+451,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.4 g/100 g
+452,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+453,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+453,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+453,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.2 g/100 g
+453,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+454,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+455,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+456,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+457,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+458,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+459,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+459,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+459,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+460,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+461,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.1 mg/100 g)
+461,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+461,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+462,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+463,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+464,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+464,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+465,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+466,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+467,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+468,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+468,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+468,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.1 g/100 g
+469,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+471,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+471,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+472,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+473,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+474,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+474,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+474,Kolesterol Tinggi,MELARANG,Mengandung lemak 12.2 g/100 g
+475,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.1 mg/100 g)
+475,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+475,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+475,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.3 g/100 g
+476,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+476,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+477,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+477,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+477,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (26.9 g/100 g), digoreng"
+478,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+478,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.8 g/100 g
+478,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+478,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.2 g/100 g
+479,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+479,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+479,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (23.9 g/100 g), digoreng"
+480,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+480,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+481,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+482,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+482,Hipertensi,MELARANG,Natrium TKPI tinggi (421 mg/100 g)
+483,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+484,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+484,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+484,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+485,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+486,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+486,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+487,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+488,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+488,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+489,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+490,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+490,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+491,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+491,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+492,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+492,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+492,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+493,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+493,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+493,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+494,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+494,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+494,Kolesterol Tinggi,MELARANG,Mengandung lemak 17.6 g/100 g
+495,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+495,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+495,Hipertensi,MELARANG,Natrium TKPI tinggi (673 mg/100 g)
+495,Kolesterol Tinggi,MELARANG,Mengandung lemak 39.3 g/100 g
+496,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.5 mg/100 g)
+496,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+496,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+497,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+498,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.8 mg/100 g)
+498,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+498,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.7 g/100 g
+498,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+499,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+499,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+500,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+501,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+501,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+502,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+503,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+504,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+504,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+504,Kolesterol Tinggi,MELARANG,Mengandung lemak 14 g/100 g
+505,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+506,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+506,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+507,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+507,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+508,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+509,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+510,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+511,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+512,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (15.1 mg/100 g)
+512,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+512,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+512,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+513,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+513,Kolesterol Tinggi,MELARANG,Mengandung lemak 15 g/100 g
+514,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+515,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (16.6 mg/100 g)
+515,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+515,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+516,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+517,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+517,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+518,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.6 mg/100 g)
+518,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+518,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+519,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (23.4 mg/100 g)
+519,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+519,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+520,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+520,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+520,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+521,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+521,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+521,Hipertensi,MELARANG,Natrium TKPI tinggi (554 mg/100 g)
+522,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (18.6 mg/100 g)
+522,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+523,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+524,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+525,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+526,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+526,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62.3 g/100 g
+526,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+526,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (21.6 g/100 g), digoreng"
+527,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.5 mg/100 g)
+527,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+527,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+527,Kolesterol Tinggi,MELARANG,Mengandung lemak 33.5 g/100 g
+528,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.3 g/100 g
+529,Diabetes Melitus,MELARANG,Mengandung karbohidrat 72.4 g/100 g
+530,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.3 g/100 g
+531,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.6 g/100 g
+532,Diabetes Melitus,MELARANG,Mengandung karbohidrat 69.1 g/100 g
+533,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.7 g/100 g
+534,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.4 g/100 g
+535,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.1 g/100 g
+536,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.7 g/100 g
+538,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.5 g/100 g
+539,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.3 g/100 g
+540,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+540,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.2 g/100 g
+541,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78 g/100 g
+542,Diabetes Melitus,MELARANG,Mengandung karbohidrat 72.4 g/100 g
+543,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.3 g/100 g
+544,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.6 g/100 g
+545,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.7 g/100 g
+546,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.1 g/100 g
+547,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35 g/100 g
+548,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.1 g/100 g
+548,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+548,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.4 g/100 g
+549,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+549,Diabetes Melitus,MELARANG,Mengandung karbohidrat 79.1 g/100 g
+551,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61 g/100 g
+552,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+553,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+553,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+553,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+555,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (87.0 mg/100 g) meningkatkan absorpsi Fe
+558,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (197.0 mg/100 g) meningkatkan absorpsi Fe
+559,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+559,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.2 g/100 g
+560,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+560,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+561,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+561,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+561,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62 g/100 g
+562,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.7 mg/100 g)
+562,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+562,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.6 g/100 g
+563,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+564,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+565,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+566,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+567,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+567,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+568,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+568,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+570,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+570,Diabetes Melitus,MELARANG,Mengandung karbohidrat 67.3 g/100 g
+570,Kolesterol Tinggi,MELARANG,Mengandung lemak 25.1 g/100 g
+572,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.4 g/100 g
+573,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.8 g/100 g
+574,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (31.0 mg/100 g) meningkatkan absorpsi Fe
+574,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.7 g/100 g
+575,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (43.0 mg/100 g) meningkatkan absorpsi Fe
+576,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (31.0 mg/100 g) meningkatkan absorpsi Fe
+577,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (31.0 mg/100 g) meningkatkan absorpsi Fe
+578,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (30.0 mg/100 g) meningkatkan absorpsi Fe
+579,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (49.0 mg/100 g) meningkatkan absorpsi Fe
+581,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (30.0 mg/100 g) meningkatkan absorpsi Fe
+581,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+582,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+583,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+584,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (16.0 mg/100 g) meningkatkan absorpsi Fe
+584,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.2 g/100 g
+585,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.2 g/100 g
+586,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.4 g/100 g
+587,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61.6 g/100 g
+588,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.7 mg/100 g)
+588,Diabetes Melitus,MELARANG,Mengandung karbohidrat 60.2 g/100 g
+589,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+589,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.8 g/100 g
+589,Kolesterol Tinggi,MELARANG,Mengandung lemak 38.1 g/100 g
+590,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+590,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+590,Diabetes Melitus,MELARANG,Mengandung karbohidrat 51.3 g/100 g
+591,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+591,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.1 g/100 g
+591,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.9 g/100 g
+592,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+593,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+593,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+594,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.6 g/100 g
+595,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+595,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+595,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58.9 g/100 g
+595,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+595,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (23.2 g/100 g), digoreng"
+596,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.2 mg/100 g)
+596,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+596,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65 g/100 g
+597,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+597,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.1 g/100 g
+598,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+598,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+598,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.4 g/100 g
+599,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+599,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58 g/100 g
+601,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+601,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.5 g/100 g
+602,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.4 g/100 g
+602,Kolesterol Tinggi,MELARANG,Mengandung lemak 31.1 g/100 g
+603,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+603,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62 g/100 g
+604,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.7 mg/100 g)
+604,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+604,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58 g/100 g
+605,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (43.0 mg/100 g) meningkatkan absorpsi Fe
+605,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+605,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.8 g/100 g
+606,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+607,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+607,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.5 g/100 g
+608,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.5 mg/100 g)
+608,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+608,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.8 g/100 g
+609,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+609,Hipertensi,MELARANG,Natrium TKPI tinggi (447 mg/100 g)
+610,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+610,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+610,Diabetes Melitus,MELARANG,Mengandung karbohidrat 70.7 g/100 g
+611,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+611,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+611,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.6 g/100 g
+612,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.7 mg/100 g)
+612,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66.1 g/100 g
+613,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62.9 g/100 g
+614,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+614,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.5 g/100 g
+614,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+614,Kolesterol Tinggi,MELARANG,Mengandung lemak 11 g/100 g
+615,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (26.0 mg/100 g) meningkatkan absorpsi Fe
+615,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+616,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.9 mg/100 g)
+616,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+616,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.1 g/100 g
+616,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.6 g/100 g
+617,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.5 mg/100 g)
+617,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+617,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.9 g/100 g
+617,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+617,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (37.7 g/100 g), digoreng"
+618,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.0 mg/100 g)
+618,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+618,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.9 g/100 g
+618,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.7 g/100 g
+619,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+620,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+620,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+621,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.9 mg/100 g)
+621,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+621,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.1 g/100 g
+621,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.6 g/100 g
+622,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+622,Diabetes Melitus,MELARANG,Mengandung karbohidrat 55.8 g/100 g
+623,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.8 mg/100 g)
+623,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66 g/100 g
+624,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+624,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66.6 g/100 g
+626,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.7 mg/100 g)
+626,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.6 g/100 g
+627,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+627,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+627,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.5 g/100 g
+628,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+628,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+628,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66.9 g/100 g
+629,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.3 mg/100 g)
+629,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+629,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.2 g/100 g
+630,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+630,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+630,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.2 g/100 g
+631,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+631,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+631,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28 g/100 g
+632,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+632,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+632,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.7 g/100 g
+633,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.4 mg/100 g)
+633,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+633,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.2 g/100 g
+634,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.0 mg/100 g)
+634,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+634,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (56.3 g/100 g), digoreng"
+635,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+635,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.7 g/100 g
+635,Kolesterol Tinggi,MELARANG,Mengandung lemak 48.4 g/100 g
+636,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.3 mg/100 g)
+636,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58.5 g/100 g
+636,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (1010 mg/100 g >= 400 mg)
+636,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.1 g/100 g
+638,Diabetes Melitus,MELARANG,Mengandung karbohidrat 70 g/100 g
+639,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+640,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+640,Kolesterol Tinggi,MELARANG,Mengandung lemak 12.5 g/100 g
+642,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+642,Diabetes Melitus,MELARANG,Mengandung karbohidrat 57.7 g/100 g
+642,Kolesterol Tinggi,MELARANG,Mengandung lemak 26.1 g/100 g
+643,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+643,Diabetes Melitus,MELARANG,Mengandung karbohidrat 57.7 g/100 g
+643,Kolesterol Tinggi,MELARANG,Mengandung lemak 25.6 g/100 g
+644,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+644,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+644,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.8 g/100 g
+644,Kolesterol Tinggi,MELARANG,Mengandung lemak 38.1 g/100 g
+645,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.1 mg/100 g)
+645,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+645,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.5 g/100 g
+645,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+645,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (44.4 g/100 g), digoreng"
+646,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+646,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+646,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+646,Kolesterol Tinggi,MELARANG,Mengandung lemak 43.8 g/100 g
+647,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.7 mg/100 g)
+647,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+647,Kolesterol Tinggi,MELARANG,Mengandung lemak 42.7 g/100 g
+648,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+648,Kolesterol Tinggi,MELARANG,Mengandung lemak 31 g/100 g
+649,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+649,Kolesterol Tinggi,MELARANG,Mengandung lemak 31.2 g/100 g
+650,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+650,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+650,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.3 g/100 g
+650,Kolesterol Tinggi,MELARANG,Mengandung lemak 32.5 g/100 g
+651,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+651,Kolesterol Tinggi,MELARANG,Mengandung lemak 48.4 g/100 g
+652,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+652,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.6 g/100 g
+652,Kolesterol Tinggi,MELARANG,Mengandung lemak 44.2 g/100 g
+653,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+653,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+653,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+653,Kolesterol Tinggi,MELARANG,Mengandung lemak 43.8 g/100 g
+654,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.7 g/100 g
+654,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+655,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (13.9 mg/100 g)
+655,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+655,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.6 g/100 g
+656,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+656,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+656,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+657,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+657,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61.6 g/100 g
+658,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+658,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+658,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+659,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+659,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+659,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.7 g/100 g
+659,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.2 g/100 g
+660,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.9 mg/100 g)
+660,Diabetes Melitus,MELARANG,Mengandung karbohidrat 72.9 g/100 g
+661,Diabetes Melitus,MELARANG,Mengandung karbohidrat 60.6 g/100 g
+662,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.1 mg/100 g)
+662,Diabetes Melitus,MELARANG,Mengandung karbohidrat 69.3 g/100 g
+663,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (23.0 mg/100 g) meningkatkan absorpsi Fe
+664,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.8 g/100 g
+664,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+664,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.8 g/100 g
+667,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.1 mg/100 g)
+667,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+667,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+667,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+668,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+668,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+668,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+668,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+669,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+669,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+669,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+669,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+670,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+670,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+670,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+671,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+671,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+672,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.6 g/100 g
+673,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+674,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.4 mg/100 g)
+674,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+675,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+675,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+676,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (23.0 mg/100 g) meningkatkan absorpsi Fe
+676,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+677,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+677,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco, Saus/Sambal Kemasan)"
+678,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (22.0 mg/100 g) meningkatkan absorpsi Fe
+679,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+680,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+681,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.8 g/100 g
+682,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (39.0 mg/100 g) meningkatkan absorpsi Fe
+683,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+684,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+685,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.2 g/100 g
+687,Diabetes Melitus,MELARANG,Mengandung karbohidrat 54.6 g/100 g
+687,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.8 g/100 g
+688,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.5 g/100 g
+689,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.8 g/100 g
+690,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+691,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+691,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73 g/100 g
+691,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.6 g/100 g
+692,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.5 g/100 g
+692,Kolesterol Tinggi,MELARANG,Mengandung lemak 17 g/100 g
+694,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (19.0 mg/100 g) meningkatkan absorpsi Fe
+696,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (32.0 mg/100 g) meningkatkan absorpsi Fe
+697,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+697,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+697,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+698,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+698,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.9 g/100 g
+698,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+698,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+699,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+699,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.5 g/100 g
+699,Kolesterol Tinggi,MELARANG,Mengandung lemak 52.1 g/100 g
+701,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+702,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+702,Kolesterol Tinggi,MELARANG,Mengandung lemak 15 g/100 g
+703,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+703,Kolesterol Tinggi,MELARANG,Mengandung lemak 34.7 g/100 g
+704,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.2 g/100 g
+704,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+705,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.2 g/100 g
+706,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+707,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (58.0 mg/100 g) meningkatkan absorpsi Fe
+708,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+708,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.3 g/100 g
+708,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.8 g/100 g
+710,Kolesterol Tinggi,MELARANG,Mengandung lemak 63 g/100 g
+711,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.7 mg/100 g)
+711,Kolesterol Tinggi,MELARANG,Mengandung lemak 66 g/100 g
+712,Kolesterol Tinggi,MELARANG,Mengandung lemak 56.2 g/100 g
+714,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (38.0 mg/100 g) meningkatkan absorpsi Fe
+714,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.7 g/100 g
+716,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+716,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+717,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+717,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+718,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+718,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+719,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.5 mg/100 g)
+719,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+719,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.4 g/100 g
+719,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+720,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.2 mg/100 g)
+720,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+720,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.6 g/100 g
+720,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+720,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+721,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+721,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+722,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.4 g/100 g
+722,Kolesterol Tinggi,MELARANG,Mengandung lemak 25.5 g/100 g
+723,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.8 g/100 g
+724,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.6 mg/100 g)
+724,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+724,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (50.2 g/100 g)
+724,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+724,Kolesterol Tinggi,MELARANG,Mengandung lemak 40.6 g/100 g
+725,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (76 g/100 g)
+725,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+725,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.5 g/100 g
+726,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (67.1 g/100 g)
+726,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+726,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.8 g/100 g
+727,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (69.7 g/100 g)
+727,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+727,Kolesterol Tinggi,MELARANG,Mengandung lemak 22.2 g/100 g
+728,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (27.0 mg/100 g)
+728,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+728,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (42.6 g/100 g)
+728,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+728,Kolesterol Tinggi,MELARANG,Mengandung lemak 43.8 g/100 g
+729,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (72 g/100 g)
+729,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+729,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.7 g/100 g
+730,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (73.6 g/100 g)
+730,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+730,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.7 g/100 g
+731,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.9 mg/100 g)
+731,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+731,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (41.7 g/100 g)
+731,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+731,Kolesterol Tinggi,MELARANG,Mengandung lemak 40.6 g/100 g
+732,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.2 mg/100 g)
+732,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+732,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+732,Kolesterol Tinggi,MELARANG,Mengandung lemak 42.4 g/100 g
+733,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.4 mg/100 g)
+733,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+733,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (52.4 g/100 g)
+733,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+733,Kolesterol Tinggi,MELARANG,Mengandung lemak 27.9 g/100 g
+734,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.4 mg/100 g)
+734,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+734,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (40.2 g/100 g)
+734,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+734,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+735,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (67.6 g/100 g)
+735,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+735,Kolesterol Tinggi,MELARANG,Mengandung lemak 23.9 g/100 g
+736,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.6 mg/100 g)
+737,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (85.9 g/100 g)
+737,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+738,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+738,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (71.3 g/100 g)
+738,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+738,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+739,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+739,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (65.6 g/100 g)
+739,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+740,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+740,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (78.5 g/100 g)
+740,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+741,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+741,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (57.1 g/100 g)
+741,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+741,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (28.1 g/100 g), digoreng"
+742,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+742,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (76.9 g/100 g)
+742,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+743,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+744,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+744,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+744,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (71.5 g/100 g)
+744,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+745,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+745,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (63 g/100 g)
+745,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+745,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.2 g/100 g
+746,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+746,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (65.7 g/100 g)
+746,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+746,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.4 g/100 g
+747,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+747,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (59.1 g/100 g)
+747,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+747,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (24.5 g/100 g), digoreng"
+748,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+748,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (71.3 g/100 g)
+748,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+748,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (21.1 g/100 g), digoreng"
+749,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.5 g/100 g
+749,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+749,Kolesterol Tinggi,MELARANG,Mengandung lemak 17.3 g/100 g
+750,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+750,Diabetes Melitus,MELARANG,Mengandung karbohidrat 68.5 g/100 g
+750,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+750,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+751,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+751,Diabetes Melitus,MELARANG,Mengandung karbohidrat 57.2 g/100 g
+751,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+751,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+752,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+752,Diabetes Melitus,MELARANG,Mengandung karbohidrat tinggi (68.5 g/100 g)
+752,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+752,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (20.5 g/100 g), digoreng"
+753,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+753,Kolesterol Tinggi,MELARANG,Mengandung lemak 40.9 g/100 g
+754,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20 g/100 g
+755,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.3 g/100 g
+756,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.7 g/100 g
+757,Diabetes Melitus,MELARANG,Mengandung karbohidrat 54 g/100 g
+757,Kolesterol Tinggi,MELARANG,Mengandung lemak 11 g/100 g
+758,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.9 g/100 g
+759,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (31.0 mg/100 g) meningkatkan absorpsi Fe
+759,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.8 g/100 g
+760,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+760,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.4 g/100 g
+762,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+763,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+763,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+764,Diabetes Melitus,MELARANG,Mengandung karbohidrat 54.2 g/100 g
+764,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.1 g/100 g
+765,Diabetes Melitus,MELARANG,Mengandung karbohidrat 38.6 g/100 g
+766,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+767,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (30.0 mg/100 g) meningkatkan absorpsi Fe
+767,Kolesterol Tinggi,MELARANG,Mengandung lemak 24 g/100 g
+770,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (13.1 mg/100 g)
+770,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.2 g/100 g
+771,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (69.0 mg/100 g) meningkatkan absorpsi Fe
+773,Anemia Defisiensi Besi,MELARANG,Inhibitor penyerapan zat besi (mengandung tanin/kafein; hindari dikonsumsi bersamaan dengan sumber Fe)
+773,Diabetes Melitus,MELARANG,Mengandung karbohidrat 69 g/100 g
+774,Anemia Defisiensi Besi,MELARANG,Inhibitor penyerapan zat besi (mengandung tanin/kafein; hindari dikonsumsi bersamaan dengan sumber Fe)
+774,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35 g/100 g
+775,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.2 mg/100 g)
+775,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61.6 g/100 g
+776,Diabetes Melitus,MELARANG,Mengandung karbohidrat 55 g/100 g
+777,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+777,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+777,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.2 g/100 g
+778,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+778,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.1 g/100 g
+778,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+780,Diabetes Melitus,MELARANG,Mengandung karbohidrat 69.4 g/100 g
+781,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+781,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61 g/100 g
+783,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (17.0 mg/100 g) meningkatkan absorpsi Fe
+785,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+785,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.5 g/100 g
+786,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (17.0 mg/100 g)
+786,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.2 g/100 g
+787,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.7 mg/100 g)
+787,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.5 g/100 g
+788,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+788,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+788,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (42.4 g/100 g), digoreng"
+791,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+792,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+792,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+792,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+793,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+793,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+793,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.5 g/100 g
+794,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+794,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+795,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+796,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+796,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+797,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+797,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+798,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+798,Kolesterol Tinggi,MELARANG,Mengandung lemak 42.1 g/100 g
+799,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+799,Diabetes Melitus,MELARANG,Mengandung gula/pemanis; Mengandung karbohidrat 77.5 g/100 g
+800,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+800,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+800,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.1 g/100 g
+801,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+801,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+802,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+803,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+804,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+804,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+805,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+806,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+807,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+807,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+808,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+808,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+808,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+808,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+808,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.2 g/100 g
+809,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+809,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+810,Diabetes Melitus,MELARANG,Mengandung gula/pemanis; Mengandung karbohidrat 56.5 g/100 g
+810,Kolesterol Tinggi,MELARANG,Mengandung lemak 26 g/100 g
+811,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+812,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+812,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+812,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.7 g/100 g
+816,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.2 mg/100 g)
+816,Kolesterol Tinggi,MELARANG,Mengandung lemak 42.1 g/100 g
+817,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+817,Kolesterol Tinggi,MELARANG,Mengandung lemak 17 g/100 g
+821,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (52.0 mg/100 g) meningkatkan absorpsi Fe
+822,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.5 g/100 g
+823,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+824,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+824,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.2 g/100 g
+825,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+825,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.4 g/100 g
+826,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (23.3 mg/100 g)
+826,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.5 g/100 g
+827,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (16.0 mg/100 g) meningkatkan absorpsi Fe
+827,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.7 g/100 g
+830,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.6 mg/100 g)
+830,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.4 g/100 g
+830,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.8 g/100 g
+831,Diabetes Melitus,MELARANG,Mengandung karbohidrat 55.5 g/100 g
+831,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.7 g/100 g
+832,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+832,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+832,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+832,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+833,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.0 mg/100 g)
+833,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+834,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+834,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.9 g/100 g
+835,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.9 mg/100 g)
+835,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+835,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.4 g/100 g
+836,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+836,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.9 g/100 g
+836,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+837,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+838,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+838,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+839,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+839,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+840,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (32.7 mg/100 g)
+840,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+840,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+841,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+842,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (50.0 mg/100 g) meningkatkan absorpsi Fe
+843,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+844,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+845,Diabetes Melitus,MELARANG,Mengandung karbohidrat 43.4 g/100 g
+845,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+846,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+846,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.7 g/100 g
+847,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+847,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.8 g/100 g
+849,Diabetes Melitus,MELARANG,Mengandung karbohidrat 51.3 g/100 g
+850,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+850,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+850,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+851,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (18.0 mg/100 g) meningkatkan absorpsi Fe
+852,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (32.0 mg/100 g) meningkatkan absorpsi Fe
+853,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.9 mg/100 g)
+855,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33 g/100 g
+856,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (17.0 mg/100 g) meningkatkan absorpsi Fe
+857,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.5 g/100 g
+858,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+859,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85 g/100 g
+860,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.7 g/100 g
+860,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+861,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (43.0 mg/100 g) meningkatkan absorpsi Fe
+863,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (65.0 mg/100 g) meningkatkan absorpsi Fe
+865,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (16.0 mg/100 g) meningkatkan absorpsi Fe
+866,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (27.0 mg/100 g) meningkatkan absorpsi Fe
+867,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (18.0 mg/100 g) meningkatkan absorpsi Fe
+868,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (61.0 mg/100 g) meningkatkan absorpsi Fe
+868,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.1 g/100 g
+872,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+872,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+873,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.8 g/100 g
+874,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49.6 g/100 g
+875,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.7 g/100 g
+876,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49.3 g/100 g
+876,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+876,Intoleransi Laktosa,MELARANG,"Resep mengandung produk susu (Susu, Keju)"
+877,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.3 g/100 g
+877,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+878,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.4 mg/100 g)
+878,Diabetes Melitus,MELARANG,Mengandung karbohidrat 45 g/100 g
+878,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+878,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+879,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.5 g/100 g
+879,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+879,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+880,Diabetes Melitus,MELARANG,Mengandung karbohidrat 74.1 g/100 g
+881,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (54.0 mg/100 g) meningkatkan absorpsi Fe
+881,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.1 g/100 g
+882,Diabetes Melitus,MELARANG,Mengandung karbohidrat 71 g/100 g
+883,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+885,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+885,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.7 g/100 g
+885,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+886,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+886,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+886,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+888,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.4 g/100 g
+889,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+891,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+891,Hipertensi,MELARANG,Natrium TKPI tinggi (760 mg/100 g)
+892,Hipertensi,MELARANG,Resep mengandung natrium (Kecap Manis/Asin)
+893,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+893,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Penyedap/Kaldu Bubuk, Saus/Sambal Kemasan)"
+894,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+895,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+896,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+896,Diabetes Melitus,MELARANG,Mengandung karbohidrat 88 g/100 g
+897,Hipertensi,MELARANG,Natrium TKPI tinggi (451 mg/100 g)
+898,Diabetes Melitus,MELARANG,Mengandung karbohidrat 62.4 g/100 g
+898,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+898,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (20.4 g/100 g), digoreng"
+899,Diabetes Melitus,MELARANG,Mengandung karbohidrat 50 g/100 g
+899,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.8 g/100 g
+900,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin) | Natrium TKPI tinggi (530 mg/100 g)"
+901,Diabetes Melitus,MELARANG,Mengandung karbohidrat 46.5 g/100 g
+901,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+902,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+902,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+903,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+903,Kolesterol Tinggi,MELARANG,Mengandung lemak 100 g/100 g
+904,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+904,Kolesterol Tinggi,MELARANG,Mengandung lemak 100 g/100 g
+905,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+905,Kolesterol Tinggi,MELARANG,Mengandung lemak 99.9 g/100 g
+906,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+907,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+908,Kolesterol Tinggi,MELARANG,Mengandung lemak 100 g/100 g
+909,Kolesterol Tinggi,MELARANG,Mengandung lemak 100 g/100 g
+910,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.7 mg/100 g)
+910,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78 g/100 g
+910,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (3064 mg/100 g >= 400 mg)
+911,Diabetes Melitus,MELARANG,Mengandung karbohidrat 50.2 g/100 g
+911,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+911,Kolesterol Tinggi,MELARANG,Mengandung lemak 16 g/100 g
+912,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+912,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+912,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+913,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+914,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+914,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+914,Kolesterol Tinggi,MELARANG,Mengandung lemak 23.4 g/100 g
+915,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (11.8 mg/100 g)
+915,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+915,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+915,Kolesterol Tinggi,MELARANG,Mengandung lemak 33.9 g/100 g
+918,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.7 g/100 g
+919,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.6 g/100 g
+921,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.8 g/100 g
+922,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.5 g/100 g
+923,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.4 g/100 g
+924,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.2 g/100 g
+924,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Penyedap/Kaldu Bubuk, Saus/Sambal Kemasan)"
+924,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+925,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+925,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+926,Diabetes Melitus,MELARANG,Mengandung karbohidrat 79.5 g/100 g
+927,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.1 g/100 g
+929,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+929,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Saus/Sambal Kemasan)"
+930,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+930,Kolesterol Tinggi,MELARANG,Mengandung lemak 21 g/100 g
+931,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+932,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+932,Diabetes Melitus,MELARANG,Mengandung karbohidrat 42 g/100 g
+932,Kolesterol Tinggi,MELARANG,Mengandung lemak 41.7 g/100 g
+933,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.2 mg/100 g)
+933,Diabetes Melitus,MELARANG,Mengandung karbohidrat 74.3 g/100 g
+935,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (27.0 mg/100 g)
+935,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+935,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+936,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.9 mg/100 g)
+936,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+936,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.7 g/100 g
+937,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+937,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.3 g/100 g
+937,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+937,Kolesterol Tinggi,MELARANG,Mengandung lemak 19.3 g/100 g
+938,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+938,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+938,Kolesterol Tinggi,MELARANG,Mengandung lemak 14.4 g/100 g
+939,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+939,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27 g/100 g
+939,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+939,Kolesterol Tinggi,MELARANG,Mengandung lemak 18 g/100 g
+940,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.8 mg/100 g)
+940,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+940,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.9 g/100 g
+941,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (34.4 mg/100 g)
+941,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+941,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+942,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (27.0 mg/100 g)
+942,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+942,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+943,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+943,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+943,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (32 g/100 g), digoreng"
+944,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+944,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31 g/100 g
+944,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+944,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.7 g/100 g
+945,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+946,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+946,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+947,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.3 g/100 g
+947,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+947,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+949,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.2 g/100 g
+950,Diabetes Melitus,MELARANG,Mengandung karbohidrat 72.5 g/100 g
+950,Kolesterol Tinggi,MELARANG,Mengandung lemak 42 g/100 g
+951,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+952,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+952,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+953,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.9 g/100 g
+954,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.1 g/100 g
+955,Hipertensi,MELARANG,Natrium TKPI tinggi (469 mg/100 g)
+956,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.1 g/100 g
+956,Kolesterol Tinggi,MELARANG,Mengandung lemak 36.4 g/100 g
+957,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (22.0 mg/100 g) meningkatkan absorpsi Fe
+957,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+958,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.5 mg/100 g)
+958,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+958,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+959,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27 g/100 g
+959,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+961,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+963,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (35.0 mg/100 g) meningkatkan absorpsi Fe
+964,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (58.0 mg/100 g) meningkatkan absorpsi Fe
+965,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+965,Diabetes Melitus,MELARANG,Mengandung karbohidrat 42.4 g/100 g
+965,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+965,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.3 g/100 g
+966,Diabetes Melitus,MELARANG,Mengandung karbohidrat 86.9 g/100 g
+968,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+969,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+969,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco) | Natrium TKPI tinggi (408 mg/100 g)"
+970,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+970,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.6 g/100 g
+971,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.8 g/100 g
+971,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (488 mg/100 g)
+972,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+972,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.6 g/100 g
+972,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+973,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.2 g/100 g
+973,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco) | Natrium TKPI tinggi (628 mg/100 g)"
+974,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.6 g/100 g
+974,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+975,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.1 g/100 g
+975,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk) | Natrium TKPI tinggi (555 mg/100 g)"
+976,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+976,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.4 g/100 g
+976,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+977,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.3 mg/100 g)
+977,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+977,Kolesterol Tinggi,MELARANG,Mengandung lemak 36.3 g/100 g
+978,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.5 mg/100 g)
+978,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+978,Kolesterol Tinggi,MELARANG,Mengandung lemak 12.2 g/100 g
+980,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.2 g/100 g
+980,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+980,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.6 g/100 g
+982,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (78.0 mg/100 g) meningkatkan absorpsi Fe
+983,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.5 mg/100 g)
+983,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+984,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+985,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22 g/100 g
+987,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+987,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24 g/100 g
+987,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+988,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+988,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40 g/100 g
+988,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+988,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+989,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+989,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+989,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.3 g/100 g
+989,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+989,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+990,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+990,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+990,Diabetes Melitus,MELARANG,Mengandung karbohidrat 38 g/100 g
+990,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+990,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+991,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.7 g/100 g
+991,Kolesterol Tinggi,MELARANG,Mengandung lemak 27.8 g/100 g
+992,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+993,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+993,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+994,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+994,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+995,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+995,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+995,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+996,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+996,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+996,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+997,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+998,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.8 g/100 g
+1000,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (26.0 mg/100 g) meningkatkan absorpsi Fe
+1000,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1000,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.8 g/100 g
+1001,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.1 g/100 g
+1002,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1002,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1003,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.9 g/100 g
+1004,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.9 g/100 g
+1005,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.6 g/100 g
+1006,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.3 g/100 g
+1007,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (95.0 mg/100 g) meningkatkan absorpsi Fe
+1007,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.5 g/100 g
+1008,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.5 g/100 g
+1009,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.6 g/100 g
+1010,Diabetes Melitus,MELARANG,Mengandung karbohidrat 33.6 g/100 g
+1011,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (17.0 mg/100 g) meningkatkan absorpsi Fe
+1011,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.8 g/100 g
+1012,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.5 g/100 g
+1013,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.8 g/100 g
+1014,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.1 g/100 g
+1015,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.5 g/100 g
+1016,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1016,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1017,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26.7 g/100 g
+1019,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+1020,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+1020,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.4 g/100 g
+1021,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+1021,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1021,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1021,Kolesterol Tinggi,MELARANG,Mengandung lemak 11.3 g/100 g
+1025,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+1026,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1026,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.8 g/100 g
+1027,Diabetes Melitus,MELARANG,Mengandung karbohidrat 43.8 g/100 g
+1028,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1030,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (58.0 mg/100 g) meningkatkan absorpsi Fe
+1034,Diabetes Melitus,MELARANG,Mengandung karbohidrat 47.5 g/100 g
+1035,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.6 g/100 g
+1036,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.7 g/100 g
+1037,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+1037,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1038,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1038,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+1038,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1039,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+1040,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1040,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+1040,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1042,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.6 mg/100 g)
+1042,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.3 g/100 g
+1043,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+1043,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1043,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.7 g/100 g
+1043,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.2 g/100 g
+1044,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.7 mg/100 g)
+1044,Diabetes Melitus,MELARANG,Mengandung karbohidrat 50.8 g/100 g
+1044,Kolesterol Tinggi,MELARANG,Mengandung lemak 27.6 g/100 g
+1045,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (14.9 mg/100 g)
+1045,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1045,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1046,Diabetes Melitus,MELARANG,Mengandung karbohidrat 64.1 g/100 g
+1046,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1046,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (21.8 g/100 g), digoreng"
+1047,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (38.0 mg/100 g) meningkatkan absorpsi Fe
+1048,Diabetes Melitus,MELARANG,Mengandung karbohidrat 70.5 g/100 g
+1048,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1049,Diabetes Melitus,MELARANG,Mengandung karbohidrat 43.3 g/100 g
+1049,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1049,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.2 g/100 g
+1050,Diabetes Melitus,MELARANG,Mengandung karbohidrat 75.5 g/100 g
+1050,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1051,Diabetes Melitus,MELARANG,Mengandung karbohidrat 50 g/100 g
+1051,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1052,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+1052,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49.7 g/100 g
+1052,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1053,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.4 mg/100 g)
+1053,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+1055,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (13.4 mg/100 g)
+1055,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1055,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1055,Kolesterol Tinggi,MELARANG,Mengandung lemak 41.5 g/100 g
+1056,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.1 mg/100 g)
+1056,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+1057,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1057,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1057,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.7 g/100 g
+1058,Diabetes Melitus,MELARANG,Mengandung karbohidrat 31.9 g/100 g
+1058,Kolesterol Tinggi,MELARANG,Mengandung lemak 25.5 g/100 g
+1059,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.1 g/100 g
+1060,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.6 g/100 g
+1061,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.6 g/100 g
+1062,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.4 g/100 g
+1063,Diabetes Melitus,MELARANG,Mengandung karbohidrat 56.5 g/100 g
+1064,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1064,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1065,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.2 g/100 g
+1066,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+1066,Diabetes Melitus,MELARANG,Mengandung karbohidrat 90.5 g/100 g
+1066,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1067,Diabetes Melitus,MELARANG,Mengandung karbohidrat 86.9 g/100 g
+1068,Diabetes Melitus,MELARANG,Mengandung karbohidrat 68.9 g/100 g
+1070,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (58.0 mg/100 g) meningkatkan absorpsi Fe
+1071,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+1071,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.1 g/100 g
+1072,Diabetes Melitus,MELARANG,Mengandung karbohidrat 66.1 g/100 g
+1073,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1074,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1075,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1076,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.5 g/100 g
+1076,Hipertensi,MELARANG,Makanan olahan/fermentasi bernatrium
+1077,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.3 mg/100 g)
+1077,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1077,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59.3 g/100 g
+1077,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1077,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1078,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1078,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1079,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.0 mg/100 g)
+1079,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1079,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (1620 mg/100 g >= 400 mg)
+1079,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1080,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.1 mg/100 g)
+1080,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1080,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1080,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1081,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1081,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1081,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1082,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1082,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1082,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1082,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1083,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+1083,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1083,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1084,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+1084,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1084,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1085,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1085,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1085,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1086,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1086,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1087,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1087,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1088,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.9 mg/100 g)
+1088,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1088,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1089,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1089,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1089,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1089,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1090,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1090,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1090,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1091,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.6 mg/100 g)
+1091,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1091,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1092,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.6 mg/100 g)
+1092,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1092,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1093,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (21.1 mg/100 g)
+1093,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1093,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1093,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1094,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.8 mg/100 g)
+1094,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1094,Hipertensi,MELARANG,Natrium TKPI tinggi (923 mg/100 g)
+1094,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1095,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1095,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1095,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1096,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+1096,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.1 g/100 g
+1097,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+1097,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1097,Kolesterol Tinggi,MELARANG,Mengandung lemak 27 g/100 g
+1098,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1098,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1098,Diabetes Melitus,MELARANG,Mengandung karbohidrat 43 g/100 g
+1098,Kolesterol Tinggi,MELARANG,Mengandung lemak 20 g/100 g
+1099,Diabetes Melitus,MELARANG,Mengandung karbohidrat 32.9 g/100 g
+1100,Diabetes Melitus,MELARANG,Mengandung karbohidrat 20.9 g/100 g
+1100,Hipertensi,MELARANG,Resep mengandung natrium (Garam) | Natrium TKPI tinggi (543 mg/100 g)
+1100,Kolesterol Tinggi,MELARANG,Mengandung lemak 16.8 g/100 g
+1101,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+1102,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (14.4 mg/100 g)
+1102,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1103,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+1103,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1103,Kolesterol Tinggi,MELARANG,Mengandung lemak 18.6 g/100 g
+1104,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1104,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1104,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin)"
+1104,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1107,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (33.0 mg/100 g) meningkatkan absorpsi Fe
+1108,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (36.0 mg/100 g) meningkatkan absorpsi Fe
+1109,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+1111,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (19.0 mg/100 g) meningkatkan absorpsi Fe
+1111,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.6 g/100 g
+1112,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (21.0 mg/100 g) meningkatkan absorpsi Fe
+1112,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+1113,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.1 mg/100 g)
+1113,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Terasi/Petis/Tauco)"
+1115,Kolesterol Tinggi,MELARANG,Mengandung lemak 13.9 g/100 g
+1118,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (18.0 mg/100 g) meningkatkan absorpsi Fe
+1119,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+1119,Hipertensi,MELARANG,Mengandung natrium tinggi TKPI (1011 mg/100 g >= 400 mg)
+1120,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1121,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+1125,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (27.0 mg/100 g) meningkatkan absorpsi Fe
+1128,Diabetes Melitus,MELARANG,Mengandung karbohidrat 30.3 g/100 g
+1128,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1130,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.7 g/100 g
+1131,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1132,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1132,Kolesterol Tinggi,MELARANG,Mengandung lemak 23.8 g/100 g
+1133,Diabetes Melitus,MELARANG,Mengandung karbohidrat 69.2 g/100 g
+1133,Kolesterol Tinggi,MELARANG,Mengandung lemak 21.2 g/100 g
+1134,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1135,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+1135,Hipertensi,MELARANG,Resep mengandung natrium (Saus/Sambal Kemasan) | Natrium TKPI tinggi (514 mg/100 g)
+1136,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1136,Kolesterol Tinggi,MELARANG,Mengandung lemak 42.5 g/100 g
+1138,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28 g/100 g
+1138,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1138,Kolesterol Tinggi,MELARANG,Mengandung lemak 18 g/100 g
+1139,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.7 g/100 g
+1140,Diabetes Melitus,MELARANG,Mengandung karbohidrat 42.5 g/100 g
+1141,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+1142,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (20.0 mg/100 g) meningkatkan absorpsi Fe
+1143,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1144,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.2 mg/100 g)
+1144,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1145,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1145,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1146,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1146,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1147,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1147,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1148,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+1148,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1149,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1150,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1151,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.0 mg/100 g)
+1151,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1152,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1153,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1154,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1154,Intoleransi Laktosa,MELARANG,Resep mengandung produk susu (Susu)
+1155,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1155,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1156,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1156,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1156,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1157,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1158,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.8 mg/100 g)
+1158,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1158,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1159,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1160,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1161,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1162,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1163,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+1163,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1163,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+1164,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1164,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1164,Kolesterol Tinggi,MELARANG,Diolah dengan minyak/santan/mentega
+1165,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.7 mg/100 g)
+1165,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.6 g/100 g
+1165,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Saus/Sambal Kemasan)"
+1166,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.2 g/100 g
+1167,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1168,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (52.0 mg/100 g) meningkatkan absorpsi Fe
+1168,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.1 g/100 g
+1169,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (58.0 mg/100 g) meningkatkan absorpsi Fe
+1169,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.5 g/100 g
+1170,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+1170,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.5 g/100 g
+1170,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1171,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.2 g/100 g
+1171,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1171,Kolesterol Tinggi,MELARANG,Mengandung lemak 30 g/100 g
+1172,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.7 mg/100 g)
+1172,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1174,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1174,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1174,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+1175,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1176,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1176,Kolesterol Tinggi,MELARANG,Mengandung lemak 12 g/100 g
+1177,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1178,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1179,Diabetes Melitus,MELARANG,Mengandung karbohidrat 52 g/100 g
+1179,Hipertensi,MELARANG,Natrium TKPI tinggi (470 mg/100 g)
+1179,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1180,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1182,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.9 g/100 g
+1185,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.3 mg/100 g)
+1185,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.2 g/100 g
+1186,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1187,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.1 mg/100 g)
+1187,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1187,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1187,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1188,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+1188,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1188,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.6 g/100 g
+1188,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk) | Natrium TKPI tinggi (755 mg/100 g)"
+1188,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1189,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.5 mg/100 g)
+1190,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.2 g/100 g
+1191,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.4 g/100 g
+1192,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.9 g/100 g
+1193,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.2 g/100 g
+1194,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.7 g/100 g
+1195,Diabetes Melitus,MELARANG,Mengandung karbohidrat 24.1 g/100 g
+1196,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.7 mg/100 g)
+1196,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1196,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1197,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (15.0 mg/100 g) meningkatkan absorpsi Fe
+1197,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1201,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+1202,Diabetes Melitus,MELARANG,Mengandung karbohidrat 34.4 g/100 g
+1203,Diabetes Melitus,MELARANG,Mengandung karbohidrat 37.5 g/100 g
+1204,Diabetes Melitus,MELARANG,Mengandung karbohidrat 40.2 g/100 g
+1205,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.5 mg/100 g)
+1205,Diabetes Melitus,MELARANG,Mengandung gula/pemanis
+1205,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1206,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+1206,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49.6 g/100 g
+1208,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1208,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1209,Anemia Defisiensi Besi,MELARANG,Inhibitor penyerapan zat besi (mengandung tanin/kafein; hindari dikonsumsi bersamaan dengan sumber Fe)
+1209,Diabetes Melitus,MELARANG,Mengandung karbohidrat 67.8 g/100 g
+1210,Anemia Defisiensi Besi,MELARANG,Inhibitor penyerapan zat besi (mengandung tanin/kafein; hindari dikonsumsi bersamaan dengan sumber Fe)
+1210,Diabetes Melitus,MELARANG,Mengandung karbohidrat 53.6 g/100 g
+1211,Anemia Defisiensi Besi,MELARANG,Inhibitor penyerapan zat besi (mengandung tanin/kafein; hindari dikonsumsi bersamaan dengan sumber Fe)
+1211,Diabetes Melitus,MELARANG,Mengandung karbohidrat 59 g/100 g
+1213,Diabetes Melitus,MELARANG,Mengandung karbohidrat 72.6 g/100 g
+1214,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1215,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1215,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1216,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1216,Kolesterol Tinggi,MELARANG,Mengandung kolesterol tinggi (kuning telur)
+1217,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1217,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1218,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1218,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1218,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1219,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+1219,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1219,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+1219,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1220,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1220,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1221,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+1221,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1221,Kolesterol Tinggi,MELARANG,Mengandung kolesterol tinggi (kuning telur)
+1222,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1222,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1223,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1223,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1224,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1224,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1224,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1225,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.2 mg/100 g)
+1225,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1225,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1225,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1226,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.4 mg/100 g)
+1226,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1226,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1227,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1227,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1227,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1228,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+1228,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1229,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1230,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1231,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1231,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1232,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1232,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Saus/Sambal Kemasan)"
+1233,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (16.5 mg/100 g)
+1233,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1234,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1234,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Penyedap/Kaldu Bubuk)"
+1234,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (23.2 g/100 g), digoreng"
+1235,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1235,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1235,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.9 g/100 g
+1236,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1236,Kolesterol Tinggi,MELARANG,Mengandung lemak 10 g/100 g
+1237,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+1237,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1238,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.9 mg/100 g)
+1238,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1238,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1238,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (26.6 g/100 g), digoreng"
+1239,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1239,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1240,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1240,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1240,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.2 g/100 g
+1241,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (6.8 mg/100 g)
+1241,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1242,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (12.4 mg/100 g)
+1242,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1243,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1244,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.0 mg/100 g)
+1244,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1244,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1244,Kolesterol Tinggi,MELARANG,"Mengandung lemak tinggi (28 g/100 g), digoreng"
+1245,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1245,Diabetes Melitus,MELARANG,Mengandung karbohidrat 49.3 g/100 g
+1245,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Saus/Sambal Kemasan)"
+1246,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.9 mg/100 g)
+1246,Diabetes Melitus,MELARANG,Mengandung karbohidrat 21.9 g/100 g
+1246,Hipertensi,MELARANG,Natrium TKPI tinggi (597 mg/100 g)
+1247,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.7 g/100 g
+1248,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.2 g/100 g
+1249,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80 g/100 g
+1250,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80 g/100 g
+1251,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.3 mg/100 g)
+1251,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.6 g/100 g
+1252,Diabetes Melitus,MELARANG,Mengandung karbohidrat 88.2 g/100 g
+1253,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.2 g/100 g
+1254,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.5 g/100 g
+1255,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (16.6 mg/100 g)
+1255,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1255,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.4 g/100 g
+1256,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.7 g/100 g
+1257,Diabetes Melitus,MELARANG,Mengandung karbohidrat 73.7 g/100 g
+1258,Diabetes Melitus,MELARANG,Mengandung karbohidrat 61.2 g/100 g
+1259,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.4 mg/100 g)
+1259,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1259,Diabetes Melitus,MELARANG,Mengandung karbohidrat 29.9 g/100 g
+1259,Kolesterol Tinggi,MELARANG,Mengandung lemak 20.6 g/100 g
+1260,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85.6 g/100 g
+1261,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (15.8 mg/100 g)
+1261,Diabetes Melitus,MELARANG,Mengandung karbohidrat 85 g/100 g
+1262,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1262,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.6 g/100 g
+1263,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.7 g/100 g
+1264,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+1264,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.7 g/100 g
+1265,Diabetes Melitus,MELARANG,Mengandung karbohidrat 88.2 g/100 g
+1266,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.6 mg/100 g)
+1266,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.4 g/100 g
+1267,Diabetes Melitus,MELARANG,Mengandung karbohidrat 36.2 g/100 g
+1267,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1267,Kolesterol Tinggi,MELARANG,Mengandung lemak 30 g/100 g
+1268,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (7.0 mg/100 g)
+1268,Diabetes Melitus,MELARANG,Mengandung karbohidrat 65.5 g/100 g
+1268,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1269,Diabetes Melitus,MELARANG,Mengandung karbohidrat 52 g/100 g
+1269,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
+1270,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (10.7 mg/100 g)
+1270,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.1 g/100 g
+1271,Diabetes Melitus,MELARANG,Mengandung karbohidrat 77.3 g/100 g
+1272,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.9 mg/100 g)
+1272,Diabetes Melitus,MELARANG,Mengandung karbohidrat 84.4 g/100 g
+1273,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1274,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1275,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1276,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1277,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.0 mg/100 g)
+1277,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1277,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1277,Kolesterol Tinggi,MELARANG,Mengandung lemak 22.3 g/100 g
+1278,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (96.4 mg/100 g)
+1278,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1278,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1278,Kolesterol Tinggi,MELARANG,Mengandung lemak 32.4 g/100 g
+1280,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1280,Kolesterol Tinggi,MELARANG,Mengandung lemak 25.7 g/100 g
+1291,Diabetes Melitus,MELARANG,Mengandung karbohidrat 26 g/100 g
+1291,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Saus/Sambal Kemasan)"
+1293,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (3.5 mg/100 g)
+1293,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1293,Kolesterol Tinggi,MELARANG,Mengandung lemak 49.5 g/100 g
+1294,Diabetes Melitus,MELARANG,Mengandung karbohidrat 79.8 g/100 g
+1294,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1295,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (4.7 mg/100 g)
+1295,Diabetes Melitus,MELARANG,Mengandung karbohidrat 83.4 g/100 g
+1296,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.8 mg/100 g)
+1296,Diabetes Melitus,MELARANG,Mengandung karbohidrat 76.5 g/100 g
+1296,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1297,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1297,Diabetes Melitus,MELARANG,Mengandung karbohidrat 28.4 g/100 g
+1297,Kolesterol Tinggi,MELARANG,Mengandung lemak 28.5 g/100 g
+1298,Hipertensi,MELARANG,"Resep mengandung natrium (Garam, Kecap Manis/Asin, Penyedap/Kaldu Bubuk, Terasi/Petis/Tauco)"
+1298,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1300,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1301,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1305,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (34.0 mg/100 g) meningkatkan absorpsi Fe
+1306,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (30.0 mg/100 g) meningkatkan absorpsi Fe
+1307,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1307,Kolesterol Tinggi,MELARANG,Mengandung lemak 15.7 g/100 g
+1308,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (22.0 mg/100 g) meningkatkan absorpsi Fe
+1308,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1308,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1309,Diabetes Melitus,MELARANG,Mengandung karbohidrat 44.3 g/100 g
+1310,Diabetes Melitus,MELARANG,Mengandung karbohidrat 55.3 g/100 g
+1310,Hipertensi,MELARANG,Resep mengandung natrium (Garam)
+1310,Kolesterol Tinggi,MELARANG,Digoreng dengan minyak
+1311,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (16.0 mg/100 g) meningkatkan absorpsi Fe
+1311,Diabetes Melitus,MELARANG,Mengandung karbohidrat 23.8 g/100 g
+1312,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (21.0 mg/100 g) meningkatkan absorpsi Fe
+1312,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.1 g/100 g
+1314,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.9 g/100 g
+1315,Diabetes Melitus,MELARANG,Mengandung karbohidrat 35.4 g/100 g
+1316,Diabetes Melitus,MELARANG,Mengandung karbohidrat 27.9 g/100 g
+1317,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.6 g/100 g
+1318,Diabetes Melitus,MELARANG,Mengandung karbohidrat 22.5 g/100 g
+1319,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan (Sinergi): sumber Vitamin C (24.0 mg/100 g) meningkatkan absorpsi Fe
+1319,Diabetes Melitus,MELARANG,Mengandung karbohidrat 25.6 g/100 g
+1320,Diabetes Melitus,MELARANG,Mengandung karbohidrat 39.8 g/100 g
+1321,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1322,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1322,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1323,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1323,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1324,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1324,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1324,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1325,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.2 mg/100 g)
+1325,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1325,Hipertensi,MELARANG,"Mengandung natrium sedang (bumbu, saus, masakan berkuah, atau ikan/udang kering)"
+1325,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1326,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1326,Hipertensi,MELARANG,Natrium TKPI tinggi (651 mg/100 g)
+1326,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1327,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (8.0 mg/100 g)
+1327,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1327,Kolesterol Tinggi,MELARANG,"Mengandung kolesterol/lemak jenuh (daging merah, seafood, telur, atau santan)"
+1328,Kolesterol Tinggi,MELARANG,Mengandung lemak 30.3 g/100 g
+1329,Kolesterol Tinggi,MELARANG,Mengandung lemak 21.6 g/100 g
+1330,Diabetes Melitus,MELARANG,Mengandung karbohidrat 82.3 g/100 g
+1332,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1332,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1334,Diabetes Melitus,MELARANG,Mengandung karbohidrat 78.7 g/100 g
+1335,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (5.5 mg/100 g)
+1335,Diabetes Melitus,MELARANG,Mengandung karbohidrat 63.3 g/100 g
+1337,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.5 mg/100 g)
+1337,Diabetes Melitus,MELARANG,Mengandung karbohidrat 80.7 g/100 g
+1337,Kolesterol Tinggi,MELARANG,Mengandung lemak 10.7 g/100 g
+1338,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (9.5 mg/100 g)
+1338,Kolesterol Tinggi,MELARANG,Mengandung lemak 51.1 g/100 g
+1339,Asam Urat,MELARANG,"Mengandung purin tinggi (jeroan, ikan kecil/sarden, kerang, kepiting, emping/melinjo, bir)"
+1339,Diabetes Melitus,MELARANG,Mengandung karbohidrat 51.4 g/100 g
+1339,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1340,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.8 mg/100 g)
+1341,Asam Urat,MELARANG,"Mengandung purin sedang (daging, seafood, kacang-kacangan, sayuran tertentu)"
+1341,Hipertensi,MELARANG,Mengandung natrium tinggi (makanan asin/olahan)
+1341,Kolesterol Tinggi,MELARANG,Mengandung kolesterol/lemak jenuh tinggi (jeroan atau lemak hewani)
+1345,Anemia Defisiensi Besi,MEREKOMENDASIKAN,Direkomendasikan: sumber Zat Besi (2.6 mg/100 g)
+1345,Diabetes Melitus,MELARANG,Mengandung karbohidrat 58.1 g/100 g
+1346,Intoleransi Laktosa,MELARANG,Kategori Olahan Susu (mengandung laktosa)
